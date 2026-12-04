@@ -1,0 +1,556 @@
+{
+ "sections": [
+  {
+   "name": "Midterm bank",
+   "mode": "bank",
+   "tips": [],
+   "sources": {
+    "W5": {
+     "title": "An ambassador at the sultan's court",
+     "attr": "Practice passage in the voice of a European ambassador in Istanbul, about 1560",
+     "label": "Practice passage written for this kit from your class notes; not a real quotation.",
+     "paras": [
+      "No man here owes his rank to his birth. The sultan's highest officials were once Christian boys taken from the villages of the Balkans, raised as Muslims and trained in the palace. Because they have no noble family behind them, they owe everything to the sultan, and he may raise or remove them as he wishes."
+     ]
+    },
+    "W6": {
+     "title": "A Mughal edict",
+     "attr": "Practice passage in the style of an order from Akbar's court, about 1580",
+     "label": "Practice passage written for this kit from your class notes; not a real quotation.",
+     "paras": [
+      "Let no subject of this empire be taxed for his faith, for the jizya is lifted. Let Hindus serve as governors and generals where they are able. Let scholars of every religion debate before the emperor, for truth is not the property of one people."
+     ]
+    },
+    "W7": {
+     "title": "Luther's complaint",
+     "attr": "Practice passage summarizing the arguments of the Ninety-Five Theses, 1517",
+     "label": "Practice passage written for this kit from your class notes; not a real quotation.",
+     "paras": [
+      "Why does the Church sell forgiveness for money, as if salvation were a market good? A Christian is saved by faith in God's grace alone, not by paying for indulgences. Let the Bible, read by every believer, be the guide, rather than the decrees of the pope."
+     ]
+    },
+    "W8": {
+     "title": "A Tokugawa order",
+     "attr": "Practice passage based on Tokugawa policies, 1630s",
+     "label": "Practice passage written for this kit from your class notes; not a real quotation.",
+     "paras": [
+      "Every lord of a domain shall spend alternate years in Edo and leave his wife and heir there when he returns home. No Japanese ship shall sail to foreign lands, and foreign merchants shall trade only at the port the shogun permits."
+     ]
+    }
+   },
+   "questions": [
+    {
+     "id": "MB-03-1",
+     "type": "mcq",
+     "topic": "Unit 3: Ruling the empires",
+     "stem": "The practice the ambassador describes is:",
+     "options": [
+      "The devshirme",
+      "The millet system, which let Christian communities in the Balkans run their own affairs",
+      "Tax farming",
+      "The Table of Ranks"
+     ],
+     "ans": 0,
+     "exp": "The devshirme took Christian boys, converted them and trained them as soldiers or officials.",
+     "why": [
+      "",
+      "This is taking boys for state service.",
+      "About collecting taxes.",
+      "That's Russia."
+     ],
+     "src": "W5"
+    },
+    {
+     "id": "MB-03-2",
+     "type": "mcq",
+     "topic": "Unit 3: Ruling the empires",
+     "stem": "The ambassador's account BEST supports which claim about how the sultan kept power?",
+     "options": [
+      "He relied on officials loyal only to him",
+      "He shared power with a parliament of nobles who elected each new sultan",
+      "He let local lords collect taxes",
+      "He followed the divine right of kings"
+     ],
+     "ans": 0,
+     "exp": "Officials with no noble family 'owe everything to the sultan,' so they stay loyal.",
+     "why": [
+      "",
+      "The passage stresses having no nobles behind them.",
+      "Not in the passage.",
+      "That's a European idea."
+     ],
+     "src": "W5"
+    },
+    {
+     "id": "MB-03-3",
+     "type": "mcq",
+     "topic": "Unit 3: Ruling the empires",
+     "stem": "Which policy in another empire served a SIMILAR purpose to the one in the passage?",
+     "options": [
+      "The Safavid shahs' decision to make Shi'a Islam the official religion of Persia",
+      "Peter the Great's Table of Ranks",
+      "The Ming voyages of Zheng He",
+      "Akbar lifting the jizya"
+     ],
+     "ans": 1,
+     "exp": "Both promoted officials by service to the ruler rather than by noble birth.",
+     "why": [
+      "Religion, not loyal officials.",
+      "",
+      "Not about officials.",
+      "About religious tolerance."
+     ],
+     "src": "W5"
+    },
+    {
+     "id": "MB-03-4",
+     "type": "mcq",
+     "topic": "Unit 3: Comparing empires",
+     "stem": "The edict in the passage was MOST likely intended to:",
+     "options": [
+      "Convert the Hindu majority to Islam as quickly as possible across the empire",
+      "Weaken the Mughal army",
+      "Make Shi'a Islam the state religion",
+      "Win the loyalty of a Hindu majority"
+     ],
+     "ans": 3,
+     "exp": "Akbar used tolerance to gain support from a mostly Hindu population.",
+     "why": [
+      "It lifts the tax and invites debate.",
+      "Hindus served as generals.",
+      "That's the Safavids.",
+      ""
+     ],
+     "src": "W6"
+    },
+    {
+     "id": "MB-03-5",
+     "type": "mcq",
+     "topic": "Unit 3: Comparing empires",
+     "stem": "How did Aurangzeb's later policies CHANGE what the edict established?",
+     "options": [
+      "He extended the edict to give Hindus full control of the Mughal government and army",
+      "He brought back the jizya and strict Sunni rule",
+      "He kept Akbar's policy but added a tax on Hindus' land",
+      "He made peace with the Marathas by treaty"
+     ],
+     "ans": 1,
+     "exp": "Aurangzeb reversed Akbar's tolerance, fueling revolts such as the Marathas'.",
+     "why": [
+      "He reversed tolerance.",
+      "",
+      "He reimposed the jizya, a tax on non-Muslims.",
+      "He fought them for years."
+     ],
+     "src": "W6"
+    },
+    {
+     "id": "MB-03-6",
+     "type": "mcq",
+     "topic": "Unit 3: Comparing empires",
+     "stem": "Akbar's approach is MOST similar to which Ottoman policy?",
+     "options": [
+      "The devshirme, because it gave Christian families more power in the Ottoman government",
+      "The Janissaries' monopoly on firearms",
+      "The fall of Constantinople",
+      "The millet system"
+     ],
+     "ans": 3,
+     "exp": "Both let religious communities practice their faith to keep a diverse empire stable.",
+     "why": [
+      "The devshirme took boys from their families.",
+      "Military, not religious policy.",
+      "An event, not a policy.",
+      ""
+     ],
+     "src": "W6"
+    },
+    {
+     "id": "MB-03-7",
+     "type": "mcq",
+     "topic": "Unit 3: Belief systems",
+     "stem": "The arguments in the passage MOST directly led to:",
+     "options": [
+      "The Counter-Reformation, in which Luther and his followers reformed the Catholic Church from within",
+      "The Protestant Reformation",
+      "The Edict of Nantes",
+      "The founding of Sikhism"
+     ],
+     "ans": 1,
+     "exp": "Luther's challenge to indulgences and papal authority began the Protestant Reformation.",
+     "why": [
+      "That was the Catholic response.",
+      "",
+      "Decades later, in France.",
+      "Different region and tradition."
+     ],
+     "src": "W7"
+    },
+    {
+     "id": "MB-03-8",
+     "type": "mcq",
+     "topic": "Unit 3: Belief systems",
+     "stem": "Which Catholic response to arguments like these occurred at the Council of Trent?",
+     "options": [
+      "Accepting salvation by faith alone and letting every believer interpret the Bible freely",
+      "Granting the Huguenots toleration",
+      "Reaffirming doctrine and ending abuses",
+      "Ending all missions abroad"
+     ],
+     "ans": 2,
+     "exp": "The Counter-Reformation reaffirmed teachings, banned selling offices and indulgences, and launched the Jesuits.",
+     "why": [
+      "Trent reaffirmed Catholic doctrine.",
+      "That was the Edict of Nantes in France.",
+      "",
+      "The Jesuits expanded missions."
+     ],
+     "src": "W7"
+    },
+    {
+     "id": "MB-03-9",
+     "type": "mcq",
+     "topic": "Unit 3: Belief systems",
+     "stem": "Religious splits that began with arguments like these later grew into which conflict inside the Holy Roman Empire?",
+     "options": [
+      "The Peace of Augsburg, a long war that ended when every German state became Lutheran",
+      "The Council of Trent",
+      "The Edict of Nantes",
+      "The Thirty Years' War"
+     ],
+     "ans": 3,
+     "exp": "The Thirty Years' War (1618–1648) began over religion in the Holy Roman Empire and grew into a general European war.",
+     "why": [
+      "Augsburg (1555) was a settlement, not a war.",
+      "A Catholic church council, not a war.",
+      "A French toleration order (1598).",
+      ""
+     ],
+     "src": "W7"
+    },
+    {
+     "id": "MB-03-10",
+     "type": "mcq",
+     "topic": "Unit 3: Ruling the empires",
+     "stem": "The first order in the passage (lords in Edo) was MAINLY meant to:",
+     "options": [
+      "Encourage the daimyo to build stronger private armies to defend their own domains",
+      "Force the daimyo to pay tribute in silver",
+      "Increase foreign trade",
+      "Keep the daimyo under control"
+     ],
+     "ans": 3,
+     "exp": "Alternate attendance kept daimyo close, spending money and holding hostages.",
+     "why": [
+      "It weakened them by keeping them close and costly.",
+      "The aim was control, not a silver tax.",
+      "Trade was restricted.",
+      ""
+     ],
+     "src": "W8"
+    },
+    {
+     "id": "MB-03-11",
+     "type": "mcq",
+     "topic": "Unit 3: Ruling the empires",
+     "stem": "The second order BEST illustrates which Tokugawa policy?",
+     "options": [
+      "Limiting foreign contact",
+      "Expanding overseas trade by sending Japanese merchant fleets to the Indian Ocean",
+      "Adopting the civil service exam",
+      "Inviting Jesuit missionaries"
+     ],
+     "ans": 0,
+     "exp": "Tokugawa isolation limited foreign trade to approved ports.",
+     "why": [
+      "",
+      "No Japanese ships could leave.",
+      "That's China.",
+      "Tokugawa Japan expelled missionaries."
+     ],
+     "src": "W8"
+    },
+    {
+     "id": "MB-03-12",
+     "type": "mcq",
+     "topic": "Unit 3: Expansion",
+     "stem": "Which BEST explains the Ottomans' victory at Constantinople in 1453?",
+     "options": [
+      "A naval alliance with Venice that blockaded the city for the Ottomans from the sea",
+      "Janissaries alone, without artillery",
+      "A Byzantine surrender without a fight",
+      "Large cannons broke the city walls"
+     ],
+     "ans": 3,
+     "exp": "Mehmed II's huge cannons breached the walls: a gunpowder empire in action.",
+     "why": [
+      "Gunpowder weapons were key.",
+      "The walls fell to cannon fire.",
+      "There was a siege.",
+      ""
+     ]
+    },
+    {
+     "id": "MB-03-13",
+     "type": "mcq",
+     "topic": "Unit 3: Rivalries",
+     "stem": "The Ottoman–Safavid rivalry was intensified MOSTLY by:",
+     "options": [
+      "A shared alliance against the Mughals that collapsed after the Battle of Panipat",
+      "Competition over American silver",
+      "Sunni versus Shi'a religious differences",
+      "Both empires' alliance with the Mughals"
+     ],
+     "ans": 2,
+     "exp": "Land, trade routes and the Sunni-Shi'a divide fueled conflicts like Chaldiran (1514).",
+     "why": [
+      "They were rivals, not allies.",
+      "Not the main cause.",
+      "",
+      "Not the cause your notes give."
+     ]
+    },
+    {
+     "id": "MB-03-14",
+     "type": "mcq",
+     "topic": "Unit 3: Rivalries",
+     "stem": "The Ottomans defeated the Safavids at Chaldiran (1514) MAINLY because:",
+     "options": [
+      "The Safavids refused to use any cavalry and relied only on infantry with spears",
+      "Ottoman firearms outmatched Safavid horsemen",
+      "A trade embargo starved the Safavid army",
+      "The Safavids had no Shi'a allies"
+     ],
+     "ans": 1,
+     "exp": "Cannons and Janissaries with muskets beat the Safavid cavalry.",
+     "why": [
+      "Safavid horsemen lost to Ottoman guns.",
+      "",
+      "Embargoes hit silk merchants, not this battle.",
+      "Religion fed the rivalry; guns won the battle."
+     ]
+    },
+    {
+     "id": "MB-03-15",
+     "type": "mcq",
+     "topic": "Unit 3: Expansion",
+     "stem": "Which was a CONTINUITY in how the Qing ruled China after 1644?",
+     "options": [
+      "They kept the civil service exam",
+      "They abolished Confucian learning and replaced it with Manchu customs everywhere",
+      "They ended the Mandate of Heaven",
+      "They banned the queue"
+     ],
+     "ans": 0,
+     "exp": "The Manchu Qing kept the exam and Confucian bureaucracy, sharing posts with Han officials.",
+     "why": [
+      "",
+      "They kept Confucian institutions.",
+      "They used it for legitimacy.",
+      "They required it."
+     ]
+    },
+    {
+     "id": "MB-03-16",
+     "type": "mcq",
+     "topic": "Unit 3: Comparing empires",
+     "stem": "Requiring Han Chinese men to wear the queue was MAINLY a way to:",
+     "options": [
+      "Show respect for Han traditions and win the loyalty of Confucian scholars",
+      "Show submission to Manchu rule",
+      "Collect a new head tax",
+      "Bring Han officials into the exam system"
+     ],
+     "ans": 1,
+     "exp": "The hairstyle was a visible sign of loyalty to the Qing.",
+     "why": [
+      "It was a sign of submission.",
+      "",
+      "Not a tax.",
+      "The exam was already open to Han men."
+     ]
+    },
+    {
+     "id": "MB-03-17",
+     "type": "mcq",
+     "topic": "Unit 3: Ruling the empires",
+     "stem": "Louis XIV built Versailles and required nobles to live there MOSTLY to:",
+     "options": [
+      "Give nobles more control over the army and the collection of taxes in their regions",
+      "Create a parliament",
+      "Weaken nobles and show his power",
+      "Follow the English Bill of Rights"
+     ],
+     "ans": 2,
+     "exp": "Monumental architecture and court life kept nobles close, controlled and dependent: absolutism.",
+     "why": [
+      "He weakened them.",
+      "He was an absolute monarch.",
+      "",
+      "That limited a different king."
+     ]
+    },
+    {
+     "id": "MB-03-18",
+     "type": "mcq",
+     "topic": "Unit 3: Ruling the empires",
+     "stem": "In contrast to Louis XIV, England after 1689 is BEST described as:",
+     "options": [
+      "An absolute monarchy based on the divine right of kings like France's",
+      "A republic with no monarch",
+      "A state ruled by the Holy Roman Emperor",
+      "A monarchy limited by Parliament"
+     ],
+     "ans": 3,
+     "exp": "The English Bill of Rights (1689) limited royal power.",
+     "why": [
+      "The Bill of Rights limited the crown.",
+      "England kept its king and queen.",
+      "England was an independent kingdom.",
+      ""
+     ]
+    },
+    {
+     "id": "MB-03-19",
+     "type": "mcq",
+     "topic": "Unit 3: Ruling the empires",
+     "stem": "The Ming's Single Whip reform, requiring taxes to be paid in silver, MOST directly:",
+     "options": [
+      "Increased global demand for silver",
+      "Ended China's trade with Europeans and Spanish America for most of the century",
+      "Ended China's use of paper money abroad",
+      "Began the Columbian Exchange"
+     ],
+     "ans": 0,
+     "exp": "Silver taxes made China a huge buyer of silver, much of it from the Americas.",
+     "why": [
+      "",
+      "It drew silver into China.",
+      "Not what the reform did.",
+      "It shaped it, but didn't begin it."
+     ]
+    },
+    {
+     "id": "MB-03-20",
+     "type": "mcq",
+     "topic": "Unit 3: Ruling the empires",
+     "stem": "Tax farming in the Ottoman and Mughal (zamindar) systems BEST shows how empires:",
+     "options": [
+      "Abolished taxes in conquered lands to win the loyalty of the local population",
+      "Used local collectors to raise revenue",
+      "Made every official a slave soldier",
+      "Paid officials only in land"
+     ],
+     "ans": 1,
+     "exp": "Rulers sold or granted the right to collect taxes to local elites.",
+     "why": [
+      "They collected taxes.",
+      "",
+      "That's the devshirme idea, not tax collection.",
+      "That describes timar-like grants, not tax farming."
+     ]
+    },
+    {
+     "id": "MB-03-21",
+     "type": "mcq",
+     "topic": "Unit 3: Expansion",
+     "stem": "Russia's expansion east to the Pacific was carried out largely by:",
+     "options": [
+      "Cossacks and fur traders",
+      "Janissary regiments lent to Russia by the Ottoman sultans in return for peace on the Black Sea",
+      "Peter the Great's Table of Ranks",
+      "Spanish conquistadors"
+     ],
+     "ans": 0,
+     "exp": "Cossacks pushed across Siberia, building forts and collecting furs.",
+     "why": [
+      "",
+      "The Ottomans were Russia's rivals.",
+      "A ranking of officials, not frontier soldiers.",
+      "Different empire."
+     ]
+    },
+    {
+     "id": "MB-03-22",
+     "type": "mcq",
+     "topic": "Unit 3: Expansion",
+     "stem": "Morocco's victory over Songhai at Tondibi (1591) is BEST explained by:",
+     "options": [
+      "Moroccan firearms",
+      "Songhai's decision to convert to Christianity, which cost it the support of its scholars",
+      "Songhai's larger army",
+      "The collapse of the salt trade"
+     ],
+     "ans": 0,
+     "exp": "Moroccan guns defeated a larger Songhai army: another gunpowder victory.",
+     "why": [
+      "",
+      "Songhai stayed Muslim.",
+      "Songhai had more soldiers and still lost.",
+      "Not the cause given."
+     ]
+    },
+    {
+     "id": "MB-03-23",
+     "type": "mcq",
+     "topic": "Unit 3: Comparing empires",
+     "stem": "Which BEST describes a DIFFERENCE between Aztec and Inca rule?",
+     "options": [
+      "The Aztecs built a centralized bureaucracy of governors, while the Inca ruled only through fear",
+      "Only the Aztecs had conquered other peoples",
+      "The Inca ran a more organized provincial system",
+      "Only the Inca collected payments from subjects"
+     ],
+     "ans": 2,
+     "exp": "The Aztecs ruled through force and tribute; the Inca divided their realm into provinces under loyal nobles, organized in tens.",
+     "why": [
+      "It's the reverse.",
+      "Both conquered neighbors.",
+      "",
+      "Tribute was central to Aztec rule."
+     ]
+    },
+    {
+     "id": "MB-03-24",
+     "type": "mcq",
+     "topic": "Unit 3: Decline",
+     "stem": "Which factor contributed MOST to the decline of the gunpowder empires by the 1700s?",
+     "options": [
+      "The sudden spread of Mongol rule across all three empires during the eighteenth century",
+      "The founding of Sikhism in Punjab",
+      "Costly wars and weaker central control",
+      "Losing all trade with Europe"
+     ],
+     "ans": 2,
+     "exp": "Expensive wars, harem politics and losing control of provinces weakened the Ottomans, Safavids and Mughals.",
+     "why": [
+      "The Mongols were long gone.",
+      "A new faith, not the cause of decline.",
+      "",
+      "Trade went on."
+     ]
+    },
+    {
+     "id": "MB-03-25",
+     "type": "mcq",
+     "topic": "Unit 3: Belief systems",
+     "stem": "The Peace of Augsburg (1555) is BEST described as:",
+     "options": [
+      "Ending the Protestant Reformation by restoring Catholic unity across all of Europe",
+      "Granting toleration to Huguenots in France",
+      "Letting each prince choose his state's religion",
+      "Founding the Jesuit order"
+     ],
+     "ans": 2,
+     "exp": "Rulers in the Holy Roman Empire chose Lutheranism or Catholicism for their lands.",
+     "why": [
+      "It accepted Lutheranism where princes chose it.",
+      "That's the Edict of Nantes.",
+      "",
+      "Separate."
+     ]
+    }
+   ]
+  }
+ ]
+}
