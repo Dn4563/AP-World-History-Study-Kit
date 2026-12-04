@@ -132,7 +132,8 @@ function midData() {
   pools.forEach((p) => {
     let n = 0;
     p.groups.forEach((g) => {
-      if (n >= quota.get(p)) return;
+      /* Skip a source set that would overshoot this unit's share; smaller sets or single questions fill it. */
+      if (n >= quota.get(p) || (n && n + g.length > quota.get(p) + 1)) return;
       n += g.length;
       groups.push(
         g.map((x) => {
@@ -167,7 +168,7 @@ function midData() {
   if (MIDCFG && MIDCFG.frq) {
     const pool = [];
     COURSE.units
-      .filter((u) => (MIDCFG.frq.units || []).indexOf(u.id) >= 0 && UNITDATA[u.id])
+      .filter((u) => (MIDCFG.frq.units || []).indexOf(u.id) >= 0 && UNITDATA[u.id] && pick.indexOf(u) >= 0)
       .forEach((u) => (UNITDATA[u.id].practice.sections || []).forEach((s) => s.questions.forEach((q) => q.type === "frq" && pool.push({ q: q, s: s, u: u }))));
     mix(pool)
       .slice(0, MIDCFG.frq.n || 2)

@@ -209,7 +209,7 @@ function midInfoHTML() {
   const s = midSchool();
   return (
     '<p class="midinfo">' +
-    (s ? "<b>" + esc(mdDay(s) + (MIDCFG.time ? ", " + MIDCFG.time : "")) + ".</b> " + (MIDCFG.extraTime ? esc(MIDCFG.extraTime) + ". " : "") : "") +
+    (s ? "<b>" + esc((mdDay(s) + (MIDCFG.time ? ", " + MIDCFG.time : "")).replace(/\.$/, "")) + ".</b> " + (MIDCFG.extraTime ? esc(MIDCFG.extraTime) + ". " : "") : "") +
     "<b>Format:</b> " +
     esc(MIDCFG.format || "not posted yet") +
     ".</p>"
