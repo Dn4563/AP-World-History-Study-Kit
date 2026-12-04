@@ -4,7 +4,7 @@ sys.path.insert(0, os.path.dirname(__file__))
 from checks import C
 ROOT = os.path.join(os.path.dirname(__file__), "..", "..", "content")
 used = set()
-for unit in ("unit-02", "unit-03"):
+for unit in ("unit-01", "unit-02", "unit-03"):
     p = os.path.join(ROOT, unit, "practice.json")
     raw = open(p).read()
     d = json.loads(raw)

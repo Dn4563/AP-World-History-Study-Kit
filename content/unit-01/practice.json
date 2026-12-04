@@ -1,0 +1,993 @@
+{
+ "sections": [
+  {
+   "name": "MCQ Set A",
+   "mode": "practice",
+   "tips": [
+    "Read the attribution line first: who is speaking, and from where. These are practice passages written from your notes.",
+    "Find the main idea of each paragraph before you look at the choices.",
+    "For \"best explained by\" questions, name the bigger development first (exams, tribute, mita, toleration, feudalism), then match it."
+   ],
+   "sources": {
+    "S1": {
+     "title": "A Song family's hopes",
+     "attr": "Practice passage in the voice of a Song Dynasty father writing to his son.",
+     "label": "Practice passage written from your class materials (study guide and cheat sheet); not a real quotation.",
+     "paras": [
+      "You must study the classics every day, as your grandfather did. Our family farms its own small fields, and we have no lord to speak for us. But the examinations do not ask whose son you are; they ask what you know. If you pass, you will wear the robes of an official, and our name will be honored in the village.",
+      "Do not envy the merchant's son with his silks. Wealth can be lost in one bad voyage, but learning stays with a man. Honor your mother and me by your effort, and one day you will serve the emperor."
+     ]
+    },
+    "S2": {
+     "title": "A traveler in Córdoba",
+     "attr": "Practice passage in the voice of a visiting scholar in al-Andalus.",
+     "label": "Practice passage written from your class materials (study guide and cheat sheet); not a real quotation.",
+     "paras": [
+      "In this city the library holds more books than I could read in ten lifetimes: works of the ancient Greeks, translated into Arabic, beside new books of medicine and mathematics. Muslim, Jewish and Christian scholars sit at the same tables.",
+      "The Jews and Christians here keep their own houses of worship. They pay a tax that Muslims do not pay, and in return the ruler protects them."
+     ]
+    },
+    "S3": {
+     "title": "An Inca official's report",
+     "attr": "Practice passage in the voice of an Inca provincial official.",
+     "label": "Practice passage written from your class materials (study guide and cheat sheet); not a real quotation.",
+     "paras": [
+      "This year our province sent its share of men to labor on the road through the mountain pass, as every province must. The bridge over the river has been rebuilt, and the emperor's soldiers can now cross in a single day.",
+      "The keepers of the knotted cords have recorded every household and every worker, so that no family gives more than its share and none gives less."
+     ]
+    }
+   },
+   "questions": [
+    {
+     "id": "A-1",
+     "type": "mcq",
+     "skill": "Claim in a source",
+     "topic": "Song China",
+     "stem": "Which claim does the father make about the examinations?",
+     "options": [
+      "They are open only to sons of officials",
+      "They mostly reward a family's wealth",
+      "They judge knowledge, not family",
+      "They test skill in trade and sailing"
+     ],
+     "ans": 2,
+     "exp": "\"The examinations do not ask whose son you are; they ask what you know.\"",
+     "why": [
+      "He says the exams do not ask whose son you are.",
+      "He contrasts learning with wealth.",
+      "",
+      "He tells his son to study the classics."
+     ],
+     "src": "S1"
+    },
+    {
+     "id": "A-2",
+     "type": "mcq",
+     "skill": "Context",
+     "topic": "Song China",
+     "stem": "The father's hopes are best explained by which feature of Song China?",
+     "options": [
+      "Only noble families could hold office",
+      "Merchants ranked above scholars",
+      "The Mongols chose all officials",
+      "Even peasants could sit the exam"
+     ],
+     "ans": 3,
+     "exp": "Song exams were open to peasants, which allowed some social mobility.",
+     "why": [
+      "The passage shows a farming family hoping for office.",
+      "The father ranks learning above wealth.",
+      "The Song chose officials by exam.",
+      ""
+     ],
+     "src": "S1"
+    },
+    {
+     "id": "A-3",
+     "type": "mcq",
+     "skill": "Values",
+     "topic": "Song China",
+     "stem": "\"Honor your mother and me by your effort\" most directly reflects:",
+     "options": [
+      "Divine right",
+      "Bhakti devotion",
+      "Filial piety",
+      "Feudal loyalty to a lord"
+     ],
+     "ans": 2,
+     "exp": "Duty to parents is filial piety, a Neo-Confucian value.",
+     "why": [
+      "That is about kings.",
+      "A Hindu movement.",
+      "",
+      "He mentions no lord to serve."
+     ],
+     "src": "S1"
+    },
+    {
+     "id": "A-4",
+     "type": "mcq",
+     "skill": "Claim in a source",
+     "topic": "Dar al-Islam",
+     "stem": "Which development does the first paragraph best illustrate?",
+     "options": [
+      "The spread of woodblock printing to Spain",
+      "Muslim scholars preserving Greek works",
+      "The Crusades ending learning in Spain",
+      "The caste system in al-Andalus"
+     ],
+     "ans": 1,
+     "exp": "Greek works translated into Arabic sat in Córdoba's library.",
+     "why": [
+      "The passage is about translated books, not printing.",
+      "",
+      "Learning is thriving.",
+      "Not related."
+     ],
+     "src": "S2"
+    },
+    {
+     "id": "A-5",
+     "type": "mcq",
+     "skill": "Causation",
+     "topic": "Dar al-Islam",
+     "stem": "The arrangement in the second paragraph is best explained by:",
+     "options": [
+      "Muslim rule over protected peoples",
+      "Feudal ties between lords and vassals",
+      "A Christian king ruling al-Andalus",
+      "The tributary system of China"
+     ],
+     "ans": 0,
+     "exp": "Jews and Christians kept their faith by paying a tax.",
+     "why": [
+      "",
+      "It is a tax for protection, not land for service.",
+      "Al-Andalus was Muslim-ruled.",
+      "Different region and system."
+     ],
+     "src": "S2"
+    },
+    {
+     "id": "A-6",
+     "type": "mcq",
+     "skill": "Comparison",
+     "topic": "Dar al-Islam",
+     "stem": "Compared with medieval Europe, the treatment of Jews in the passage is:",
+     "options": [
+      "More tolerant",
+      "More hostile",
+      "The same as in Europe",
+      "Ruled by caste"
+     ],
+     "ans": 0,
+     "exp": "Muslim states treated Jews as protected people; Europe saw antisemitism.",
+     "why": [
+      "",
+      "The passage shows protection.",
+      "Europe saw antisemitism.",
+      "Not related."
+     ],
+     "src": "S2"
+    },
+    {
+     "id": "A-7",
+     "type": "mcq",
+     "skill": "Claim in a source",
+     "topic": "The Americas",
+     "stem": "The road work described in the first paragraph is an example of:",
+     "options": [
+      "The mita system",
+      "The Aztec tribute system",
+      "Manorialism",
+      "The tributary system"
+     ],
+     "ans": 0,
+     "exp": "Provinces sending workers for public projects is the mita.",
+     "why": [
+      "",
+      "The province gives labor, not goods.",
+      "That is a European estate system.",
+      "That is China's system."
+     ],
+     "src": "S3"
+    },
+    {
+     "id": "A-8",
+     "type": "mcq",
+     "skill": "Purpose",
+     "topic": "The Americas",
+     "stem": "Why did the Inca need the \"knotted cords\" in the second paragraph?",
+     "options": [
+      "To write religious poetry and stories",
+      "To keep records of people and labor",
+      "To trade with China",
+      "To replace the road network"
+     ],
+     "ans": 1,
+     "exp": "Quipu kept number records without a written alphabet.",
+     "why": [
+      "They recorded households and workers.",
+      "",
+      "No contact.",
+      "They tracked labor for the roads."
+     ],
+     "src": "S3"
+    },
+    {
+     "id": "A-9",
+     "type": "mcq",
+     "skill": "Comparison",
+     "topic": "The Americas",
+     "stem": "The passage best supports which comparison?",
+     "options": [
+      "The Maya had a stronger central government than the Inca",
+      "Both relied on tribute in goods",
+      "Neither built roads",
+      "Inca rule was more centralized than Maya rule"
+     ],
+     "ans": 3,
+     "exp": "Provinces, governors, roads and records show a strong center.",
+     "why": [
+      "The Maya were separate city-states.",
+      "The Inca used labor.",
+      "The Inca built roads.",
+      ""
+     ],
+     "src": "S3"
+    },
+    {
+     "id": "A-10",
+     "type": "mcq",
+     "skill": "Comparison",
+     "topic": "Africa",
+     "stem": "Which was a similarity between Mali and Song China in this period?",
+     "options": [
+      "Both chose officials by Confucian exams",
+      "Both grew rich from trade",
+      "Both were feudal states with serfs",
+      "Both practiced foot binding"
+     ],
+     "ans": 1,
+     "exp": "Mali's trans-Saharan trade and Song exports both brought wealth.",
+     "why": [
+      "Only China did.",
+      "",
+      "That describes Europe.",
+      "Only China."
+     ]
+    }
+   ]
+  },
+  {
+   "name": "SAQs",
+   "mode": "practice",
+   "tips": [
+    "Use TEA for every part: T = Topic sentence (answer the question directly), E = Evidence (a specific person, place, term or detail), A = Analysis (explain how it proves your point, using \"because,\" \"which led to\" or \"this allowed\").",
+    "Label your answers A, B and C and write in complete sentences. No introduction or thesis.",
+    "\"Identify\" means name it. \"Explain\" means show how or why.",
+    "Stay inside about 1200 to 1450 unless the question says otherwise."
+   ],
+   "sources": {
+    "S1": {
+     "title": "A Song family's hopes",
+     "attr": "Practice passage in the voice of a Song Dynasty father writing to his son.",
+     "label": "Practice passage written from your class materials (study guide and cheat sheet); not a real quotation.",
+     "paras": [
+      "You must study the classics every day, as your grandfather did. Our family farms its own small fields, and we have no lord to speak for us. But the examinations do not ask whose son you are; they ask what you know. If you pass, you will wear the robes of an official, and our name will be honored in the village.",
+      "Do not envy the merchant's son with his silks. Wealth can be lost in one bad voyage, but learning stays with a man. Honor your mother and me by your effort, and one day you will serve the emperor."
+     ]
+    },
+    "S2": {
+     "title": "A traveler in Córdoba",
+     "attr": "Practice passage in the voice of a visiting scholar in al-Andalus.",
+     "label": "Practice passage written from your class materials (study guide and cheat sheet); not a real quotation.",
+     "paras": [
+      "In this city the library holds more books than I could read in ten lifetimes: works of the ancient Greeks, translated into Arabic, beside new books of medicine and mathematics. Muslim, Jewish and Christian scholars sit at the same tables.",
+      "The Jews and Christians here keep their own houses of worship. They pay a tax that Muslims do not pay, and in return the ruler protects them."
+     ]
+    }
+   },
+   "questions": [
+    {
+     "id": "SAQ1",
+     "type": "saq",
+     "src": "S1",
+     "lead": "Using the passage, answer (A), (B), and (C).",
+     "parts": [
+      {
+       "k": "A",
+       "prompt": "Identify one way the father believes his son can improve the family's status.",
+       "skill": "Identifying a claim from a source",
+       "model": "The father believes his son can improve the family's status by passing the civil service examinations. He says the exams ask what you know, not whose son you are. Passing would make his son an official and bring honor to the family.",
+       "earns": "You name passing the exams (or studying the classics) to become an official.",
+       "weak": "\"By working hard.\" Too general; name the exam or official post.",
+       "tea": [
+        "The father believes his son can improve the family's status by passing the civil service examinations.",
+        "He says the exams ask what you know, not whose son you are.",
+        "Passing would make his son an official and bring honor to the family."
+       ],
+       "check": [
+        [
+         "exam",
+         "exams",
+         "examination",
+         "examinations",
+         "official",
+         "classics",
+         "study"
+        ]
+       ],
+       "checkLabels": [
+        "Names the exams or becoming an official"
+       ]
+      },
+      {
+       "k": "B",
+       "prompt": "Explain one reason the Song Dynasty chose officials through examinations.",
+       "skill": "Explaining a cause",
+       "model": "The Song chose officials through the civil service exam because it created a meritocracy. Officials earned their posts by ability, so they owed their position to the state rather than to powerful families, which kept them loyal to the dynasty.",
+       "earns": "You name merit (a meritocracy, ability) or loyalty to the state and explain how exams helped.",
+       "weak": "\"Because it was a rule.\" Explain why the rule helped the state.",
+       "tea": [
+        "The Song chose officials through the civil service exam because it created a meritocracy.",
+        "The Song chose officials through the civil service exam because it created a meritocracy.",
+        "Officials earned their posts by ability, so they owed their position to the state rather than to powerful families, which kept them loyal to the dynasty."
+       ],
+       "check": [
+        [
+         "merit",
+         "meritocracy",
+         "ability",
+         "loyal",
+         "loyalty",
+         "trained",
+         "talent"
+        ],
+        [
+         "because",
+         "as",
+         "sparking",
+         "angered",
+         "drained",
+         "weakened",
+         "divided",
+         "created",
+         "spread",
+         "ended",
+         "so",
+         "so that",
+         "which",
+         "this meant",
+         "this let",
+         "this made",
+         "this gave",
+         "this allowed",
+         "led to",
+         "leading to",
+         "allowed",
+         "let",
+         "made",
+         "helped",
+         "as a result",
+         "therefore",
+         "since",
+         "meaning",
+         "caused",
+         "resulted",
+         "enabled",
+         "by",
+         "through"
+        ]
+       ],
+       "checkLabels": [
+        "Names merit, ability or loyalty to the state",
+        "Explains how or why (because, so, which, led to)"
+       ]
+      },
+      {
+       "k": "C",
+       "prompt": "Explain one limit on social mobility in Song China.",
+       "skill": "Explaining a limit",
+       "model": "One limit was that studying for the exam took years, and most peasant families could not afford to spare a son from farm work. So even though peasants were allowed to take the exam, few could actually rise.",
+       "earns": "You name the cost or time of study (or that women could not take the exam) and explain why it limited mobility.",
+       "weak": "\"Peasants were poor.\" Connect poverty to the years of study.",
+       "tea": [
+        "One limit was that studying for the exam took years, and most peasant families could not afford to spare a son from farm work.",
+        "One limit was that studying for the exam took years, and most peasant families could not afford to spare a son from farm work.",
+        "So even though peasants were allowed to take the exam, few could actually rise."
+       ],
+       "check": [
+        [
+         "years",
+         "time",
+         "afford",
+         "cost",
+         "money",
+         "poor",
+         "farm work",
+         "women"
+        ],
+        [
+         "because",
+         "as",
+         "sparking",
+         "angered",
+         "drained",
+         "weakened",
+         "divided",
+         "created",
+         "spread",
+         "ended",
+         "so",
+         "so that",
+         "which",
+         "this meant",
+         "this let",
+         "this made",
+         "this gave",
+         "this allowed",
+         "led to",
+         "leading to",
+         "allowed",
+         "let",
+         "made",
+         "helped",
+         "as a result",
+         "therefore",
+         "since",
+         "meaning",
+         "caused",
+         "resulted",
+         "enabled",
+         "by",
+         "through"
+        ]
+       ],
+       "checkLabels": [
+        "Names a limit (years of study, cost, women excluded)",
+        "Explains how or why (because, so, which, led to)"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "SAQ2",
+     "type": "saq",
+     "src": "S2",
+     "lead": "Using the passage, answer (A), (B), and (C).",
+     "parts": [
+      {
+       "k": "A",
+       "prompt": "Describe one way the passage shows Dar al-Islam as a center of learning.",
+       "skill": "Describing a source",
+       "model": "The passage shows Dar al-Islam as a center of learning through Córdoba's huge library. It holds Greek works translated into Arabic and new books on medicine and mathematics, which shows scholars collecting and adding to knowledge.",
+       "earns": "You describe the library, translated Greek works, or books on medicine and mathematics.",
+       "weak": "\"There were books.\" Say what kind and why it matters.",
+       "tea": [
+        "The passage shows Dar al-Islam as a center of learning through Córdoba's huge library.",
+        "The passage shows Dar al-Islam as a center of learning through Córdoba's huge library.",
+        "It holds Greek works translated into Arabic and new books on medicine and mathematics, which shows scholars collecting and adding to knowledge."
+       ],
+       "check": [
+        [
+         "library",
+         "greek",
+         "translated",
+         "medicine",
+         "mathematics",
+         "books",
+         "scholars"
+        ]
+       ],
+       "checkLabels": [
+        "Names a sign of learning (the library, Greek works, medicine, math)"
+       ]
+      },
+      {
+       "k": "B",
+       "prompt": "Explain how the arrangement in the second paragraph helped Muslim rulers govern diverse peoples.",
+       "skill": "Explaining a policy",
+       "model": "Letting Jews and Christians keep their faith if they paid a tax helped Muslim rulers govern diverse peoples because it avoided forced conversion. This toleration reduced resistance, and the tax also brought in revenue for the state.",
+       "earns": "You name toleration or the tax on protected peoples and explain how it helped (less resistance, revenue).",
+       "weak": "\"They were nice.\" Explain how the policy helped rulers.",
+       "tea": [
+        "Letting Jews and Christians keep their faith if they paid a tax helped Muslim rulers govern diverse peoples because it avoided forced conversion.",
+        "Letting Jews and Christians keep their faith if they paid a tax helped Muslim rulers govern diverse peoples because it avoided forced conversion.",
+        "This toleration reduced resistance, and the tax also brought in revenue for the state."
+       ],
+       "check": [
+        [
+         "tax",
+         "toleration",
+         "tolerance",
+         "tolerated",
+         "protected",
+         "protection",
+         "keep their faith",
+         "forced conversion"
+        ],
+        [
+         "because",
+         "as",
+         "sparking",
+         "angered",
+         "drained",
+         "weakened",
+         "divided",
+         "created",
+         "spread",
+         "ended",
+         "so",
+         "so that",
+         "which",
+         "this meant",
+         "this let",
+         "this made",
+         "this gave",
+         "this allowed",
+         "led to",
+         "leading to",
+         "allowed",
+         "let",
+         "made",
+         "helped",
+         "as a result",
+         "therefore",
+         "since",
+         "meaning",
+         "caused",
+         "resulted",
+         "enabled",
+         "by",
+         "through"
+        ]
+       ],
+       "checkLabels": [
+        "Names the tax or toleration",
+        "Explains how or why (because, so, which, led to)"
+       ]
+      },
+      {
+       "k": "C",
+       "prompt": "Explain one effect of Muslim scholarship on another region.",
+       "skill": "Explaining an effect",
+       "model": "Muslim scholars preserved Greek and Latin works, which later reached Europe. These texts helped make Europe's Renaissance possible, as Europeans rediscovered classical philosophy and science.",
+       "earns": "You name an effect elsewhere (the Renaissance in Europe, the spread of Indian numerals) and explain the link.",
+       "weak": "\"It helped the world.\" Name the region and effect.",
+       "tea": [
+        "Muslim scholars preserved Greek and Latin works, which later reached Europe.",
+        "Muslim scholars preserved Greek and Latin works, which later reached Europe.",
+        "These texts helped make Europe's Renaissance possible, as Europeans rediscovered classical philosophy and science."
+       ],
+       "check": [
+        [
+         "renaissance",
+         "europe",
+         "numerals",
+         "scientific revolution"
+        ],
+        [
+         "because",
+         "as",
+         "sparking",
+         "angered",
+         "drained",
+         "weakened",
+         "divided",
+         "created",
+         "spread",
+         "ended",
+         "so",
+         "so that",
+         "which",
+         "this meant",
+         "this let",
+         "this made",
+         "this gave",
+         "this allowed",
+         "led to",
+         "leading to",
+         "allowed",
+         "let",
+         "made",
+         "helped",
+         "as a result",
+         "therefore",
+         "since",
+         "meaning",
+         "caused",
+         "resulted",
+         "enabled",
+         "by",
+         "through"
+        ]
+       ],
+       "checkLabels": [
+        "Names an effect elsewhere (Europe's Renaissance, numerals)",
+        "Explains how or why (because, so, which, led to)"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "SAQ3",
+     "type": "saq",
+     "lead": "Answer (A), (B), and (C).",
+     "parts": [
+      {
+       "k": "A",
+       "prompt": "Identify one way the Aztec Empire controlled conquered peoples.",
+       "skill": "Identifying a method of rule",
+       "model": "The Aztec Empire controlled conquered peoples by demanding tribute. The capital, Tenochtitlan, collected crops, goods and sacrificial victims from the provinces.",
+       "earns": "You name tribute (or sacrifice used as a threat).",
+       "weak": "\"By being strong.\" Name the method.",
+       "tea": [
+        "The Aztec Empire controlled conquered peoples by demanding tribute.",
+        "The Aztec Empire controlled conquered peoples by demanding tribute.",
+        "The capital, Tenochtitlan, collected crops, goods and sacrificial victims from the provinces."
+       ],
+       "check": [
+        [
+         "tribute",
+         "sacrifice",
+         "sacrifices"
+        ]
+       ],
+       "checkLabels": [
+        "Names tribute or sacrifice"
+       ]
+      },
+      {
+       "k": "B",
+       "prompt": "Explain one difference between Aztec and Inca methods of rule.",
+       "skill": "Comparison",
+       "model": "The Aztecs took tribute in goods, while the Inca required labor through the mita system. Because the Inca also had four provinces with governors linked by roads, their rule was more centralized than the Aztecs'.",
+       "earns": "You contrast tribute with mita labor (or loose Aztec rule with Inca provinces and governors).",
+       "weak": "\"The Inca were bigger.\" Compare the methods.",
+       "tea": [
+        "The Aztecs took tribute in goods, while the Inca required labor through the mita system.",
+        "The Aztecs took tribute in goods, while the Inca required labor through the mita system.",
+        "Because the Inca also had four provinces with governors linked by roads, their rule was more centralized than the Aztecs'."
+       ],
+       "check": [
+        [
+         "mita",
+         "labor",
+         "provinces",
+         "governors",
+         "roads",
+         "centralized"
+        ],
+        [
+         "tribute",
+         "goods",
+         "aztec",
+         "aztecs"
+        ]
+       ],
+       "checkLabels": [
+        "Inca side (mita labor, provinces, governors)",
+        "Aztec side (tribute in goods)"
+       ]
+      },
+      {
+       "k": "C",
+       "prompt": "Explain one reason for the decline of either the Aztec or the Inca Empire.",
+       "skill": "Explaining a cause",
+       "model": "The Inca declined because the emperor split the empire between his sons, which caused a civil war. This war weakened the Inca just as Spanish disease and violence arrived, so they could not resist.",
+       "earns": "You name a cause (Aztec: rebellion against tribute and sacrifice, Spanish disease and violence; Inca: civil war, Spanish disease and violence) and explain it.",
+       "weak": "\"They lost.\" Give a cause.",
+       "tea": [
+        "The Inca declined because the emperor split the empire between his sons, which caused a civil war.",
+        "The Inca declined because the emperor split the empire between his sons, which caused a civil war.",
+        "This war weakened the Inca just as Spanish disease and violence arrived, so they could not resist."
+       ],
+       "check": [
+        [
+         "civil war",
+         "sons",
+         "rebellion",
+         "rebelled",
+         "spanish",
+         "disease",
+         "violence"
+        ],
+        [
+         "because",
+         "as",
+         "sparking",
+         "angered",
+         "drained",
+         "weakened",
+         "divided",
+         "created",
+         "spread",
+         "ended",
+         "so",
+         "so that",
+         "which",
+         "this meant",
+         "this let",
+         "this made",
+         "this gave",
+         "this allowed",
+         "led to",
+         "leading to",
+         "allowed",
+         "let",
+         "made",
+         "helped",
+         "as a result",
+         "therefore",
+         "since",
+         "meaning",
+         "caused",
+         "resulted",
+         "enabled",
+         "by",
+         "through"
+        ]
+       ],
+       "checkLabels": [
+        "Names a cause (civil war, rebellion, Spanish disease or violence)",
+        "Explains how or why (because, so, which, led to)"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Mock MCQs",
+   "mode": "exam",
+   "exam": "Mock test",
+   "examTips": [
+    "Treat this like the real test: Timer on, Shuffle off, all questions without looking anything up.",
+    "Aim for about one minute per question. Flag hard ones and come back.",
+    "Then use Retest Missed Questions."
+   ],
+   "tips": [
+    "Read the attribution line first: who is speaking, and from where. These are practice passages written from your notes.",
+    "Find the main idea of each paragraph before you look at the choices.",
+    "For \"best explained by\" questions, name the bigger development first (exams, tribute, mita, toleration, feudalism), then match it."
+   ],
+   "sources": {
+    "S4": {
+     "title": "A manor in a hard year",
+     "attr": "Practice passage in the voice of a steward on a European manor.",
+     "label": "Practice passage written from your class materials (study guide and cheat sheet); not a real quotation.",
+     "paras": [
+      "The serfs have planted the three fields in turn, as is the custom, leaving one to rest. Yet the cold came early this year and the harvest was thin. Some families have fled to the town, where the burghers pay for labor, and the lord fears there will be too few hands for the spring plowing."
+     ]
+    },
+    "S5": {
+     "title": "A griot's song",
+     "attr": "Practice passage in the style of a West African griot's praise song.",
+     "label": "Practice passage written from your class materials (study guide and cheat sheet); not a real quotation.",
+     "paras": [
+      "Listen, for I keep the words of the fathers. Before the merchants came with their camels and their salt, before the gold road reached the north, our people were families under their elders. From those families grew a kingdom, and from that kingdom a king whose gold was known across the desert."
+     ]
+    }
+   },
+   "questions": [
+    {
+     "id": "M-1",
+     "type": "mcq",
+     "skill": "Claim in a source",
+     "topic": "Europe",
+     "stem": "The farming method in the passage is the:",
+     "options": [
+      "Three-field system",
+      "Chinampa floating garden system",
+      "Terrace farming",
+      "Mita labor system"
+     ],
+     "ans": 0,
+     "exp": "Rotating three fields, leaving one to rest.",
+     "why": [
+      "",
+      "That is Aztec.",
+      "That is Inca.",
+      "That is Inca labor."
+     ],
+     "src": "S4"
+    },
+    {
+     "id": "M-2",
+     "type": "mcq",
+     "skill": "Causation",
+     "topic": "Europe",
+     "stem": "Which development best explains the thin harvest?",
+     "options": [
+      "The Great Schism in the Church",
+      "The Crusades",
+      "Magna Carta",
+      "The Little Ice Age"
+     ],
+     "ans": 3,
+     "exp": "Colder temperatures cut harvests.",
+     "why": [
+      "A religious split.",
+      "Not about weather.",
+      "A political document.",
+      ""
+     ],
+     "src": "S4"
+    },
+    {
+     "id": "M-3",
+     "type": "mcq",
+     "skill": "Effect",
+     "topic": "Europe",
+     "stem": "Serfs leaving for towns where burghers paid for labor most likely:",
+     "options": [
+      "Strengthened the lord's control",
+      "Ended trade in the towns",
+      "Restored the Abbasid Caliphate",
+      "Weakened the manor system"
+     ],
+     "ans": 3,
+     "exp": "Losing labor undermined manorialism and feudalism.",
+     "why": [
+      "Fewer serfs weakens the lord.",
+      "Towns grew.",
+      "Not related.",
+      ""
+     ],
+     "src": "S4"
+    },
+    {
+     "id": "M-4",
+     "type": "mcq",
+     "skill": "Sourcing",
+     "topic": "Africa",
+     "stem": "The griot's song is best used as evidence that West African history was:",
+     "options": [
+      "Recorded in Chinese characters",
+      "Passed on orally",
+      "Written on quipu strings",
+      "Kept only in Arabic books"
+     ],
+     "ans": 1,
+     "exp": "Griots kept history by memory and song.",
+     "why": [
+      "Not West African.",
+      "",
+      "That is Inca.",
+      "The song is oral history."
+     ],
+     "src": "S5"
+    },
+    {
+     "id": "M-5",
+     "type": "mcq",
+     "skill": "Continuity and change",
+     "topic": "Africa",
+     "stem": "The song describes a change from:",
+     "options": [
+      "A kingdom to scattered city-states",
+      "Islam to animism",
+      "Kin-based families to a kingdom",
+      "Sea trade to farming"
+     ],
+     "ans": 2,
+     "exp": "Kin-based networks grew into larger kingdoms.",
+     "why": [
+      "It is the reverse.",
+      "Not described.",
+      "",
+      "Not described."
+     ],
+     "src": "S5"
+    },
+    {
+     "id": "M-6",
+     "type": "mcq",
+     "skill": "Context",
+     "topic": "Africa",
+     "stem": "The \"gold road\" to the north refers to:",
+     "options": [
+      "Trans-Saharan trade routes",
+      "The Silk Roads across Central Asia",
+      "The Inca road network",
+      "The Grand Canal"
+     ],
+     "ans": 0,
+     "exp": "Camel caravans carried gold north across the Sahara.",
+     "why": [
+      "",
+      "That is in Asia.",
+      "Wrong continent.",
+      "That is in China."
+     ],
+     "src": "S5"
+    },
+    {
+     "id": "M-7",
+     "type": "mcq",
+     "skill": "Comparison",
+     "topic": "South Asia",
+     "stem": "Which is the BEST comparison of Srivijaya and the Khmer Empire?",
+     "options": [
+      "One was sea-based, the other land-based",
+      "Both were Muslim sultanates in India",
+      "Both ruled through China's civil service exam",
+      "Both were feudal European states"
+     ],
+     "ans": 0,
+     "exp": "Srivijaya ruled the sea; the Khmer were a land empire.",
+     "why": [
+      "",
+      "Both were in Southeast Asia, not Muslim.",
+      "That is China.",
+      "Wrong region."
+     ]
+    },
+    {
+     "id": "M-8",
+     "type": "mcq",
+     "skill": "Causation",
+     "topic": "South Asia",
+     "stem": "Why did many people in India convert to Islam?",
+     "options": [
+      "To take China's civil service exam",
+      "To escape low caste status",
+      "Because Islam required a caste",
+      "To join the Rajput nobles"
+     ],
+     "ans": 1,
+     "exp": "Islam offered a way out of the rigid caste system.",
+     "why": [
+      "Not relevant.",
+      "",
+      "Islam had no caste.",
+      "Not the reason given."
+     ]
+    },
+    {
+     "id": "M-9",
+     "type": "mcq",
+     "skill": "Continuity and change",
+     "topic": "East Asia",
+     "stem": "Which is the best example of continuity in Japan?",
+     "options": [
+      "Adopting Confucian ideas from Song China",
+      "Shinto beliefs lasting beside Buddhism",
+      "Learning woodblock printing",
+      "The rise of the shogun"
+     ],
+     "ans": 1,
+     "exp": "Shinto continued even as Japan borrowed from China.",
+     "why": [
+      "That is change.",
+      "",
+      "That is change.",
+      "That is change."
+     ]
+    },
+    {
+     "id": "M-10",
+     "type": "mcq",
+     "skill": "Causation",
+     "topic": "Dar al-Islam",
+     "stem": "Which factor best explains why Islam spread into South and Southeast Asia?",
+     "options": [
+      "Forced conversion by Abbasid armies",
+      "The civil service exam",
+      "Trade carried by Muslim merchants",
+      "Inca roads"
+     ],
+     "ans": 2,
+     "exp": "Respected Muslim merchants carried their faith along trade routes.",
+     "why": [
+      "Conversion was rarely forced.",
+      "That is China.",
+      "",
+      "Wrong continent."
+     ]
+    }
+   ]
+  }
+ ]
+}

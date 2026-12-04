@@ -6,8 +6,23 @@
   "accent": "#8E3B2F",
   "accentDark": "#E08A7B",
   "examTab": "Mock test",
-  "midterm": {"date": "2026-12-15", "time": "8–10 A.M.", "extraTime": "Extended time: until 11 A.M. (+50%) or 12 P.M. (+100%)", "mins": 120, "mc": 40, "verify": "Date and time: school schedule (History day). Format and units not known yet; mock is a 40-question placeholder."},
+  "midterm": {
+    "date": "2026-12-15",
+    "time": "8–10 A.M.",
+    "extraTime": "Extended time: until 11 A.M. (+50%) or 12 P.M. (+100%)",
+    "mins": 120,
+    "mc": 40,
+    "verify": "Date and time: school schedule (History day). Format and units not known yet; mock is a 40-question placeholder."
+  },
   "units": [
+    {
+      "id": "u1",
+      "dir": "unit-01",
+      "label": "Unit 1",
+      "title": "The Global Tapestry",
+      "blurb": "About 1200 to 1450: Song China and its neighbors, Dar al-Islam, South and Southeast Asia, the Americas, Africa and Europe, and how states in each region held power (from the Unit 1 study guide and cheat sheet).",
+      "learnMix": true
+    },
     {
       "id": "u2",
       "dir": "unit-02",

@@ -1,0 +1,223 @@
+{
+ "flows": [
+  {
+   "id": "FC1",
+   "title": "Why Song China grew",
+   "deck": 1,
+   "steps": [
+    "Irrigation, manure, heavy plows",
+    "More food",
+    "More people",
+    "Grand Canal and trade grow",
+    "Richer, more commercial economy"
+   ]
+  },
+  {
+   "id": "FC2",
+   "title": "How a Song official rose",
+   "deck": 1,
+   "steps": [
+    "Years of Confucian study",
+    "Civil service exam",
+    "Office in the bureaucracy",
+    "Status for the family (scholar-gentry)"
+   ]
+  },
+  {
+   "id": "FC3",
+   "title": "From Abbasids to three empires",
+   "deck": 3,
+   "steps": [
+    "Abbasid Caliphate declines",
+    "Seljuk Turks and Mamluks hold power",
+    "Mongols take over",
+    "Ottoman, Safavid and Mughal empires (Unit 3)"
+   ]
+  },
+  {
+   "id": "FC4",
+   "title": "Why the Aztecs fell",
+   "deck": 5,
+   "steps": [
+    "Tribute and sacrifice demanded from provinces",
+    "Resentment and rebellion",
+    "Spanish disease and violence",
+    "Empire collapses"
+   ]
+  },
+  {
+   "id": "FC5",
+   "title": "Feudal ties",
+   "deck": 7,
+   "steps": [
+    "King grants land to lords",
+    "Lords give land to knights for service",
+    "Serfs farm the manor",
+    "Lord protects the manor"
+   ]
+  }
+ ],
+ "tables": [
+  {
+   "title": "How the Americas were ruled",
+   "deck": 5,
+   "rows": [
+    [
+     "",
+     "Maya",
+     "Aztec",
+     "Inca"
+    ],
+    [
+     "Government",
+     "City-states, no center",
+     "Emperor, central government",
+     "Four provinces with governors"
+    ],
+    [
+     "Control",
+     "Kings claim divine descent",
+     "Tribute from provinces",
+     "Mita labor, roads"
+    ],
+    [
+     "Records",
+     "Glyphs, zero",
+     "Ideographs",
+     "Quipu"
+    ],
+    [
+     "Farming",
+     "Rely on city-state trade",
+     "Chinampas",
+     "Terraces"
+    ],
+    [
+     "Decline",
+     "Trade, famine, deforestation, war",
+     "Rebellion, Spanish",
+     "Civil war, Spanish"
+    ]
+   ]
+  },
+  {
+   "title": "China's neighbors",
+   "deck": 2,
+   "rows": [
+    [
+     "",
+     "Borrowed from China",
+     "Kept or changed"
+    ],
+    [
+     "Japan",
+     "Buddhism, Confucianism, printing, court style",
+     "Shinto, Tale of Genji, shogun and feudal lords"
+    ],
+    [
+     "Korea",
+     "Central government, Confucian and Buddhist beliefs, writing",
+     "Own alphabet (1400s), strong nobles"
+    ],
+    [
+     "Vietnam",
+     "Writing, architecture",
+     "Least sinified; rebelled; women more independent"
+    ]
+   ]
+  },
+  {
+   "title": "Africa's regions",
+   "deck": 6,
+   "rows": [
+    [
+     "Region",
+     "Land",
+     "Trade"
+    ],
+    [
+     "North",
+     "Desert",
+     "Camels, caravanserai, trans-Saharan routes"
+    ],
+    [
+     "West",
+     "Grasslands",
+     "Gold, ivory, salt (Ghana, Mali)"
+    ],
+    [
+     "East",
+     "Coast",
+     "Indian Ocean; gold and enslaved people; Swahili"
+    ],
+    [
+     "Central",
+     "Rainforest",
+     ""
+    ]
+   ]
+  }
+ ],
+ "cheat": [
+  {
+   "title": "Unit 1 in one sentence",
+   "kind": "list",
+   "items": [
+    "Between about 1200 and 1450, states in every region used religion, trade and new ways of governing to hold power: Song China's bureaucracy, Muslim learning and tolerance, Hindu and Buddhist kingdoms, American theocracies, African trading kingdoms and European feudalism."
+   ]
+  },
+  {
+   "title": "Ways states kept power",
+   "kind": "list",
+   "items": [
+    "Song: exams and a trained bureaucracy.",
+    "Aztec: tribute. Inca: mita labor and roads.",
+    "Maya kings and European monarchs: claims to divine backing.",
+    "Europe and Japan: feudal lords and land."
+   ]
+  },
+  {
+   "title": "Religion and region",
+   "kind": "table",
+   "rows": [
+    [
+     "Region",
+     "Main beliefs"
+    ],
+    [
+     "China",
+     "Neo-Confucianism, Buddhism, Daoism"
+    ],
+    [
+     "Japan",
+     "Shinto, Buddhism"
+    ],
+    [
+     "South Asia",
+     "Hinduism, Buddhism, Islam"
+    ],
+    [
+     "Southeast Asia",
+     "Hinduism, Buddhism, later Islam"
+    ],
+    [
+     "Africa",
+     "Animism, Islam, Christianity"
+    ],
+    [
+     "Europe",
+     "Catholic West, Orthodox East"
+    ]
+   ]
+  },
+  {
+   "title": "Easy to mix up",
+   "kind": "list",
+   "items": [
+    "Tribute (Aztec: goods) vs. mita (Inca: labor).",
+    "Srivijaya and Majapahit (sea) vs. Khmer (land).",
+    "Delhi Sultanate (Muslim, north India) vs. Chola and Vijayanagara (south, more stable)."
+   ]
+  }
+ ]
+}

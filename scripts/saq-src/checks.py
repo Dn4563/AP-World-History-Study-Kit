@@ -69,4 +69,14 @@ C = {
  ("unit-03", "MSAQ3", "A"): [[["equal", "equality", "caste", "one god", "devotion", "hindus and muslims", "ritual"]], ["Names a teaching from the passage (equality, rejecting caste, one God)"]],
  ("unit-03", "MSAQ3", "B"): [[["hindu", "hindus", "hinduism"], ["muslim", "muslims", "islam"], WHY], ["Mentions Hinduism", "Mentions Islam", WHY_L]],
  ("unit-03", "MSAQ3", "C"): [[["akbar", "support", "land grants", "tolerance"], ["jahangir", "arjan", "persecution", "executed", "aurangzeb", "khalsa"]], ["Before: Akbar's support", "After: persecution (Jahangir, Guru Arjan, Aurangzeb)"]],
+ # ---------- Unit 1 ----------
+ ("unit-01", "SAQ1", "A"): [[["exam", "exams", "examination", "examinations", "official", "classics", "study"]], ["Names the exams or becoming an official"]],
+ ("unit-01", "SAQ1", "B"): [[["merit", "meritocracy", "ability", "loyal", "loyalty", "trained", "talent"], WHY], ["Names merit, ability or loyalty to the state", WHY_L]],
+ ("unit-01", "SAQ1", "C"): [[["years", "time", "afford", "cost", "money", "poor", "farm work", "women"], WHY], ["Names a limit (years of study, cost, women excluded)", WHY_L]],
+ ("unit-01", "SAQ2", "A"): [[["library", "greek", "translated", "medicine", "mathematics", "books", "scholars"]], ["Names a sign of learning (the library, Greek works, medicine, math)"]],
+ ("unit-01", "SAQ2", "B"): [[["tax", "toleration", "tolerance", "tolerated", "protected", "protection", "keep their faith", "forced conversion"], WHY], ["Names the tax or toleration", WHY_L]],
+ ("unit-01", "SAQ2", "C"): [[["renaissance", "europe", "numerals", "scientific revolution"], WHY], ["Names an effect elsewhere (Europe's Renaissance, numerals)", WHY_L]],
+ ("unit-01", "SAQ3", "A"): [[["tribute", "sacrifice", "sacrifices"]], ["Names tribute or sacrifice"]],
+ ("unit-01", "SAQ3", "B"): [[["mita", "labor", "provinces", "governors", "roads", "centralized"], ["tribute", "goods", "aztec", "aztecs"]], ["Inca side (mita labor, provinces, governors)", "Aztec side (tribute in goods)"]],
+ ("unit-01", "SAQ3", "C"): [[["civil war", "sons", "rebellion", "rebelled", "spanish", "disease", "violence"], WHY], ["Names a cause (civil war, rebellion, Spanish disease or violence)", WHY_L]],
 }
