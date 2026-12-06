@@ -1,0 +1,884 @@
+{
+ "Cross-cultural diffusion (4.1)": [
+  {
+   "q": "European ships used a compass from China and an astrolabe improved by Islamic scholars. What does this best show?",
+   "right": "Technology spreading between cultures",
+   "wrong": [
+    [
+     "Europe inventing all of its sea tools alone",
+     "Your sheet says Europe adopted and improved most of them."
+    ],
+    [
+     "China refusing all contact with Europe",
+     "The compass did reach Europe."
+    ],
+    [
+     "Sailors giving up on ocean navigation",
+     "These tools made ocean voyages possible."
+    ]
+   ],
+   "exp": "Tools from China and the Islamic world reached Europe through contact: cross-cultural diffusion."
+  }
+ ],
+ "Islamic scholarship (4.1)": [
+  {
+   "q": "Why did Muslim scholars matter to Portuguese sailors in the 1400s?",
+   "right": "They preserved and grew sea-useful science",
+   "wrong": [
+    [
+     "They captained most Portuguese ships to Asia",
+     "Not in your sheet."
+    ],
+    [
+     "They built the first galleons for Spain",
+     "The galleon came from Spain."
+    ],
+    [
+     "They banned the astrolabe in Europe",
+     "They improved the astrolabe."
+    ]
+   ],
+   "exp": "Astronomy, math and geography from the Islamic world fed European navigation."
+  }
+ ],
+ "Al-Idrisi's world map": [
+  {
+   "q": "A map made in 1154 helped shape European plans centuries later. What does this show?",
+   "right": "Islamic geography shaped exploration",
+   "wrong": [
+    [
+     "Europe had no interest in maps before 1500",
+     "Europeans used earlier maps."
+    ],
+    [
+     "Maps were only useful on land",
+     "Sailors used them to plan routes."
+    ],
+    [
+     "Chinese mapmakers drew the 1154 map",
+     "It was al-Idrisi's map, from Islamic geography."
+    ]
+   ],
+   "exp": "Al-Idrisi's map shows Islamic mapmaking influencing Europeans."
+  }
+ ],
+ "Zacuto's astronomical tables": [
+  {
+   "q": "A sailor has an astrolabe reading but needs to turn it into a position. What would help him most?",
+   "right": "Zacuto's astronomical tables",
+   "wrong": [
+    [
+     "A marine chronometer from England",
+     "That finds longitude, and was proven only in 1761."
+    ],
+    [
+     "A larger cargo hold",
+     "That carries goods; it doesn't find position."
+    ],
+    [
+     "A map of the Gulf Stream",
+     "That shows a current, not latitude."
+    ]
+   ],
+   "exp": "Zacuto's tables were used with the astrolabe to find latitude."
+  }
+ ],
+ "Adopted, not invented": [
+  {
+   "q": "A student writes: \"Europeans invented the compass and the astrolabe.\" What is the best correction?",
+   "right": "Europe adopted and improved them",
+   "wrong": [
+    [
+     "Both came from the Aztecs of Mexico",
+     "Not true; the compass came from China."
+    ],
+    [
+     "Both were invented after the year 1750",
+     "Both were in use well before then."
+    ],
+    [
+     "Neither tool was used at sea",
+     "Both were key sea tools."
+    ]
+   ],
+   "exp": "The compass came from China; the astrolabe was ancient and improved by Islamic scholars."
+  }
+ ],
+ "Caravel": [
+  {
+   "q": "Portugal wants a quick ship that can feel its way down an unknown coast. Which ship fits best?",
+   "right": "A caravel",
+   "wrong": [
+    [
+     "A galleon loaded with heavy cargo",
+     "A galleon was big and built for hauling."
+    ],
+    [
+     "A Dutch fluyt for bulk trade",
+     "A fluyt was a cargo ship."
+    ],
+    [
+     "A river canoe",
+     "Not built for the open ocean."
+    ]
+   ],
+   "exp": "Caravels were fast and nimble, made for exploring; Dias and da Gama used them."
+  }
+ ],
+ "Lateen sail": [
+  {
+   "q": "Why did adding a triangular sail help Portuguese captains?",
+   "right": "They could sail closer into the wind",
+   "wrong": [
+    [
+     "It let the ship carry much more cargo",
+     "That was the job of galleons and fluyts."
+    ],
+    [
+     "It showed them their latitude",
+     "That was the astrolabe."
+    ],
+    [
+     "It kept exact time at sea",
+     "That was the chronometer."
+    ]
+   ],
+   "exp": "The lateen sail let ships work against the wind, not only with it."
+  }
+ ],
+ "Sternpost rudder": [
+  {
+   "q": "Europe's ocean-going ships steered better because of a design borrowed from Asian and Islamic shipbuilders. Which one?",
+   "right": "The sternpost rudder",
+   "wrong": [
+    [
+     "The square sail of the Portuguese caravel",
+     "Square sails gave speed, not steering."
+    ],
+    [
+     "The marine chronometer",
+     "That kept time."
+    ],
+    [
+     "The Gulf Stream",
+     "That is a current."
+    ]
+   ],
+   "exp": "The sternpost rudder came from Asian and Islamic designs and improved control."
+  }
+ ],
+ "Galleon": [
+  {
+   "q": "Spain needs to move large loads of goods across an ocean and defend them. Which ship fits best?",
+   "right": "A galleon",
+   "wrong": [
+    [
+     "A caravel built for scouting coasts",
+     "Caravels were for exploring, not heavy cargo."
+    ],
+    [
+     "A small fishing boat",
+     "Too small for transoceanic trade."
+    ],
+    [
+     "A canoe",
+     "Not an ocean cargo ship."
+    ]
+   ],
+   "exp": "Galleons were large and armed, made for transoceanic trade on a large scale."
+  }
+ ],
+ "Carrack": [
+  {
+   "q": "Two of da Gama's ships to India were large three- or four-masted ships. What were they?",
+   "right": "Carracks",
+   "wrong": [
+    [
+     "Dutch fluyts with very small crews",
+     "Fluyts were Dutch cargo ships of the 1600s."
+    ],
+    [
+     "Galleys rowed by oarsmen",
+     "Not on your sheet."
+    ],
+    [
+     "Junks",
+     "Not on your sheet."
+    ]
+   ],
+   "exp": "Da Gama's fleet included two carracks."
+  }
+ ],
+ "Fluyt": [
+  {
+   "q": "How did the fluyt help the Dutch East India Company dominate trade in the 1600s?",
+   "right": "It cut the cost of shipping goods",
+   "wrong": [
+    [
+     "It was the fastest ship for exploring coasts",
+     "That describes the caravel."
+    ],
+    [
+     "It carried the most cannons of any ship",
+     "It was a cargo ship."
+    ],
+    [
+     "It found longitude",
+     "That was the chronometer."
+    ]
+   ],
+   "exp": "Big loads with a small crew meant cheaper trade."
+  }
+ ],
+ "Astrolabe": [
+  {
+   "q": "A navigator measures the North Star's angle to find how far north he is. Which tool is he using?",
+   "right": "An astrolabe",
+   "wrong": [
+    [
+     "A marine chronometer from England",
+     "That keeps time to find longitude."
+    ],
+    [
+     "A magnetic compass",
+     "That shows direction, not position."
+    ],
+    [
+     "A lateen sail",
+     "That is a sail."
+    ]
+   ],
+   "exp": "The astrolabe measured the angle of the sun or stars to find latitude."
+  }
+ ],
+ "Magnetic compass": [
+  {
+   "q": "Why was a tool from China important to da Gama's 1498 voyage to India?",
+   "right": "It let him hold a steady course",
+   "wrong": [
+    [
+     "It told him his exact longitude",
+     "Longitude needed the chronometer, proven in 1761."
+    ],
+    [
+     "It made his ships carry more cargo",
+     "It was a direction tool."
+    ],
+    [
+     "It sped up the Gulf Stream",
+     "A tool can't change a current."
+    ]
+   ],
+   "exp": "The compass showed direction, so ships could stay on course on the open sea."
+  }
+ ],
+ "Marine chronometer": [
+  {
+   "q": "Which invention finally let sailors find how far east or west they were?",
+   "right": "The marine chronometer",
+   "wrong": [
+    [
+     "The astrolabe improved by Islamic scholars",
+     "That found latitude (north–south)."
+    ],
+    [
+     "The sternpost rudder",
+     "That steered the ship."
+    ],
+    [
+     "The caravel",
+     "That is a ship."
+    ]
+   ],
+   "exp": "The chronometer, proven in 1761, solved longitude."
+  }
+ ],
+ "Latitude": [
+  {
+   "q": "A Portuguese captain sailing down Africa's coast wants to know how far south he has gone. What is he measuring?",
+   "right": "His latitude",
+   "wrong": [
+    [
+     "His longitude, east to west",
+     "Longitude is east–west."
+    ],
+    [
+     "The speed of the trade winds",
+     "That is not a position."
+    ],
+    [
+     "The size of his crew",
+     "Not related."
+    ]
+   ],
+   "exp": "How far north or south = latitude, found with the astrolabe."
+  }
+ ],
+ "Longitude": [
+  {
+   "q": "Why could sailors in 1500 know how far south they were but not how far west?",
+   "right": "Longitude needed exact time at sea",
+   "wrong": [
+    [
+     "Nobody had sailed west of Europe yet",
+     "Columbus sailed west in 1492."
+    ],
+    [
+     "The compass did not work at sea",
+     "It worked; it gave direction."
+    ],
+    [
+     "Latitude was illegal to measure",
+     "Not true."
+    ]
+   ],
+   "exp": "Finding longitude needed exact time, which came with the 1761 chronometer."
+  }
+ ],
+ "Trade winds": [
+  {
+   "q": "Why did Columbus sail southwest from Spain in 1492 before heading west?",
+   "right": "To catch winds blowing west",
+   "wrong": [
+    [
+     "To follow the westerlies back to Spain",
+     "The westerlies carried ships east, home to Europe."
+    ],
+    [
+     "To reach the Cape of Good Hope",
+     "That is around Africa, a different route."
+    ],
+    [
+     "To avoid using a compass",
+     "Not related."
+    ]
+   ],
+   "exp": "He sailed southwest to catch the trade winds, which blow east to west."
+  }
+ ],
+ "Westerlies": [
+  {
+   "q": "A ship in the Caribbean wants to return to Spain. Which winds should it look for?",
+   "right": "The westerlies, farther north",
+   "wrong": [
+    [
+     "The trade winds near the equator",
+     "They blow west, away from Europe."
+    ],
+    [
+     "No winds; it must row",
+     "Ships used the westerlies."
+    ],
+    [
+     "Monsoons",
+     "Not on your sheet for the Atlantic."
+    ]
+   ],
+   "exp": "The westerlies blow west to east and brought ships home."
+  }
+ ],
+ "Gulf Stream": [
+  {
+   "q": "Why would an eastbound captain want to ride the current that runs north along America and then east?",
+   "right": "It sped up the trip to Europe",
+   "wrong": [
+    [
+     "It carried ships west toward Asia",
+     "It flows east, toward Europe."
+    ],
+    [
+     "It let him measure his latitude",
+     "That needed the astrolabe."
+    ],
+    [
+     "It kept the ship's clock exact",
+     "That was the chronometer."
+    ]
+   ],
+   "exp": "The Gulf Stream sped up eastbound crossings."
+  }
+ ],
+ "Economic motive for exploration": [
+  {
+   "q": "Which was the main economic reason European states looked for a sea route to Asia?",
+   "right": "To buy Asian goods directly",
+   "wrong": [
+    [
+     "To find new places to grow wheat",
+     "Your sheet stresses Asian trade."
+    ],
+    [
+     "To spread the use of the astrolabe",
+     "The astrolabe was a tool, not a goal."
+    ],
+    [
+     "To escape the Little Ice Age",
+     "Not on your sheet."
+    ]
+   ],
+   "exp": "States wanted direct access to Asian trade, cutting out middlemen."
+  }
+ ],
+ "Overland middlemen": [
+  {
+   "q": "Why would a sea route to India make pepper cheaper in Lisbon?",
+   "right": "Fewer traders along the way",
+   "wrong": [
+    [
+     "Ships sailed faster than every caravan",
+     "Not the point on your sheet."
+    ],
+    [
+     "Pepper grew in Portugal by then",
+     "It came from Asia."
+    ],
+    [
+     "The Ottomans gave it away free",
+     "They taxed trade."
+    ]
+   ],
+   "exp": "Going by sea cut out the overland middlemen and their prices."
+  }
+ ],
+ "Ottoman taxes on trade": [
+  {
+   "q": "A student says the Ottomans \"closed\" trade, so Europe had to explore. What is the best correction?",
+   "right": "They taxed trade, raising costs",
+   "wrong": [
+    [
+     "They opened every route to Europe free",
+     "They taxed the trade."
+    ],
+    [
+     "They had no role in Asian trade at all",
+     "They taxed routes they controlled."
+    ],
+    [
+     "They funded Columbus",
+     "Spain sponsored Columbus."
+    ]
+   ],
+   "exp": "The Ottomans taxed trade; Europeans went by sea to avoid the cost."
+  }
+ ],
+ "State-sponsored exploration": [
+  {
+   "q": "Why did voyages of exploration usually need a king or prince behind them?",
+   "right": "They were costly and risky",
+   "wrong": [
+    [
+     "Sailors were not allowed to own ships",
+     "Not on your sheet."
+    ],
+    [
+     "Only rulers could use the compass",
+     "Not true."
+    ],
+    [
+     "Merchants had no interest in Asia",
+     "Merchants wanted Asian goods."
+    ]
+   ],
+   "exp": "Only a state could cover the cost and risk, hoping for wealth and power in return."
+  }
+ ],
+ "Prince Henry the Navigator": [
+  {
+   "q": "Prince Henry the Navigator is best used as an example of:",
+   "right": "A state supporting exploration",
+   "wrong": [
+    [
+     "A merchant who sailed alone to China",
+     "He was a prince who funded others' voyages."
+    ],
+    [
+     "Spain's conquest of the Americas",
+     "He was Portuguese, and focused on Africa."
+    ],
+    [
+     "The Dutch East India Company",
+     "That came in 1602."
+    ]
+   ],
+   "exp": "He shows a ruler paying for voyages and experts."
+  }
+ ],
+ "Jehuda Cresques": [
+  {
+   "q": "Why would Prince Henry bring a skilled mapmaker to Portugal?",
+   "right": "To help ships find new routes",
+   "wrong": [
+    [
+     "To build the ships' sternpost rudders",
+     "A mapmaker made maps."
+    ],
+    [
+     "To collect taxes in the colonies",
+     "Not his job."
+    ],
+    [
+     "To lead Spain's armies",
+     "Not related."
+    ]
+   ],
+   "exp": "Gathering experts like Jehuda Cresques was part of state support."
+  }
+ ],
+ "Dias (1488)": [
+  {
+   "q": "Which voyage made da Gama's 1498 trip to India possible?",
+   "right": "Dias rounding the Cape in 1488",
+   "wrong": [
+    [
+     "Columbus sailing west from Spain in 1492",
+     "That reached the Caribbean, not a route to India."
+    ],
+    [
+     "Magellan–Elcano in 1519",
+     "That came after 1498."
+    ],
+    [
+     "Cartier in 1534",
+     "That came after 1498."
+    ]
+   ],
+   "exp": "Dias found the sea route around Africa that da Gama followed to India."
+  }
+ ],
+ "Cape of Good Hope": [
+  {
+   "q": "Why did the Dutch set up a supply station at the Cape in 1652?",
+   "right": "Ships to Asia passed it",
+   "wrong": [
+    [
+     "It was the start of the Silk Roads",
+     "That is in Central Asia."
+    ],
+    [
+     "Spain's silver mines were there",
+     "Spain's colonies were in the Americas."
+    ],
+    [
+     "Cartier founded it in 1534",
+     "Cartier was in Canada."
+    ]
+   ],
+   "exp": "Ships sailing around Africa to Asia needed to stop and resupply at the Cape."
+  }
+ ],
+ "Da Gama (1498)": [
+  {
+   "q": "What was the most important economic effect of da Gama's voyage?",
+   "right": "Direct sea trade with Asia",
+   "wrong": [
+    [
+     "Spain's conquest of the Caribbean islands",
+     "That followed Columbus."
+    ],
+    [
+     "The first trip around the world",
+     "That was Magellan–Elcano."
+    ],
+    [
+     "The founding of New Amsterdam",
+     "That was Dutch, in North America."
+    ]
+   ],
+   "exp": "Da Gama opened direct sea trade between Europe and Asia."
+  }
+ ],
+ "Trading-post empire": [
+  {
+   "q": "How did Portugal's empire differ from Spain's?",
+   "right": "Portugal controlled trade, not land",
+   "wrong": [
+    [
+     "Portugal conquered more land than Spain did",
+     "Spain built the land empire."
+    ],
+    [
+     "Portugal relied on encomienda labor",
+     "That was Spain."
+    ],
+    [
+     "Portugal never left Europe",
+     "It built posts from Africa to Asia."
+    ]
+   ],
+   "exp": "Portugal's model was fortified trading posts; Spain's was conquest of land."
+  }
+ ],
+ "Strait of Malacca": [
+  {
+   "q": "Why would Portugal put a fort at a narrow sea passage instead of conquering inland?",
+   "right": "To control the trade passing through",
+   "wrong": [
+    [
+     "To start sugar farms along the whole coast",
+     "Not Portugal's model in Asia."
+    ],
+    [
+     "To build Spanish galleons",
+     "Not related."
+    ],
+    [
+     "To find longitude",
+     "That was solved in 1761."
+    ]
+   ],
+   "exp": "Holding chokepoints like the Strait of Malacca let Portugal control trade."
+  }
+ ],
+ "Bypassing overland routes": [
+  {
+   "q": "Which group lost business when Portugal began shipping spices around Africa?",
+   "right": "Overland traders in Islamic lands",
+   "wrong": [
+    [
+     "Spanish miners in the Americas",
+     "They were not part of the spice route."
+    ],
+    [
+     "English colonists in North America",
+     "Not in the spice trade."
+    ],
+    [
+     "Inca road builders",
+     "Different region."
+    ]
+   ],
+   "exp": "The sea route bypassed overland routes run by Islamic powers."
+  }
+ ],
+ "Columbus (1492)": [
+  {
+   "q": "Which statement about Columbus's 1492 voyage is most accurate?",
+   "right": "He was trying to reach Asia",
+   "wrong": [
+    [
+     "He was trying to find the Americas",
+     "The Americas were an accident."
+    ],
+    [
+     "He sailed for Portugal around Africa",
+     "Spain sponsored him, and he sailed west."
+    ],
+    [
+     "He sailed east along Africa",
+     "He sailed west."
+    ]
+   ],
+   "exp": "Columbus sailed west to reach Asia and reached the Caribbean by accident."
+  }
+ ],
+ "Spanish colonies": [
+  {
+   "q": "Which pair best describes Spain's goals in its American colonies?",
+   "right": "Wealth and spreading Catholicism",
+   "wrong": [
+    [
+     "Trading posts and control of sea chokepoints",
+     "That was Portugal's model."
+    ],
+    [
+     "A northern passage to Asia",
+     "That was England's and France's search."
+    ],
+    [
+     "Fur trade only",
+     "Spain mined and farmed."
+    ]
+   ],
+   "exp": "Spain pulled out wealth through mining and agriculture and spread Catholicism."
+  }
+ ],
+ "Encomienda system": [
+  {
+   "q": "Which detail best shows the economic motive behind Spain's empire?",
+   "right": "Forced Native labor that made Spain rich",
+   "wrong": [
+    [
+     "Spreading the Catholic faith in the colonies",
+     "That is religious, not economic."
+    ],
+    [
+     "Sailing west to reach Asia",
+     "That is a route, not how the colonies made money."
+    ],
+    [
+     "Charting the St. Lawrence",
+     "That was France."
+    ]
+   ],
+   "exp": "The encomienda used forced Native labor to produce wealth for Spain."
+  }
+ ],
+ "Magellan–Elcano expedition (1519–1522)": [
+  {
+   "q": "What did the voyage that returned to Spain in 1522 prove?",
+   "right": "The Atlantic and Pacific connect",
+   "wrong": [
+    [
+     "The Americas were part of Asia",
+     "It showed an ocean beyond the Americas."
+    ],
+    [
+     "Longitude could be measured",
+     "That came in 1761."
+    ],
+    [
+     "Africa could not be sailed around",
+     "Dias had done it in 1488."
+    ]
+   ],
+   "exp": "The first circumnavigation proved the oceans connect."
+  }
+ ],
+ "John Cabot": [
+  {
+   "q": "Why did England send John Cabot across the North Atlantic?",
+   "right": "To find a northern way to Asia",
+   "wrong": [
+    [
+     "To conquer the Aztec Empire in Mexico",
+     "Not on your sheet; Spain was in Mexico."
+    ],
+    [
+     "To round the Cape of Good Hope",
+     "That was Portugal's route."
+    ],
+    [
+     "To found Cape Town",
+     "That was Dutch, in 1652."
+    ]
+   ],
+   "exp": "Cabot searched for a Northwest Passage to Asia."
+  }
+ ],
+ "Northwest Passage": [
+  {
+   "q": "England and France both sent explorers into North American waters. What were they hoping to find?",
+   "right": "A northern sea route to Asia",
+   "wrong": [
+    [
+     "The Cape of Good Hope in southern Africa",
+     "That is in Africa."
+    ],
+    [
+     "Gold and silver mines like Spain's",
+     "Your sheet says they wanted a passage to Asia."
+    ],
+    [
+     "The Strait of Malacca",
+     "That is in Southeast Asia."
+    ]
+   ],
+   "exp": "Both searched for a Northwest Passage."
+  }
+ ],
+ "Jacques Cartier": [
+  {
+   "q": "A French captain sails up a great river in Canada searching for a passage to Asia. Who is he, and what was one effect?",
+   "right": "Cartier; French settlement in Canada",
+   "wrong": [
+    [
+     "Cabot; English colonies in the Caribbean",
+     "Cabot sailed for England, not up the St. Lawrence."
+    ],
+    [
+     "Dias; the sea route around Africa",
+     "Dias was Portuguese, in Africa."
+    ],
+    [
+     "Columbus; Spain reaches Asia",
+     "Columbus never reached Asia."
+    ]
+   ],
+   "exp": "Cartier charted the St. Lawrence, opening the way for French Canada."
+  }
+ ],
+ "Dutch East India Company (1602)": [
+  {
+   "q": "Which development best shows a European state making money in Asia by trade rather than by conquering land?",
+   "right": "The Dutch East India Company",
+   "wrong": [
+    [
+     "The encomienda system in New Spain",
+     "That was Spain's forced labor."
+    ],
+    [
+     "Columbus's voyage across the Atlantic",
+     "That was Spain."
+    ],
+    [
+     "Cartier's river charts",
+     "That was France."
+    ]
+   ],
+   "exp": "The Dutch East India Company dominated Southeast Asian trade."
+  }
+ ],
+ "New Amsterdam": [
+  {
+   "q": "New Amsterdam shows that the Dutch:",
+   "right": "Also held land in North America",
+   "wrong": [
+    [
+     "Traded only in Southeast Asian ports",
+     "They also held New Amsterdam."
+    ],
+    [
+     "Conquered the Inca",
+     "That was Spain."
+    ],
+    [
+     "Never crossed the Atlantic",
+     "New Amsterdam is in North America."
+    ]
+   ],
+   "exp": "The Dutch were active in both Southeast Asia and North America."
+  }
+ ],
+ "Cape Town (1652)": [
+  {
+   "q": "Cape Town's founding in 1652 is best explained by:",
+   "right": "Dutch trade in Asia expanding",
+   "wrong": [
+    [
+     "Spain's silver mines in the Americas",
+     "Not related to the Cape."
+    ],
+    [
+     "Cartier's search for a passage",
+     "That was in Canada."
+    ],
+    [
+     "Portugal's first voyage around Africa",
+     "That was Dias in 1488."
+    ]
+   ],
+   "exp": "As Dutch trade in Asia grew, ships needed a supply station on the way."
+  }
+ ],
+ "Fur trade": [
+  {
+   "q": "Compared with Spain's mines, how did the French in North America mainly make money?",
+   "right": "Through the fur trade",
+   "wrong": [
+    [
+     "Through gold and silver mines",
+     "That describes Spain."
+    ],
+    [
+     "Through fortified spice posts",
+     "That describes Portugal."
+    ],
+    [
+     "Through the encomienda",
+     "That was Spain."
+    ]
+   ],
+   "exp": "England, France and the Dutch made money from colonies, trading companies and the fur trade."
+  }
+ ]
+}

@@ -11,8 +11,18 @@
     "time": "8–10 A.M.",
     "extraTime": "Extended time: until 11 A.M. (+50%) or 12 P.M. (+100%)",
     "mins": 120,
-    "mc": 40,
-    "verify": "Date and time: school schedule (History day). Format and units not known yet; mock is a 40-question placeholder."
+    "mc": 20,
+    "verify": "Date and time: school schedule (History day). Format from David (Dec 4): Units 1–4, 1 LAQ, about 20 multiple choice, 1–2 SAQs; the teacher finalizes it Monday. Unit 4 has topics 4.1–4.2 so far.",
+    "units": [
+      "u1",
+      "u2",
+      "u3",
+      "u4"
+    ],
+    "format": "about 20 multiple choice, 2 short answers (SAQ) and 1 long essay (LAQ) on Units 1 to 4",
+    "saq": 2,
+    "laq": 1,
+    "note": "Your teacher confirms the format on Monday, Dec 7. Unit 4 has topics 4.1 and 4.2 so far."
   },
   "units": [
     {
@@ -41,6 +51,15 @@
       "label": "Unit 3",
       "title": "Land-Based Empires",
       "blurb": "1450 to 1750: the Ottoman, Safavid, Mughal, Qing and Russian empires, Songhai and Tokugawa Japan; how they expanded, ruled, paid for themselves and handled religion (AMSCO 3.1 to 3.4).",
+      "learnMix": true,
+      "recall": true
+    },
+    {
+      "id": "u4",
+      "dir": "unit-04",
+      "label": "Unit 4",
+      "title": "Transoceanic Interconnections",
+      "blurb": "1450 to 1750, topics 4.1 and 4.2 so far: the borrowed tools that made ocean voyages possible, and why Portugal, Spain, England, France and the Dutch explored (from your 4.1 and 4.2 study sheets). The rest of Unit 4 comes when those sheets are added.",
       "learnMix": true,
       "recall": true
     }

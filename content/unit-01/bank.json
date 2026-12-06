@@ -1,0 +1,264 @@
+{
+ "sections": [
+  {
+   "name": "Midterm bank",
+   "mode": "bank",
+   "tips": [],
+   "sources": {
+    "W9": {
+     "title": "A Song official's memorial",
+     "attr": "Practice passage in the voice of a Song official, about 1200",
+     "label": "Practice passage written for this kit from your class notes; not a real quotation.",
+     "paras": [
+      "The canals carry the rice of the south to feed the capital, and the fields of the south give two harvests where once they gave one. In my district three sons of farmers passed the examinations this year and now serve as officials. The merchants grow rich in the cities, yet no man of learning would trade places with them."
+     ]
+    }
+   },
+   "questions": [
+    {
+     "id": "MB-01-1",
+     "type": "mcq",
+     "topic": "Unit 1: Song China",
+     "stem": "The official's account of the examinations BEST illustrates:",
+     "options": [
+      "Feudal ties between lords, knights and serfs",
+      "Rule through tribute taken from provinces",
+      "A caste system that fixed status at birth",
+      "A meritocracy that allowed some mobility"
+     ],
+     "ans": 3,
+     "exp": "Farmers' sons passing the exam and becoming officials shows rank earned by ability.",
+     "why": [
+      "That describes Europe, not Song China.",
+      "That describes the Aztecs.",
+      "That is South Asia; here farmers' sons rose.",
+      ""
+     ],
+     "src": "W9"
+    },
+    {
+     "id": "MB-01-2",
+     "type": "mcq",
+     "topic": "Unit 1: Song China",
+     "stem": "The canals in the first sentence are BEST explained by the Song need to:",
+     "options": [
+      "Move food between south and north",
+      "Collect tribute from Korea and Vietnam",
+      "Replace the overland Silk Roads",
+      "Ship silk directly to Europe"
+     ],
+     "ans": 0,
+     "exp": "The Grand Canal carried food and trade between southern and northern China.",
+     "why": [
+      "",
+      "The Grand Canal ran inside China.",
+      "It was an inland waterway.",
+      "It linked China's north and south."
+     ],
+     "src": "W9"
+    },
+    {
+     "id": "MB-01-3",
+     "type": "mcq",
+     "topic": "Unit 1: Song China",
+     "stem": "The official's view of merchants MOST directly reflects:",
+     "options": [
+      "Buddhist rejection of all trade",
+      "Islamic rules on merchant profits",
+      "Feudal duties owed to a lord",
+      "Confucian rank above wealth"
+     ],
+     "ans": 3,
+     "exp": "Song society put the scholar-gentry at the top and merchants low, whatever their wealth.",
+     "why": [
+      "The rank order comes from Confucian values.",
+      "Merchants were respected in Islam.",
+      "Not about lords.",
+      ""
+     ],
+     "src": "W9"
+    },
+    {
+     "id": "MB-01-4",
+     "type": "mcq",
+     "topic": "Unit 1: East Asia",
+     "stem": "Which BEST explains why Japan, Korea and Vietnam each took different things from China?",
+     "options": [
+      "They adapted Chinese ways to local needs",
+      "China forced all three to copy its government",
+      "The Song ruled all three directly",
+      "They had no contact with China"
+     ],
+     "ans": 0,
+     "exp": "Korea copied the most, Vietnam the least; Japan kept Shinto beside Buddhism.",
+     "why": [
+      "",
+      "Vietnam often rebelled, and Japan kept Shinto.",
+      "They were separate states.",
+      "All three borrowed from China."
+     ]
+    },
+    {
+     "id": "MB-01-5",
+     "type": "mcq",
+     "topic": "Unit 1: South and Southeast Asia",
+     "stem": "Srivijaya and the Khmer Empire differed MAINLY in that:",
+     "options": [
+      "One used mita labor, the other used tribute",
+      "Srivijaya was Muslim and the Khmer were Christian",
+      "One ruled the sea, the other the land",
+      "Only the Khmer traded spices"
+     ],
+     "ans": 2,
+     "exp": "Srivijaya was sea-based with a strong navy; the Khmer were a land empire at Angkor.",
+     "why": [
+      "Those are Inca and Aztec.",
+      "Neither label fits.",
+      "",
+      "Srivijaya controlled sea trade routes."
+     ]
+    },
+    {
+     "id": "MB-01-6",
+     "type": "mcq",
+     "topic": "Unit 1: Dar al-Islam",
+     "stem": "Which evidence BEST supports the claim that Dar al-Islam was a center of learning?",
+     "options": [
+      "The Great Schism split the Christian church",
+      "Greek works were kept and studied",
+      "The three-field system spread",
+      "The Grand Canal was extended"
+     ],
+     "ans": 1,
+     "exp": "Muslim scholars preserved Greek and Latin works, which later fed Europe's Renaissance.",
+     "why": [
+      "That is Europe.",
+      "",
+      "That is European farming.",
+      "That is China."
+     ]
+    },
+    {
+     "id": "MB-01-7",
+     "type": "mcq",
+     "topic": "Unit 1: Dar al-Islam",
+     "stem": "Islam spread into South and Southeast Asia MOSTLY through:",
+     "options": [
+      "Forced conversion by Abbasid armies",
+      "Merchants and missionaries",
+      "The civil service examination",
+      "Marriage alliances with the Inca"
+     ],
+     "ans": 1,
+     "exp": "Islam spread mostly through trade and missionaries, and also by conquest.",
+     "why": [
+      "Conversion was usually not forced.",
+      "",
+      "That is China.",
+      "Wrong hemisphere."
+     ]
+    },
+    {
+     "id": "MB-01-8",
+     "type": "mcq",
+     "topic": "Unit 1: The Americas",
+     "stem": "The Aztec tribute system MOST likely weakened the empire because it:",
+     "options": [
+      "Left the capital unable to feed itself",
+      "Bred resentment in the provinces",
+      "Forced the Aztecs to adopt the mita",
+      "Ended trade between city-states"
+     ],
+     "ans": 1,
+     "exp": "Rebellion against tribute and sacrifice, with the Spanish, ended the Aztec Empire.",
+     "why": [
+      "Tribute fed the capital.",
+      "",
+      "The mita was Inca.",
+      "Not the problem."
+     ]
+    },
+    {
+     "id": "MB-01-9",
+     "type": "mcq",
+     "topic": "Unit 1: The Americas",
+     "stem": "Which comparison of Inca and Song rule is BEST supported?",
+     "options": [
+      "Both had strong central bureaucracies",
+      "Both chose officials by Confucian exam",
+      "Both relied on tribute in goods",
+      "Neither kept any written or number records"
+     ],
+     "ans": 0,
+     "exp": "The Inca had four provinces with governors and bureaucracies; the Song had trained officials.",
+     "why": [
+      "",
+      "Only the Song.",
+      "The Inca took labor (mita).",
+      "The Inca had quipu; the Song wrote."
+     ]
+    },
+    {
+     "id": "MB-01-10",
+     "type": "mcq",
+     "topic": "Unit 1: Europe",
+     "stem": "Which change in Europe c. 1200–1450 was MOST directly caused by growing trade?",
+     "options": [
+      "The split between Rome and the Orthodox church",
+      "The Little Ice Age",
+      "A new middle class of burghers",
+      "Kings claiming divine right"
+     ],
+     "ans": 2,
+     "exp": "Trade built towns and a middle class of townspeople.",
+     "why": [
+      "A religious split, not trade.",
+      "A change in climate.",
+      "",
+      "Not caused by trade."
+     ]
+    },
+    {
+     "id": "MB-01-11",
+     "type": "mcq",
+     "topic": "Unit 1: Comparing regions",
+     "stem": "Maya kings and European monarchs were SIMILAR in that both:",
+     "options": [
+      "Chose officials by Confucian exam",
+      "Ruled from one central capital",
+      "Claimed backing from the divine",
+      "Used the mita system"
+     ],
+     "ans": 2,
+     "exp": "Maya kings claimed descent from gods; European monarchs claimed divine right.",
+     "why": [
+      "That is China.",
+      "The Maya had separate city-states.",
+      "",
+      "That is Inca."
+     ]
+    },
+    {
+     "id": "MB-01-12",
+     "type": "mcq",
+     "topic": "Unit 1: Africa",
+     "stem": "Great Zimbabwe's stone walls are BEST used as evidence that:",
+     "options": [
+      "Africa had no states before Europeans arrived",
+      "The Inca built in Africa",
+      "Islam forbade stone building",
+      "Strong states existed in East Africa"
+     ],
+     "ans": 3,
+     "exp": "Large walls built without mortar show the wealth and organization of the kingdom.",
+     "why": [
+      "The walls show a powerful kingdom.",
+      "Wrong continent.",
+      "Not true.",
+      ""
+     ]
+    }
+   ]
+  }
+ ]
+}

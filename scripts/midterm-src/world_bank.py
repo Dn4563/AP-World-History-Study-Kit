@@ -1,4 +1,4 @@
-"""AP World midterm bank: harder, exam-style multiple choice for the mock midterm (Units 2 and 3).
+"""AP World midterm bank: harder, exam-style multiple choice for the mock midterm (Units 1 to 4; Unit 4 covers 4.1 and 4.2).
 Written for the kit in the AP style: short source passages (labeled practice passages, written from the kit's cards and
 the class notes, not real quotes), with causation, comparison, continuity-and-change and context stems; every wrong
 choice is a real course idea. Goes to content/<unit>/bank.json (hidden from the Practice Test).
@@ -10,6 +10,17 @@ def ps(title, attr, text):
     return {"title": title, "attr": attr, "label": LAB, "paras": [text]}
 
 SRC = {
+ "unit-01": {
+  "W9": ps("A Song official's memorial", "Practice passage in the voice of a Song official, about 1200",
+     "The canals carry the rice of the south to feed the capital, and the fields of the south give two harvests where once they gave one. "
+     "In my district three sons of farmers passed the examinations this year and now serve as officials. "
+     "The merchants grow rich in the cities, yet no man of learning would trade places with them."),
+ },
+ "unit-04": {
+  "W10": ps("A captain's letter to Lisbon", "Practice passage in the voice of a Portuguese captain at a fortified post on the Indian coast, about 1510",
+     "We do not seek to rule the lands behind this coast. With our fort at this harbor and our ships at the narrow strait, no pepper may pass to the west except through our hands. "
+     "The pepper that once reached Europe only after many traders and Ottoman officials had taken their share now sails straight to Lisbon, and the king's treasury fills."),
+ },
  "unit-02": {
   "W1": ps("A merchant's account", "Practice passage in the voice of a Persian merchant, about 1290",
      "From Tabriz to Kashgar the roads are guarded, and at every station of the khan's riders I find fresh horses and a written pass. "
@@ -45,6 +56,55 @@ SRC = {
 
 # (unit, source, topic, stem, right, [(wrong, why)] * 3, explanation)
 Q = [
+ # ----- Unit 1 -----
+ ("unit-01", "W9", "Unit 1: Song China", "The official's account of the examinations BEST illustrates:",
+  "A meritocracy that allowed some mobility", [("Feudal ties between lords, knights and serfs", "That describes Europe, not Song China."),
+   ("Rule through tribute taken from provinces", "That describes the Aztecs."), ("A caste system that fixed status at birth", "That is South Asia; here farmers' sons rose.")],
+  "Farmers' sons passing the exam and becoming officials shows rank earned by ability."),
+ ("unit-01", "W9", "Unit 1: Song China", "The canals in the first sentence are BEST explained by the Song need to:",
+  "Move food between south and north", [("Collect tribute from Korea and Vietnam", "The Grand Canal ran inside China."),
+   ("Replace the overland Silk Roads", "It was an inland waterway."), ("Ship silk directly to Europe", "It linked China's north and south.")],
+  "The Grand Canal carried food and trade between southern and northern China."),
+ ("unit-01", "W9", "Unit 1: Song China", "The official's view of merchants MOST directly reflects:",
+  "Confucian rank above wealth", [("Buddhist rejection of all trade", "The rank order comes from Confucian values."),
+   ("Islamic rules on merchant profits", "Merchants were respected in Islam."), ("Feudal duties owed to a lord", "Not about lords.")],
+  "Song society put the scholar-gentry at the top and merchants low, whatever their wealth."),
+ ("unit-01", "", "Unit 1: East Asia", "Which BEST explains why Japan, Korea and Vietnam each took different things from China?",
+  "They adapted Chinese ways to local needs", [("China forced all three to copy its government", "Vietnam often rebelled, and Japan kept Shinto."),
+   ("The Song ruled all three directly", "They were separate states."), ("They had no contact with China", "All three borrowed from China.")],
+  "Korea copied the most, Vietnam the least; Japan kept Shinto beside Buddhism."),
+ ("unit-01", "", "Unit 1: South and Southeast Asia", "Srivijaya and the Khmer Empire differed MAINLY in that:",
+  "One ruled the sea, the other the land", [("One used mita labor, the other used tribute", "Those are Inca and Aztec."),
+   ("Srivijaya was Muslim and the Khmer were Christian", "Neither label fits."), ("Only the Khmer traded spices", "Srivijaya controlled sea trade routes.")],
+  "Srivijaya was sea-based with a strong navy; the Khmer were a land empire at Angkor."),
+ ("unit-01", "", "Unit 1: Dar al-Islam", "Which evidence BEST supports the claim that Dar al-Islam was a center of learning?",
+  "Greek works were kept and studied", [("The Great Schism split the Christian church", "That is Europe."),
+   ("The three-field system spread", "That is European farming."), ("The Grand Canal was extended", "That is China.")],
+  "Muslim scholars preserved Greek and Latin works, which later fed Europe's Renaissance."),
+ ("unit-01", "", "Unit 1: Dar al-Islam", "Islam spread into South and Southeast Asia MOSTLY through:",
+  "Merchants and missionaries", [("Forced conversion by Abbasid armies", "Conversion was usually not forced."),
+   ("The civil service examination", "That is China."), ("Marriage alliances with the Inca", "Wrong hemisphere.")],
+  "Islam spread mostly through trade and missionaries, and also by conquest."),
+ ("unit-01", "", "Unit 1: The Americas", "The Aztec tribute system MOST likely weakened the empire because it:",
+  "Bred resentment in the provinces", [("Left the capital unable to feed itself", "Tribute fed the capital."),
+   ("Forced the Aztecs to adopt the mita", "The mita was Inca."), ("Ended trade between city-states", "Not the problem.")],
+  "Rebellion against tribute and sacrifice, with the Spanish, ended the Aztec Empire."),
+ ("unit-01", "", "Unit 1: The Americas", "Which comparison of Inca and Song rule is BEST supported?",
+  "Both had strong central bureaucracies", [("Both chose officials by Confucian exam", "Only the Song."),
+   ("Both relied on tribute in goods", "The Inca took labor (mita)."), ("Neither kept any written or number records", "The Inca had quipu; the Song wrote.")],
+  "The Inca had four provinces with governors and bureaucracies; the Song had trained officials."),
+ ("unit-01", "", "Unit 1: Europe", "Which change in Europe c. 1200–1450 was MOST directly caused by growing trade?",
+  "A new middle class of burghers", [("The split between Rome and the Orthodox church", "A religious split, not trade."),
+   ("The Little Ice Age", "A change in climate."), ("Kings claiming divine right", "Not caused by trade.")],
+  "Trade built towns and a middle class of townspeople."),
+ ("unit-01", "", "Unit 1: Comparing regions", "Maya kings and European monarchs were SIMILAR in that both:",
+  "Claimed backing from the divine", [("Chose officials by Confucian exam", "That is China."),
+   ("Ruled from one central capital", "The Maya had separate city-states."), ("Used the mita system", "That is Inca.")],
+  "Maya kings claimed descent from gods; European monarchs claimed divine right."),
+ ("unit-01", "", "Unit 1: Africa", "Great Zimbabwe's stone walls are BEST used as evidence that:",
+  "Strong states existed in East Africa", [("Africa had no states before Europeans arrived", "The walls show a powerful kingdom."),
+   ("The Inca built in Africa", "Wrong continent."), ("Islam forbade stone building", "Not true.")],
+  "Large walls built without mortar show the wealth and organization of the kingdom."),
  # ----- Unit 2 -----
  ("unit-02", "W1", "Unit 2: Silk Roads", "The conditions the merchant describes were MOST directly made possible by:",
   "Mongol control of Eurasian routes", [("The Crusades opening routes to East Asia", "The 'khan's riders' and 'Great Khan's peace' point to the Mongols."),
@@ -231,13 +291,55 @@ Q = [
   "Letting each prince choose his state's religion", [("Ending the Reformation by restoring Catholic unity", "It accepted Lutheranism where princes chose it."),
    ("Granting toleration to Huguenots in France", "That's the Edict of Nantes."), ("Founding the Jesuit order", "Separate.")],
   "Rulers in the Holy Roman Empire chose Lutheranism or Catholicism for their lands."),
+ # ----- Unit 4 (4.1 and 4.2) -----
+ ("unit-04", "W10", "Unit 4: Exploration", "The captain's strategy is an example of:",
+  "A trading-post empire", [("A land empire built by conquest", "He says Portugal does not rule the land behind the coast."),
+   ("The encomienda system", "That was Spain's forced labor."), ("A search for a northern passage", "That was England and France.")],
+  "Forts at harbors and straits to control trade: Portugal's trading-post empire."),
+ ("unit-04", "W10", "Unit 4: Exploration", "Compared with Spain in the Americas, the captain's approach focuses MORE on:",
+  "Controlling the routes trade used", [("Mining and farming conquered land", "That was Spain's model."),
+   ("Spreading Catholicism by forced labor", "Not his focus."), ("Trading furs with Native peoples", "That was North America.")],
+  "Portugal controlled trade, not land; Spain conquered land and pulled out wealth."),
+ ("unit-04", "W10", "Unit 4: Exploration", "The second paragraph BEST reflects which cause of exploration?",
+  "Cutting out overland middlemen", [("Finding a northern route to Asia", "That was Cabot and Cartier."),
+   ("Proving that the oceans connect", "That was Magellan–Elcano."), ("Escaping Spanish control", "Not in the passage.")],
+  "Pepper sailing straight to Lisbon skips the traders and Ottoman taxes."),
+ ("unit-04", "", "Unit 4: Technology", "Why could a sailor in 1500 find his latitude but not his longitude?",
+  "Longitude needed exact time at sea", [("The astrolabe had not reached Europe yet", "Portuguese sailors already used it."),
+   ("The compass pointed only east and west", "It showed direction."), ("Trade winds hid the stars", "Not on your sheet.")],
+  "The chronometer, which kept exact time at sea, was proven only in 1761."),
+ ("unit-04", "", "Unit 4: Technology", "Which BEST describes where Europe's ocean-going technology came from?",
+  "Much was borrowed and improved", [("Nearly all of it was invented in Portugal", "The compass came from China; the rudder from Asian and Islamic ships."),
+   ("Most came from the Americas", "Not on your sheet."), ("It was invented after 1750", "It was used from the 1400s.")],
+  "Europe adopted and improved tools from China and the Islamic world."),
+ ("unit-04", "", "Unit 4: Exploration", "A historian argues that states drove early exploration. Which evidence BEST supports this?",
+  "Prince Henry paying for voyages", [("Ottoman officials taxing the trade routes", "That raised costs; it doesn't show states sponsoring voyages."),
+   ("Dutch ships needing small crews", "That is about ship design."), ("The Gulf Stream speeding trips", "A current, not a state.")],
+  "Prince Henry funded voyages, ships and experts like Jehuda Cresques."),
+ ("unit-04", "", "Unit 4: Exploration", "Columbus's voyage and Cabot's voyage were SIMILAR in that both:",
+  "Sought a sea route to Asia", [("Sailed around the Cape of Good Hope", "That was the route around Africa."),
+   ("Were paid for by Portugal", "Spain sent Columbus; England sent Cabot."), ("Founded posts in India", "That was Portugal.")],
+  "Columbus sailed west for Asia; Cabot searched for a Northwest Passage."),
+ ("unit-04", "", "Unit 4: Exploration", "The Dutch supply station at the Cape (1652) is BEST explained by:",
+  "Growing Dutch trade in Asia", [("Spain's conquest of the Caribbean", "Not related to the Cape."),
+   ("France's search in Canada", "That was in North America."), ("Dias reaching India in 1498", "Dias rounded the Cape in 1488; da Gama reached India.")],
+  "After 1602 the Dutch East India Company's ships passed the Cape on the way to Asia."),
+ ("unit-04", "", "Unit 4: Exploration", "Which was a CONTINUITY from before 1450 into the age of exploration?",
+  "European demand for Asian goods", [("Reliance on land routes for all Asian goods", "Sea routes changed that."),
+   ("No contact with the Americas", "Columbus changed that."), ("The use of only Spanish ships", "Many states sailed.")],
+  "Europe still wanted Asian goods; what changed was the route."),
+ ("unit-04", "", "Unit 4: Exploration", "The encomienda system BEST shows which motive behind Spain's empire?",
+  "Getting wealth from forced labor", [("Finding a northern passage to Asia", "That was England and France."),
+   ("Controlling sea chokepoints", "That was Portugal."), ("Charting ocean currents", "Not a motive.")],
+  "Forced Native labor produced wealth for Spain: the economic motive."),
 ]
 
 
 def build(unit, items, seed):
     n = len(items); order = ([0, 1, 2, 3] * n)[:n]; random.Random(seed).shuffle(order); qs = []
     for i, (u, s, topic, stem, right, wrongs, exp) in enumerate(items):
-        assert len(right) < max(len(w[0]) for w in wrongs), f"{unit} {i+1}: right is longest: {right}"
+        m = max(len(w[0]) for w in wrongs)
+        assert len(right) < m <= max(1.6 * len(right), len(right) + 15), f"{unit} {i+1}: uneven lengths: {right} {len(right)} {[len(w[0]) for w in wrongs]}"
         t = order[i]; opts = [w[0] for w in wrongs]; why = [w[1] for w in wrongs]
         opts.insert(t, right); why.insert(t, "")
         q = {"id": f"MB-{unit[-2:]}-{i+1}", "type": "mcq", "topic": topic, "stem": stem, "options": opts, "ans": t, "exp": exp, "why": why}
@@ -247,9 +349,9 @@ def build(unit, items, seed):
 
 
 root = os.path.join(os.path.dirname(os.path.abspath(__file__)), "../../content")
-for i, unit in enumerate(("unit-02", "unit-03")):
+for unit, seed in (("unit-01", 118), ("unit-02", 120), ("unit-03", 121), ("unit-04", 124)):
     items = [q for q in Q if q[0] == unit]
-    qs = build(unit, items, 120 + i)
+    qs = build(unit, items, seed)
     used = {q["src"] for q in qs if "src" in q}
     json.dump({"sections": [{"name": "Midterm bank", "mode": "bank", "tips": [], "sources": {k: v for k, v in SRC[unit].items() if k in used}, "questions": qs}]},
               open(os.path.join(root, unit, "bank.json"), "w"), indent=1, ensure_ascii=False)

@@ -1,0 +1,1010 @@
+{
+ "sections": [
+  {
+   "name": "MCQ Set A",
+   "mode": "practice",
+   "tips": [
+    "Read the attribution line first: who is speaking, and from where. These are practice passages written from your study sheets.",
+    "Find the main idea of each paragraph before you look at the choices.",
+    "For \"best explained by\" questions, name the bigger development first (borrowed technology, state support, trading posts, land empire), then match it."
+   ],
+   "sources": {
+    "S1": {
+     "title": "A pilot's notes",
+     "attr": "Practice passage in the voice of a Portuguese ship's pilot, about 1500.",
+     "label": "Practice passage written from your class materials (the 4.1 and 4.2 study sheets); not a real quotation.",
+     "paras": [
+      "At noon I take the height of the sun with the astrolabe and read the tables of the learned Zacuto, and so I know how far south we have come. The needle of the compass, which they say came to us from the far east, keeps our heading through the night.",
+      "But how far east or west we are, no man aboard can say. We guess it by our speed and the days we have sailed, and many a ship has been lost by a wrong guess."
+     ]
+    },
+    "S2": {
+     "title": "A merchant's complaint",
+     "attr": "Practice passage in the voice of a European spice merchant, before 1498.",
+     "label": "Practice passage written from your class materials (the 4.1 and 4.2 study sheets); not a real quotation.",
+     "paras": [
+      "The pepper I sell has passed through many hands before it reaches me. Each trader on the long road from the Indies adds his price, and the Ottoman officials take their tax at every port they hold. By the time it comes to my shop, a sack costs many times what it cost where it grew.",
+      "If a ship could sail straight to the Indies and back, the man who owned that route would grow richer than any king."
+     ]
+    },
+    "S3": {
+     "title": "A royal chronicler",
+     "attr": "Practice passage in the voice of a chronicler at the Portuguese court.",
+     "label": "Practice passage written from your class materials (the 4.1 and 4.2 study sheets); not a real quotation.",
+     "paras": [
+      "Our prince spent his fortune on ships and on learned men. He brought to his court mapmakers, among them the skilled Jehuda Cresques, and men who knew the stars, and he sent out his captains, year after year, farther down the coast of Africa.",
+      "Some at court called it waste. But the prince said that whoever found the way around Africa would bring the wealth of the Indies to Portugal."
+     ]
+    },
+    "S4": {
+     "title": "A Spanish official's report",
+     "attr": "Practice passage in the voice of a Spanish colonial official in the Americas.",
+     "label": "Practice passage written from your class materials (the 4.1 and 4.2 study sheets); not a real quotation.",
+     "paras": [
+      "The Native people of this district are assigned to labor for the Spanish settlers, in the mines and in the fields, as the crown has granted. The silver and the harvests they produce are sent to Spain.",
+      "The priests also teach them the Catholic faith, so that the crown may say it brings both wealth and the true religion to these lands."
+     ]
+    }
+   },
+   "questions": [
+    {
+     "id": "A-1",
+     "type": "mcq",
+     "skill": "Claim in a source",
+     "topic": "Navigation",
+     "stem": "The pilot uses the astrolabe and Zacuto's tables to find:",
+     "options": [
+      "How far south the ship is",
+      "How far east or west the ship has sailed",
+      "The speed of the westerlies",
+      "The size of the cargo"
+     ],
+     "ans": 0,
+     "exp": "Astrolabe plus Zacuto's tables gave latitude (north–south).",
+     "why": [
+      "",
+      "He says no one aboard can tell that.",
+      "He doesn't measure wind.",
+      "Not about cargo."
+     ],
+     "src": "S1"
+    },
+    {
+     "id": "A-2",
+     "type": "mcq",
+     "skill": "Context",
+     "topic": "Navigation",
+     "stem": "The problem in the second paragraph was not solved until:",
+     "options": [
+      "Da Gama's voyage to India in 1498",
+      "The chronometer, proven in 1761",
+      "The founding of Cape Town in 1652",
+      "Dias rounded the Cape"
+     ],
+     "ans": 1,
+     "exp": "Longitude needed exact time at sea, which the marine chronometer gave in 1761.",
+     "why": [
+      "He sailed without a way to find longitude.",
+      "",
+      "That was a supply station.",
+      "That was 1488."
+     ],
+     "src": "S1"
+    },
+    {
+     "id": "A-3",
+     "type": "mcq",
+     "skill": "Causation",
+     "topic": "Navigation",
+     "stem": "The compass \"from the far east\" is best used as evidence of:",
+     "options": [
+      "Technology spreading from China",
+      "Europe inventing navigation tools on its own",
+      "The Ottomans closing trade routes",
+      "Spain's encomienda"
+     ],
+     "ans": 0,
+     "exp": "The compass came to Europe from China through contact.",
+     "why": [
+      "",
+      "The pilot says it came from the far east.",
+      "Not related; and they taxed, not closed.",
+      "Not related."
+     ],
+     "src": "S1"
+    },
+    {
+     "id": "A-4",
+     "type": "mcq",
+     "skill": "Claim in a source",
+     "topic": "Causes of exploration",
+     "stem": "Why, according to the merchant, is pepper so expensive?",
+     "options": [
+      "Pepper grows only in Portugal and Spain",
+      "Ships carry too little cargo",
+      "Kings forbid its sale",
+      "Many traders and taxes add costs"
+     ],
+     "ans": 3,
+     "exp": "Each middleman and Ottoman tax adds to the price.",
+     "why": [
+      "He says it comes from the Indies.",
+      "He describes a land route.",
+      "Not in the passage.",
+      ""
+     ],
+     "src": "S2"
+    },
+    {
+     "id": "A-5",
+     "type": "mcq",
+     "skill": "Effect",
+     "topic": "Causes of exploration",
+     "stem": "Which development most directly answered the merchant's wish in the second paragraph?",
+     "options": [
+      "Da Gama reaching India by sea",
+      "Cartier charting the St. Lawrence River",
+      "The encomienda system",
+      "Westerlies"
+     ],
+     "ans": 0,
+     "exp": "Da Gama's 1498 voyage opened direct sea trade with Asia.",
+     "why": [
+      "",
+      "That was a search in Canada.",
+      "That was labor in the Americas.",
+      "That is a wind."
+     ],
+     "src": "S2"
+    },
+    {
+     "id": "A-6",
+     "type": "mcq",
+     "skill": "Purpose",
+     "topic": "State support",
+     "stem": "The chronicler's main point is that the prince:",
+     "options": [
+      "Opposed exploring the coast of Africa",
+      "Sailed around the world himself",
+      "Paid for experts and voyages",
+      "Conquered the Caribbean"
+     ],
+     "ans": 2,
+     "exp": "Prince Henry shows state-sponsored exploration.",
+     "why": [
+      "He funded it.",
+      "He sent captains.",
+      "",
+      "That was Spain."
+     ],
+     "src": "S3"
+    },
+    {
+     "id": "A-7",
+     "type": "mcq",
+     "skill": "Causation",
+     "topic": "State support",
+     "stem": "Why did the prince keep paying even though some called it waste?",
+     "options": [
+      "He wanted to settle all of Africa's coast with farmers",
+      "He expected Asian wealth in return",
+      "He wanted to find the Northwest Passage",
+      "The Ottomans paid him"
+     ],
+     "ans": 1,
+     "exp": "States funded costly voyages expecting wealth, power and trade.",
+     "why": [
+      "Your sheet says the goal was wealth from trade.",
+      "",
+      "That was England and France.",
+      "Not in the passage."
+     ],
+     "src": "S3"
+    },
+    {
+     "id": "A-8",
+     "type": "mcq",
+     "skill": "Claim in a source",
+     "topic": "Spain",
+     "stem": "The labor system in the first paragraph is the:",
+     "options": [
+      "Portuguese trading-post system",
+      "Fur trade",
+      "Encomienda system",
+      "Fluyt"
+     ],
+     "ans": 2,
+     "exp": "Native people forced to labor for settlers: the encomienda.",
+     "why": [
+      "That was about trade, not forced labor.",
+      "That was in North America.",
+      "",
+      "That is a ship."
+     ],
+     "src": "S4"
+    },
+    {
+     "id": "A-9",
+     "type": "mcq",
+     "skill": "Comparison",
+     "topic": "Spain",
+     "stem": "Compared with Portugal in Asia, Spain in this passage is:",
+     "options": [
+      "Holding a few fortified coastal posts",
+      "Ruling land and its people",
+      "Searching for a northern passage",
+      "Avoiding religion"
+     ],
+     "ans": 1,
+     "exp": "Spain conquered land and pulled out wealth; Portugal controlled trade.",
+     "why": [
+      "That was Portugal's model.",
+      "",
+      "That was England and France.",
+      "The priests teach Catholicism."
+     ],
+     "src": "S4"
+    },
+    {
+     "id": "A-10",
+     "type": "mcq",
+     "skill": "Comparison",
+     "topic": "Ships",
+     "stem": "Which pair matches each ship to its job?",
+     "options": [
+      "Caravel: hauling cargo; galleon: exploring",
+      "Fluyt: warship; carrack: canoe",
+      "Galleon: river boat",
+      "Caravel: exploring; galleon: cargo"
+     ],
+     "ans": 3,
+     "exp": "Caravels explored; galleons hauled cargo.",
+     "why": [
+      "It is the other way around.",
+      "The fluyt was a cargo ship.",
+      "It was an ocean ship.",
+      ""
+     ]
+    }
+   ]
+  },
+  {
+   "name": "SAQs",
+   "mode": "practice",
+   "tips": [
+    "Use TEA for every part: T = Topic sentence (answer the question directly), E = Evidence (a specific person, place, term or date), A = Analysis (explain how it proves your point, using \"because,\" \"which led to\" or \"this allowed\").",
+    "Label your answers A, B and C and write in complete sentences. No introduction or thesis.",
+    "Your study sheets give a frame: [State] sponsored exploration because it wanted [economic goal]. For example, [specific voyage].",
+    "Stay inside 1450 to 1750 unless the question says otherwise."
+   ],
+   "sources": {
+    "S1": {
+     "title": "A pilot's notes",
+     "attr": "Practice passage in the voice of a Portuguese ship's pilot, about 1500.",
+     "label": "Practice passage written from your class materials (the 4.1 and 4.2 study sheets); not a real quotation.",
+     "paras": [
+      "At noon I take the height of the sun with the astrolabe and read the tables of the learned Zacuto, and so I know how far south we have come. The needle of the compass, which they say came to us from the far east, keeps our heading through the night.",
+      "But how far east or west we are, no man aboard can say. We guess it by our speed and the days we have sailed, and many a ship has been lost by a wrong guess."
+     ]
+    },
+    "S2": {
+     "title": "A merchant's complaint",
+     "attr": "Practice passage in the voice of a European spice merchant, before 1498.",
+     "label": "Practice passage written from your class materials (the 4.1 and 4.2 study sheets); not a real quotation.",
+     "paras": [
+      "The pepper I sell has passed through many hands before it reaches me. Each trader on the long road from the Indies adds his price, and the Ottoman officials take their tax at every port they hold. By the time it comes to my shop, a sack costs many times what it cost where it grew.",
+      "If a ship could sail straight to the Indies and back, the man who owned that route would grow richer than any king."
+     ]
+    }
+   },
+   "questions": [
+    {
+     "id": "SAQ1",
+     "type": "saq",
+     "src": "S1",
+     "lead": "Using the passage, answer (A), (B), and (C).",
+     "parts": [
+      {
+       "k": "A",
+       "prompt": "Identify one navigation tool in the passage that Europeans adopted from another culture.",
+       "skill": "Identifying evidence in a source",
+       "model": "The pilot uses the magnetic compass, which came to Europe from China. He says the needle came from the far east and keeps the ship's heading at night.",
+       "earns": "You name the compass (from China) or the astrolabe (improved by Islamic scholars).",
+       "weak": "\"A tool.\" Name it and where it came from.",
+       "tea": [
+        "The pilot uses the magnetic compass, which came to Europe from China.",
+        "The pilot uses the magnetic compass, which came to Europe from China.",
+        "He says the needle came from the far east and keeps the ship's heading at night."
+       ],
+       "check": [
+        [
+         "compass",
+         "astrolabe"
+        ]
+       ],
+       "checkLabels": [
+        "Names the compass or the astrolabe"
+       ]
+      },
+      {
+       "k": "B",
+       "prompt": "Explain one way cross-cultural interaction contributed to European maritime exploration in the period 1450–1750.",
+       "skill": "Explaining a cause",
+       "model": "The magnetic compass, which spread to Europe from China, let sailors hold a steady course on the open ocean. This made long voyages like da Gama's 1498 trip to India possible, opening direct sea trade between Europe and Asia.",
+       "earns": "You name a specific innovation, say where it came from, and explain its effect on trade or travel.",
+       "weak": "\"Europe learned from others.\" Name the tool, its origin and its effect.",
+       "tea": [
+        "The magnetic compass, which spread to Europe from China, let sailors hold a steady course on the open ocean.",
+        "The magnetic compass, which spread to Europe from China, let sailors hold a steady course on the open ocean.",
+        "This made long voyages like da Gama's 1498 trip to India possible, opening direct sea trade between Europe and Asia."
+       ],
+       "check": [
+        [
+         "compass",
+         "astrolabe",
+         "sternpost rudder",
+         "rudder",
+         "lateen",
+         "zacuto",
+         "map",
+         "al-idrisi"
+        ],
+        [
+         "china",
+         "chinese",
+         "islamic",
+         "muslim",
+         "asian",
+         "greek"
+        ],
+        [
+         "because",
+         "as",
+         "sparking",
+         "angered",
+         "drained",
+         "weakened",
+         "divided",
+         "created",
+         "spread",
+         "ended",
+         "so",
+         "so that",
+         "which",
+         "this meant",
+         "this let",
+         "this made",
+         "this gave",
+         "this allowed",
+         "led to",
+         "leading to",
+         "allowed",
+         "let",
+         "made",
+         "helped",
+         "as a result",
+         "therefore",
+         "since",
+         "meaning",
+         "caused",
+         "resulted",
+         "enabled",
+         "by",
+         "through"
+        ]
+       ],
+       "checkLabels": [
+        "Names a specific innovation",
+        "Says where it came from",
+        "Explains how or why (because, so, which, led to)"
+       ]
+      },
+      {
+       "k": "C",
+       "prompt": "Explain one limit on navigation described in the second paragraph.",
+       "skill": "Explaining a limit",
+       "model": "Sailors could not measure longitude, how far east or west they were. They had to guess from speed and days sailed, so ships were often lost until the chronometer was proven in 1761.",
+       "earns": "You name longitude (east–west position) and explain why it was a problem.",
+       "weak": "\"Sailing was hard.\" Name longitude.",
+       "tea": [
+        "Sailors could not measure longitude, how far east or west they were.",
+        "Sailors could not measure longitude, how far east or west they were.",
+        "They had to guess from speed and days sailed, so ships were often lost until the chronometer was proven in 1761."
+       ],
+       "check": [
+        [
+         "longitude",
+         "east or west",
+         "east-west",
+         "east–west"
+        ],
+        [
+         "because",
+         "as",
+         "sparking",
+         "angered",
+         "drained",
+         "weakened",
+         "divided",
+         "created",
+         "spread",
+         "ended",
+         "so",
+         "so that",
+         "which",
+         "this meant",
+         "this let",
+         "this made",
+         "this gave",
+         "this allowed",
+         "led to",
+         "leading to",
+         "allowed",
+         "let",
+         "made",
+         "helped",
+         "as a result",
+         "therefore",
+         "since",
+         "meaning",
+         "caused",
+         "resulted",
+         "enabled",
+         "by",
+         "through"
+        ]
+       ],
+       "checkLabels": [
+        "Names longitude (east–west position)",
+        "Explains how or why (because, so, which, led to)"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "SAQ2",
+     "type": "saq",
+     "src": "S2",
+     "lead": "Using the passage, answer (A), (B), and (C).",
+     "parts": [
+      {
+       "k": "A",
+       "prompt": "Identify one reason the merchant gives for the high price of pepper.",
+       "skill": "Identifying a claim",
+       "model": "The merchant says pepper is expensive because many traders on the overland road each add their price. The Ottomans also tax it at every port they hold.",
+       "earns": "You name the middlemen or the Ottoman taxes.",
+       "weak": "\"It is far away.\" Name who adds the cost.",
+       "tea": [
+        "The merchant says pepper is expensive because many traders on the overland road each add their price.",
+        "The merchant says pepper is expensive because many traders on the overland road each add their price.",
+        "The Ottomans also tax it at every port they hold."
+       ],
+       "check": [
+        [
+         "traders",
+         "middlemen",
+         "middleman",
+         "tax",
+         "taxes",
+         "ottoman",
+         "ottomans"
+        ]
+       ],
+       "checkLabels": [
+        "Names the middlemen or the Ottoman taxes"
+       ]
+      },
+      {
+       "k": "B",
+       "prompt": "Explain one economic cause of maritime exploration by a European state in the period 1450–1750.",
+       "skill": "Explaining a cause",
+       "model": "Portugal sponsored voyages around Africa because it wanted direct access to the Asian spice trade without paying overland middlemen. For example, Vasco da Gama reached India by sea in 1498, and Portugal then built fortified trading posts to control that trade.",
+       "earns": "You name a state, its economic goal and a specific voyage or development.",
+       "weak": "\"They wanted money.\" Name the state, the goal and an example.",
+       "tea": [
+        "Portugal sponsored voyages around Africa because it wanted direct access to the Asian spice trade without paying overland middlemen.",
+        "Portugal sponsored voyages around Africa because it wanted direct access to the Asian spice trade without paying overland middlemen.",
+        "For example, Vasco da Gama reached India by sea in 1498, and Portugal then built fortified trading posts to control that trade."
+       ],
+       "check": [
+        [
+         "portugal",
+         "portuguese",
+         "spain",
+         "spanish",
+         "england",
+         "france",
+         "dutch"
+        ],
+        [
+         "spice",
+         "spices",
+         "trade",
+         "middlemen",
+         "wealth",
+         "gold",
+         "silver",
+         "mining"
+        ],
+        [
+         "da gama",
+         "dias",
+         "columbus",
+         "trading posts",
+         "encomienda",
+         "cartier",
+         "cabot",
+         "east india",
+         "1498",
+         "1492"
+        ]
+       ],
+       "checkLabels": [
+        "Names a state",
+        "Names its economic goal",
+        "Gives a specific voyage or development"
+       ]
+      },
+      {
+       "k": "C",
+       "prompt": "Explain one difference between how Portugal and Spain made money from their empires.",
+       "skill": "Comparison",
+       "model": "Portugal made money by controlling trade through fortified trading posts on the coasts of Africa, India and Southeast Asia. Spain instead conquered land in the Americas and pulled out wealth through mining, agriculture and the forced labor of the encomienda system.",
+       "earns": "You contrast Portugal's trading posts with Spain's conquest, mining, farming or encomienda.",
+       "weak": "\"Spain was bigger.\" Compare how each made money.",
+       "tea": [
+        "Portugal made money by controlling trade through fortified trading posts on the coasts of Africa, India and Southeast Asia.",
+        "Portugal made money by controlling trade through fortified trading posts on the coasts of Africa, India and Southeast Asia.",
+        "Spain instead conquered land in the Americas and pulled out wealth through mining, agriculture and the forced labor of the encomienda system."
+       ],
+       "check": [
+        [
+         "trading posts",
+         "trading-post",
+         "trade",
+         "posts"
+        ],
+        [
+         "land",
+         "conquer",
+         "conquered",
+         "conquest",
+         "mining",
+         "agriculture",
+         "encomienda",
+         "forced labor"
+        ]
+       ],
+       "checkLabels": [
+        "Portugal side (trading posts, controlling trade)",
+        "Spain side (conquest, mining, farming, encomienda)"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Mock MCQs",
+   "mode": "exam",
+   "exam": "Mock test",
+   "examTips": [
+    "Treat this like the real test: Timer on, Shuffle off, all questions without looking anything up.",
+    "Aim for about one minute per question. Flag hard ones and come back.",
+    "Then use Retest Missed Questions."
+   ],
+   "tips": [
+    "Read the attribution line first: who is speaking, and from where. These are practice passages written from your study sheets.",
+    "Find the main idea of each paragraph before you look at the choices.",
+    "For \"best explained by\" questions, name the bigger development first (borrowed technology, state support, trading posts, land empire), then match it."
+   ],
+   "sources": {
+    "S5": {
+     "title": "A Dutch trader's letter",
+     "attr": "Practice passage in the voice of a Dutch merchant, early 1600s.",
+     "label": "Practice passage written from your class materials (the 4.1 and 4.2 study sheets); not a real quotation.",
+     "paras": [
+      "Our new ships are broad in the belly and need only a few sailors, so we carry more goods for less money than any rival. The Company now holds the trade of the spice islands, and our ships stop at the Cape to take on water and food before the long run to Asia."
+     ]
+    }
+   },
+   "questions": [
+    {
+     "id": "M-1",
+     "type": "mcq",
+     "skill": "Claim in a source",
+     "topic": "North Atlantic and the Dutch",
+     "stem": "The \"new ships\" in the passage are most likely:",
+     "options": [
+      "Fluyts",
+      "Caravels",
+      "Galleons",
+      "Carracks"
+     ],
+     "ans": 0,
+     "exp": "Broad cargo ships with small crews: the fluyt.",
+     "why": [
+      "",
+      "Caravels were small exploring ships; these carry big loads with few sailors.",
+      "Galleons were Spanish and armed; the writer is Dutch.",
+      "Carracks were Portuguese and Spanish ships, like two of da Gama's."
+     ],
+     "src": "S5"
+    },
+    {
+     "id": "M-2",
+     "type": "mcq",
+     "skill": "Context",
+     "topic": "North Atlantic and the Dutch",
+     "stem": "\"The Company\" in the passage is the:",
+     "options": [
+      "Spanish encomienda in the Americas",
+      "Portuguese court",
+      "Dutch East India Company",
+      "Fur trade"
+     ],
+     "ans": 2,
+     "exp": "The Dutch East India Company (1602) dominated Southeast Asian trade.",
+     "why": [
+      "That was a labor system.",
+      "The writer is Dutch.",
+      "",
+      "That was in North America."
+     ],
+     "src": "S5"
+    },
+    {
+     "id": "M-3",
+     "type": "mcq",
+     "skill": "Causation",
+     "topic": "North Atlantic and the Dutch",
+     "stem": "Why did the Dutch need a stop at the Cape?",
+     "options": [
+      "Ships to Asia passed it",
+      "Their silver mines were at the Cape",
+      "Cartier had claimed it for France",
+      "The Gulf Stream"
+     ],
+     "ans": 0,
+     "exp": "Ships on the long run around Africa to Asia stopped at the Cape for supplies.",
+     "why": [
+      "",
+      "No silver mines on your sheet.",
+      "Cartier was in Canada.",
+      "That is in the Atlantic near America."
+     ],
+     "src": "S5"
+    },
+    {
+     "id": "M-4",
+     "type": "mcq",
+     "skill": "Causation",
+     "topic": "Navigation",
+     "stem": "Columbus sailed southwest from Spain in 1492 mainly to:",
+     "options": [
+      "Catch the trade winds west",
+      "Ride the westerlies toward the Americas",
+      "Reach the Cape of Good Hope",
+      "Find the Gulf Stream"
+     ],
+     "ans": 0,
+     "exp": "Trade winds near the equator blow east to west.",
+     "why": [
+      "",
+      "The westerlies blow east, back to Europe.",
+      "That was the route around Africa.",
+      "That speeds eastbound trips."
+     ]
+    },
+    {
+     "id": "M-5",
+     "type": "mcq",
+     "skill": "Comparison",
+     "topic": "Comparing empires",
+     "stem": "Which is the BEST comparison of Portugal and Spain in this period?",
+     "options": [
+      "Both built fortified trading posts in Asia",
+      "Both searched for a Northwest Passage",
+      "Spain held trade; Portugal held land",
+      "Portugal held trade; Spain held land"
+     ],
+     "ans": 3,
+     "exp": "Portugal: trading-post empire. Spain: land empire in the Americas.",
+     "why": [
+      "Only Portugal did.",
+      "That was England and France.",
+      "Reversed.",
+      ""
+     ]
+    },
+    {
+     "id": "M-6",
+     "type": "mcq",
+     "skill": "Continuity and change",
+     "topic": "Causes of exploration",
+     "stem": "Which is the best example of continuity from earlier periods into the 1400s?",
+     "options": [
+      "Europe stopped trading with Asia entirely",
+      "The Ottomans closed all routes",
+      "Europe still wanted Asian goods",
+      "China banned the compass"
+     ],
+     "ans": 2,
+     "exp": "Demand for Asian goods continued; what changed was the route.",
+     "why": [
+      "Europe wanted more trade, not less.",
+      "They taxed them.",
+      "",
+      "Not on your sheet."
+     ]
+    },
+    {
+     "id": "M-7",
+     "type": "mcq",
+     "skill": "Effect",
+     "topic": "Spain",
+     "stem": "What did the voyage that returned to Spain in 1522 show?",
+     "options": [
+      "Africa could not be sailed around",
+      "The Atlantic and Pacific connect",
+      "Asia was reached by Columbus",
+      "Longitude was solved"
+     ],
+     "ans": 1,
+     "exp": "Magellan–Elcano's first circumnavigation proved the oceans connect.",
+     "why": [
+      "Dias had done it in 1488.",
+      "",
+      "He reached the Caribbean.",
+      "That was 1761."
+     ]
+    },
+    {
+     "id": "M-8",
+     "type": "mcq",
+     "skill": "Causation",
+     "topic": "Borrowed knowledge",
+     "stem": "Which best explains why Europeans could make long ocean voyages after 1450?",
+     "options": [
+      "They invented every tool they needed alone",
+      "They combined tools from other cultures",
+      "The Ottomans gave them maps",
+      "They had found longitude"
+     ],
+     "ans": 1,
+     "exp": "Tools from China and the Islamic world, combined and improved, made ocean crossings possible.",
+     "why": [
+      "Your sheet says Europe adopted and improved most.",
+      "",
+      "Not on your sheet.",
+      "That came in 1761."
+     ]
+    },
+    {
+     "id": "M-9",
+     "type": "mcq",
+     "skill": "Comparison",
+     "topic": "North Atlantic",
+     "stem": "England and France differed from Spain in the Americas mainly because they:",
+     "options": [
+      "Built fortified spice posts in India",
+      "Used the encomienda",
+      "Sailed around Africa",
+      "Sought a northern route to Asia"
+     ],
+     "ans": 3,
+     "exp": "Cabot and Cartier searched the North Atlantic for a passage to Asia.",
+     "why": [
+      "That was Portugal.",
+      "That was Spain.",
+      "That was Portugal.",
+      ""
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Long essay (LAQ)",
+   "mode": "practice",
+   "tips": [
+    "On the real exam the LAQ is one essay. Here each of the six rubric points has its own box so you can check them one at a time.",
+    "Thesis (A) and context (B) are your introduction. Evidence (C, D) are your body paragraphs. Reasoning (E) and complexity (F) can be part of the body or your conclusion.",
+    "Name specific evidence: a person, place, policy or date. \"Trade grew\" is not evidence; \"the Pax Mongolica punished banditry\" is.",
+    "Complexity is the hardest point: show the other side (\"However…\"), a similarity and a difference, or more than one cause."
+   ],
+   "questions": [
+    {
+     "id": "LAQ1",
+     "type": "saq",
+     "laq": true,
+     "title": "Long essay (LAQ)",
+     "lead": "In the period 1450 to 1750, European states sponsored voyages across the world's oceans. Develop an argument that evaluates the extent to which economic motives caused European maritime exploration.",
+     "parts": [
+      {
+       "k": "A",
+       "prompt": "Thesis",
+       "skill": "Thesis (1 point)",
+       "ph": "One or two sentences: your claim, and the reasons you'll argue.",
+       "model": "Economic motives were the main cause of European maritime exploration, because states wanted direct access to Asian trade and wealth from new lands. However, exploration was only possible because of technology borrowed from other cultures, and some states also wanted to spread Catholicism.",
+       "earns": "You make a claim that answers the prompt and can be defended, and it sets up your reasons (not just restating the prompt).",
+       "check": [
+        [
+         "main cause",
+         "economic",
+         "wealth",
+         "trade",
+         "money"
+        ],
+        [
+         "because",
+         "however",
+         "although",
+         "but"
+        ]
+       ],
+       "checkLabels": [
+        "Takes a position on economic motives",
+        "Gives reasons (because…, however…)"
+       ]
+      },
+      {
+       "k": "B",
+       "prompt": "Context",
+       "skill": "Contextualization (1 point)",
+       "ph": "Two or three sentences on the bigger picture before or around this period.",
+       "model": "Before 1450, Asian goods such as spices reached Europe over land routes, and each middleman added to the price while the Ottomans taxed the trade. At the same time, tools such as the compass from China and the astrolabe improved by Islamic scholars spread to Europe.",
+       "earns": "You describe a broader development before or during the period and connect it to the prompt.",
+       "check": [
+        [
+         "middleman",
+         "middlemen",
+         "ottomans",
+         "ottoman",
+         "taxed",
+         "spices",
+         "land routes",
+         "compass",
+         "astrolabe"
+        ]
+       ],
+       "checkLabels": [
+        "Describes the bigger picture (middlemen, Ottoman taxes, borrowed tools)"
+       ]
+      },
+      {
+       "k": "C",
+       "prompt": "Evidence 1",
+       "skill": "Evidence (1 point)",
+       "ph": "A specific example (a person, place, policy or date) and how it supports your thesis.",
+       "model": "Portugal sponsored voyages around Africa because it wanted the Asian spice trade without overland middlemen. Da Gama reached India by sea in 1498, and Portugal then built fortified trading posts to control the trade.",
+       "earns": "You give a specific, accurate example relevant to the prompt (together with D, two examples earn the first evidence point).",
+       "check": [
+        [
+         "da gama",
+         "1498",
+         "trading posts",
+         "portugal",
+         "dias"
+        ]
+       ],
+       "checkLabels": [
+        "A specific example (da Gama 1498, Portugal's trading posts)"
+       ]
+      },
+      {
+       "k": "D",
+       "prompt": "Evidence 2",
+       "skill": "Evidence supporting an argument (1 point)",
+       "ph": "A second specific example, and how it supports your thesis.",
+       "model": "Spain sponsored Columbus in 1492 to reach Asia by sailing west. After he reached the Caribbean, Spain conquered land and used the encomienda system, forcing Native people to labor in mines and fields to produce wealth for Spain.",
+       "earns": "You give a second specific example and explain how your examples support your argument.",
+       "check": [
+        [
+         "columbus",
+         "1492",
+         "encomienda",
+         "mines",
+         "spain",
+         "east india"
+        ],
+        [
+         "because",
+         "as",
+         "sparking",
+         "angered",
+         "drained",
+         "weakened",
+         "divided",
+         "created",
+         "spread",
+         "ended",
+         "so",
+         "so that",
+         "which",
+         "this meant",
+         "this let",
+         "this made",
+         "this gave",
+         "this allowed",
+         "led to",
+         "leading to",
+         "allowed",
+         "let",
+         "made",
+         "helped",
+         "as a result",
+         "therefore",
+         "since",
+         "meaning",
+         "caused",
+         "resulted",
+         "enabled",
+         "by",
+         "through"
+        ]
+       ],
+       "checkLabels": [
+        "A second example (Columbus, the encomienda, the Dutch East India Company)",
+        "Explains how or why (because, so, which, led to)"
+       ]
+      },
+      {
+       "k": "E",
+       "prompt": "Reasoning",
+       "skill": "Historical reasoning (1 point)",
+       "ph": "Tie it together with causation, comparison, or continuity and change.",
+       "model": "These examples show causation: the high cost of Asian goods led states to pay for costly and risky voyages, because they expected wealth, power and trade in return. Even the Dutch East India Company, founded in 1602, was a trading company built to profit from Southeast Asian trade.",
+       "earns": "You use causation, comparison, or continuity and change to frame your argument, not just list facts.",
+       "check": [
+        [
+         "causation",
+         "led to",
+         "because",
+         "caused",
+         "cause",
+         "expected"
+        ]
+       ],
+       "checkLabels": [
+        "Uses causation (led to, because)"
+       ]
+      },
+      {
+       "k": "F",
+       "prompt": "Complexity",
+       "skill": "Complexity (1 point)",
+       "ph": "Show the other side or a limit, and how your argument handles it.",
+       "model": "However, economic motives alone do not explain exploration. Without borrowed technology such as the compass, the sternpost rudder and the astrolabe, ocean crossings would not have been possible, and Spain also spread Catholicism in its colonies.",
+       "earns": "You show complex understanding: both sides, a similarity and a difference, more than one cause, or a link to another period.",
+       "check": [
+        [
+         "however",
+         "although",
+         "but",
+         "on the other hand",
+         "not completely",
+         "alone",
+         "while",
+         "yet"
+        ],
+        [
+         "technology",
+         "compass",
+         "rudder",
+         "astrolabe",
+         "catholicism",
+         "religion",
+         "borrowed"
+        ]
+       ],
+       "checkLabels": [
+        "Shows the other side (however, alone)",
+        "Names another cause (borrowed technology, Catholicism)"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

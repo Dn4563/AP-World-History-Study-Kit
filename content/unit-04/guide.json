@@ -1,0 +1,227 @@
+{
+ "flows": [
+  {
+   "id": "FC1",
+   "title": "How borrowed tools opened the oceans",
+   "deck": 1,
+   "steps": [
+    "Cross-cultural contact",
+    "Knowledge and tools spread",
+    "Europeans combine and improve them",
+    "Ocean crossings possible",
+    "New trade routes and empires"
+   ]
+  },
+  {
+   "id": "FC2",
+   "title": "The Atlantic round trip",
+   "deck": 2,
+   "steps": [
+    "Sail southwest from Europe",
+    "Trade winds carry you west",
+    "Reach the Americas",
+    "Sail north to the westerlies and Gulf Stream",
+    "Carried back east to Europe"
+   ]
+  },
+  {
+   "id": "FC3",
+   "title": "Why states paid for exploration",
+   "deck": 3,
+   "steps": [
+    "Asian goods cost more at every overland stop",
+    "Ottomans tax the routes",
+    "States fund experts, ships and voyages",
+    "Direct sea route to Asia",
+    "Wealth and power for the state"
+   ]
+  },
+  {
+   "id": "FC4",
+   "title": "Portugal's route to Asia",
+   "deck": 3,
+   "steps": [
+    "Prince Henry funds voyages down Africa",
+    "Dias rounds the Cape (1488)",
+    "Da Gama reaches India (1498)",
+    "Fortified trading posts",
+    "Control of the spice trade"
+   ]
+  },
+  {
+   "id": "FC5",
+   "title": "Spain's land empire",
+   "deck": 4,
+   "steps": [
+    "Columbus sails west for Asia (1492)",
+    "Reaches the Caribbean",
+    "Conquest of land",
+    "Mining, farming, encomienda",
+    "Wealth and Catholicism"
+   ]
+  }
+ ],
+ "tables": [
+  {
+   "title": "Compare the models",
+   "deck": 4,
+   "rows": [
+    [
+     "",
+     "Portugal",
+     "Spain",
+     "England, France, Dutch"
+    ],
+    [
+     "Goal",
+     "Direct sea access to Asian spices",
+     "Reach Asia by sailing west; found the Americas",
+     "A northern route to Asia"
+    ],
+    [
+     "How they made money",
+     "Fortified trading posts, controlling sea trade",
+     "Conquest, mining, agriculture, forced labor",
+     "Colonies, trading companies, fur trade"
+    ],
+    [
+     "Where",
+     "Coasts of Africa, India, Southeast Asia",
+     "The Americas",
+     "North America; Dutch also in Southeast Asia"
+    ],
+    [
+     "Key example",
+     "Da Gama, 1498",
+     "Columbus, 1492; encomienda",
+     "Cabot; Cartier; Dutch East India Co."
+    ]
+   ]
+  },
+  {
+   "title": "Which tool finds what",
+   "deck": 2,
+   "rows": [
+    [
+     "Tool",
+     "From",
+     "What it gave sailors"
+    ],
+    [
+     "Astrolabe",
+     "Ancient, improved by Islamic scholars",
+     "Latitude (north–south)"
+    ],
+    [
+     "Magnetic compass",
+     "China",
+     "Direction"
+    ],
+    [
+     "Marine chronometer",
+     "England (John Harrison), 1761",
+     "Longitude (east–west)"
+    ],
+    [
+     "Zacuto's tables",
+     "Abraham Zacuto, 1496",
+     "Latitude, used with the astrolabe"
+    ]
+   ]
+  },
+  {
+   "title": "Ships and their jobs",
+   "deck": 1,
+   "rows": [
+    [
+     "Ship",
+     "From",
+     "Job"
+    ],
+    [
+     "Caravel",
+     "Portugal",
+     "Exploring: fast and nimble"
+    ],
+    [
+     "Carrack",
+     "Portugal and Spain",
+     "Long ocean voyages (two of da Gama's ships)"
+    ],
+    [
+     "Galleon",
+     "Spain",
+     "Hauling heavy cargo, armed"
+    ],
+    [
+     "Fluyt",
+     "The Dutch",
+     "Cheap cargo: big loads, small crew"
+    ]
+   ]
+  }
+ ],
+ "cheat": [
+  {
+   "title": "Unit 4 so far in one sentence",
+   "kind": "list",
+   "items": [
+    "Using tools borrowed from China and the Islamic world, European states paid for voyages to reach Asian trade directly: Portugal built trading posts around Africa to Asia, Spain built a land empire in the Americas, and England, France and the Dutch searched the North Atlantic."
+   ]
+  },
+  {
+   "title": "Timeline",
+   "kind": "table",
+   "rows": [
+    [
+     "Year",
+     "Event"
+    ],
+    [
+     "1488",
+     "Dias rounds the Cape of Good Hope"
+    ],
+    [
+     "1492",
+     "Columbus sails west; Spain reaches the Caribbean"
+    ],
+    [
+     "1498",
+     "Da Gama reaches India by sea"
+    ],
+    [
+     "1519–1522",
+     "Magellan–Elcano: first voyage around the world"
+    ],
+    [
+     "1534",
+     "Cartier's first voyage"
+    ],
+    [
+     "1602",
+     "Dutch East India Company founded"
+    ],
+    [
+     "1652",
+     "Dutch supply station at the Cape (Cape Town)"
+    ],
+    [
+     "1761",
+     "Chronometer proven at sea"
+    ]
+   ]
+  },
+  {
+   "title": "Don't mix these up",
+   "kind": "list",
+   "items": [
+    "Latitude (astrolabe, north–south) vs. longitude (chronometer, east–west, 1761).",
+    "Caravel = exploring. Galleon = hauling cargo.",
+    "Trade winds take you west. Westerlies bring you back east.",
+    "Invented vs. adopted: Europe adopted and improved the compass and the astrolabe.",
+    "Columbus was trying to reach Asia, not America.",
+    "The Ottomans taxed trade; they didn't close it."
+   ]
+  }
+ ]
+}

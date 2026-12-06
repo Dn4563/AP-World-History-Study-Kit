@@ -1,0 +1,224 @@
+{
+ "sections": [
+  {
+   "name": "Midterm bank",
+   "mode": "bank",
+   "tips": [],
+   "sources": {
+    "W10": {
+     "title": "A captain's letter to Lisbon",
+     "attr": "Practice passage in the voice of a Portuguese captain at a fortified post on the Indian coast, about 1510",
+     "label": "Practice passage written for this kit from your class notes; not a real quotation.",
+     "paras": [
+      "We do not seek to rule the lands behind this coast. With our fort at this harbor and our ships at the narrow strait, no pepper may pass to the west except through our hands. The pepper that once reached Europe only after many traders and Ottoman officials had taken their share now sails straight to Lisbon, and the king's treasury fills."
+     ]
+    }
+   },
+   "questions": [
+    {
+     "id": "MB-04-1",
+     "type": "mcq",
+     "topic": "Unit 4: Exploration",
+     "stem": "The captain's strategy is an example of:",
+     "options": [
+      "A land empire built by conquest",
+      "A trading-post empire",
+      "The encomienda system",
+      "A search for a northern passage"
+     ],
+     "ans": 1,
+     "exp": "Forts at harbors and straits to control trade: Portugal's trading-post empire.",
+     "why": [
+      "He says Portugal does not rule the land behind the coast.",
+      "",
+      "That was Spain's forced labor.",
+      "That was England and France."
+     ],
+     "src": "W10"
+    },
+    {
+     "id": "MB-04-2",
+     "type": "mcq",
+     "topic": "Unit 4: Exploration",
+     "stem": "Compared with Spain in the Americas, the captain's approach focuses MORE on:",
+     "options": [
+      "Mining and farming conquered land",
+      "Controlling the routes trade used",
+      "Spreading Catholicism by forced labor",
+      "Trading furs with Native peoples"
+     ],
+     "ans": 1,
+     "exp": "Portugal controlled trade, not land; Spain conquered land and pulled out wealth.",
+     "why": [
+      "That was Spain's model.",
+      "",
+      "Not his focus.",
+      "That was North America."
+     ],
+     "src": "W10"
+    },
+    {
+     "id": "MB-04-3",
+     "type": "mcq",
+     "topic": "Unit 4: Exploration",
+     "stem": "The second paragraph BEST reflects which cause of exploration?",
+     "options": [
+      "Finding a northern route to Asia",
+      "Proving that the oceans connect",
+      "Cutting out overland middlemen",
+      "Escaping Spanish control"
+     ],
+     "ans": 2,
+     "exp": "Pepper sailing straight to Lisbon skips the traders and Ottoman taxes.",
+     "why": [
+      "That was Cabot and Cartier.",
+      "That was Magellan–Elcano.",
+      "",
+      "Not in the passage."
+     ],
+     "src": "W10"
+    },
+    {
+     "id": "MB-04-4",
+     "type": "mcq",
+     "topic": "Unit 4: Technology",
+     "stem": "Why could a sailor in 1500 find his latitude but not his longitude?",
+     "options": [
+      "The astrolabe had not reached Europe yet",
+      "The compass pointed only east and west",
+      "Longitude needed exact time at sea",
+      "Trade winds hid the stars"
+     ],
+     "ans": 2,
+     "exp": "The chronometer, which kept exact time at sea, was proven only in 1761.",
+     "why": [
+      "Portuguese sailors already used it.",
+      "It showed direction.",
+      "",
+      "Not on your sheet."
+     ]
+    },
+    {
+     "id": "MB-04-5",
+     "type": "mcq",
+     "topic": "Unit 4: Technology",
+     "stem": "Which BEST describes where Europe's ocean-going technology came from?",
+     "options": [
+      "Nearly all of it was invented in Portugal",
+      "Most came from the Americas",
+      "It was invented after 1750",
+      "Much was borrowed and improved"
+     ],
+     "ans": 3,
+     "exp": "Europe adopted and improved tools from China and the Islamic world.",
+     "why": [
+      "The compass came from China; the rudder from Asian and Islamic ships.",
+      "Not on your sheet.",
+      "It was used from the 1400s.",
+      ""
+     ]
+    },
+    {
+     "id": "MB-04-6",
+     "type": "mcq",
+     "topic": "Unit 4: Exploration",
+     "stem": "A historian argues that states drove early exploration. Which evidence BEST supports this?",
+     "options": [
+      "Ottoman officials taxing the trade routes",
+      "Dutch ships needing small crews",
+      "The Gulf Stream speeding trips",
+      "Prince Henry paying for voyages"
+     ],
+     "ans": 3,
+     "exp": "Prince Henry funded voyages, ships and experts like Jehuda Cresques.",
+     "why": [
+      "That raised costs; it doesn't show states sponsoring voyages.",
+      "That is about ship design.",
+      "A current, not a state.",
+      ""
+     ]
+    },
+    {
+     "id": "MB-04-7",
+     "type": "mcq",
+     "topic": "Unit 4: Exploration",
+     "stem": "Columbus's voyage and Cabot's voyage were SIMILAR in that both:",
+     "options": [
+      "Sailed around the Cape of Good Hope",
+      "Sought a sea route to Asia",
+      "Were paid for by Portugal",
+      "Founded posts in India"
+     ],
+     "ans": 1,
+     "exp": "Columbus sailed west for Asia; Cabot searched for a Northwest Passage.",
+     "why": [
+      "That was the route around Africa.",
+      "",
+      "Spain sent Columbus; England sent Cabot.",
+      "That was Portugal."
+     ]
+    },
+    {
+     "id": "MB-04-8",
+     "type": "mcq",
+     "topic": "Unit 4: Exploration",
+     "stem": "The Dutch supply station at the Cape (1652) is BEST explained by:",
+     "options": [
+      "Growing Dutch trade in Asia",
+      "Spain's conquest of the Caribbean",
+      "France's search in Canada",
+      "Dias reaching India in 1498"
+     ],
+     "ans": 0,
+     "exp": "After 1602 the Dutch East India Company's ships passed the Cape on the way to Asia.",
+     "why": [
+      "",
+      "Not related to the Cape.",
+      "That was in North America.",
+      "Dias rounded the Cape in 1488; da Gama reached India."
+     ]
+    },
+    {
+     "id": "MB-04-9",
+     "type": "mcq",
+     "topic": "Unit 4: Exploration",
+     "stem": "Which was a CONTINUITY from before 1450 into the age of exploration?",
+     "options": [
+      "European demand for Asian goods",
+      "Reliance on land routes for all Asian goods",
+      "No contact with the Americas",
+      "The use of only Spanish ships"
+     ],
+     "ans": 0,
+     "exp": "Europe still wanted Asian goods; what changed was the route.",
+     "why": [
+      "",
+      "Sea routes changed that.",
+      "Columbus changed that.",
+      "Many states sailed."
+     ]
+    },
+    {
+     "id": "MB-04-10",
+     "type": "mcq",
+     "topic": "Unit 4: Exploration",
+     "stem": "The encomienda system BEST shows which motive behind Spain's empire?",
+     "options": [
+      "Getting wealth from forced labor",
+      "Finding a northern passage to Asia",
+      "Controlling sea chokepoints",
+      "Charting ocean currents"
+     ],
+     "ans": 0,
+     "exp": "Forced Native labor produced wealth for Spain: the economic motive.",
+     "why": [
+      "",
+      "That was England and France.",
+      "That was Portugal.",
+      "Not a motive."
+     ]
+    }
+   ]
+  }
+ ]
+}

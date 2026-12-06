@@ -3168,6 +3168,205 @@
           ]
         }
       ]
+    },
+    {
+      "name": "Long essay (LAQ)",
+      "mode": "practice",
+      "tips": [
+        "On the real exam the LAQ is one essay. Here each of the six rubric points has its own box so you can check them one at a time.",
+        "Thesis (A) and context (B) are your introduction. Evidence (C, D) are your body paragraphs. Reasoning (E) and complexity (F) can be part of the body or your conclusion.",
+        "Name specific evidence: a person, place, policy or date. \"Trade grew\" is not evidence; \"the Pax Mongolica punished banditry\" is.",
+        "Complexity is the hardest point: show the other side (\"However…\"), a similarity and a difference, or more than one cause."
+      ],
+      "questions": [
+        {
+          "id": "LAQ1",
+          "type": "saq",
+          "laq": true,
+          "title": "Long essay (LAQ)",
+          "lead": "In the period c. 1200 to c. 1450, trade networks connected much of Afro-Eurasia. Develop an argument that evaluates the extent to which the Mongol Empire increased the exchange of goods and ideas across Eurasia.",
+          "parts": [
+            {
+              "k": "A",
+              "prompt": "Thesis",
+              "skill": "Thesis (1 point)",
+              "ph": "One or two sentences: your claim, and the reasons you'll argue.",
+              "model": "The Mongol Empire greatly increased the exchange of goods and ideas across Eurasia because the Pax Mongolica made trade routes safer and the khans tolerated many religions. However, Mongol conquest also destroyed cities and helped spread the Black Death.",
+              "earns": "You make a claim that answers the prompt and can be defended, and it sets up your reasons (not just restating the prompt).",
+              "check": [
+                [
+                  "increased",
+                  "greatly",
+                  "largely",
+                  "somewhat",
+                  "limited"
+                ],
+                [
+                  "pax mongolica",
+                  "safer",
+                  "tolerated",
+                  "tolerance",
+                  "routes",
+                  "religions"
+                ]
+              ],
+              "checkLabels": [
+                "Takes a position on how much exchange increased",
+                "Gives reasons (Pax Mongolica, safer routes, tolerance)"
+              ]
+            },
+            {
+              "k": "B",
+              "prompt": "Context",
+              "skill": "Contextualization (1 point)",
+              "ph": "Two or three sentences on the bigger picture before or around this period.",
+              "model": "Before the Mongols, the Silk Roads already carried luxury goods such as silk and porcelain, and Chinese innovations such as paper money and flying cash made long-distance trade easier. The Mongols conquered the lands along these routes and brought much of Eurasia under one authority.",
+              "earns": "You describe a broader development before or during the period and connect it to the prompt.",
+              "check": [
+                [
+                  "silk roads",
+                  "paper money",
+                  "flying cash",
+                  "before"
+                ]
+              ],
+              "checkLabels": [
+                "Describes the bigger picture (Silk Roads, earlier innovations)"
+              ]
+            },
+            {
+              "k": "C",
+              "prompt": "Evidence 1",
+              "skill": "Evidence (1 point)",
+              "ph": "A specific example (a person, place, policy or date) and how it supports your thesis.",
+              "model": "During the Pax Mongolica, about 1250 to 1350, the Mongols kept roads in good repair and punished banditry. Safer routes led to more merchants crossing Eurasia, and the yam relay system linked the far ends of the empire.",
+              "earns": "You give a specific, accurate example relevant to the prompt (together with D, two examples earn the first evidence point).",
+              "check": [
+                [
+                  "pax mongolica",
+                  "roads",
+                  "banditry",
+                  "yam",
+                  "relay"
+                ]
+              ],
+              "checkLabels": [
+                "A specific example of trade (Pax Mongolica, banditry, the yam)"
+              ]
+            },
+            {
+              "k": "D",
+              "prompt": "Evidence 2",
+              "skill": "Evidence supporting an argument (1 point)",
+              "ph": "A second specific example, and how it supports your thesis.",
+              "model": "Ideas moved along with goods. Greek medicine advanced by Islamic scholars such as Ibn Sina and Hindu-Arabic numerals from India both reached Europe through Mongol-era contact, and Kublai Khan welcomed foreigners such as Marco Polo.",
+              "earns": "You give a second specific example and explain how your examples support your argument.",
+              "check": [
+                [
+                  "medicine",
+                  "ibn sina",
+                  "numerals",
+                  "hindu-arabic",
+                  "marco polo",
+                  "kublai"
+                ],
+                [
+                  "because",
+                  "as",
+                  "sparking",
+                  "angered",
+                  "drained",
+                  "weakened",
+                  "divided",
+                  "created",
+                  "spread",
+                  "ended",
+                  "so",
+                  "so that",
+                  "which",
+                  "this meant",
+                  "this let",
+                  "this made",
+                  "this gave",
+                  "this allowed",
+                  "led to",
+                  "leading to",
+                  "allowed",
+                  "let",
+                  "made",
+                  "helped",
+                  "as a result",
+                  "therefore",
+                  "since",
+                  "meaning",
+                  "caused",
+                  "resulted",
+                  "enabled",
+                  "by",
+                  "through"
+                ]
+              ],
+              "checkLabels": [
+                "A specific example of ideas moving (medicine, numerals, Marco Polo)",
+                "Explains how or why (because, so, which, led to)"
+              ]
+            },
+            {
+              "k": "E",
+              "prompt": "Reasoning",
+              "skill": "Historical reasoning (1 point)",
+              "ph": "Tie it together with causation, comparison, or continuity and change.",
+              "model": "These were effects of Mongol rule: because the khans allowed many religions and protected merchants, trade grew faster than before. Mongol control caused routes to stay open across thousands of miles.",
+              "earns": "You use causation, comparison, or continuity and change to frame your argument, not just list facts.",
+              "check": [
+                [
+                  "because",
+                  "caused",
+                  "led to",
+                  "effect",
+                  "effects",
+                  "result"
+                ]
+              ],
+              "checkLabels": [
+                "Uses causation (because, caused, led to)"
+              ]
+            },
+            {
+              "k": "F",
+              "prompt": "Complexity",
+              "skill": "Complexity (1 point)",
+              "ph": "Show the other side or a limit, and how your argument handles it.",
+              "model": "However, the Mongols were destroyers as well as connectors. Hulegu destroyed Baghdad in 1258, and the same routes carried the Black Death, which killed about a third of Europe. The empire also split into rival khanates, so its connecting role did not last.",
+              "earns": "You show complex understanding: both sides, a similarity and a difference, more than one cause, or a link to another period.",
+              "check": [
+                [
+                  "however",
+                  "although",
+                  "but",
+                  "on the other hand",
+                  "not completely",
+                  "alone",
+                  "while",
+                  "yet"
+                ],
+                [
+                  "baghdad",
+                  "black death",
+                  "plague",
+                  "destroyed",
+                  "khanates",
+                  "destroyers"
+                ]
+              ],
+              "checkLabels": [
+                "Shows the other side (however, although)",
+                "Names a limit (Baghdad, the Black Death, the khanates)"
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }

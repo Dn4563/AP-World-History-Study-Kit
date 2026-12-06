@@ -180,6 +180,10 @@ def main():
         {"name": "SAQs", "mode": "practice", "tips": TIPS_SAQ, "sources": saq_src, "questions": SAQ},
         {"name": "Mock MCQs", "mode": "exam", "exam": "Mock test", "examTips": ["Treat this like the real test: Timer on, Shuffle off, all questions without looking anything up.", "Aim for about one minute per question. Flag hard ones and come back.", "Then use Retest Missed Questions."], "tips": TIPS_MCQ, "sources": used(m), "questions": m},
     ]}
+    # Sections written by other scripts (the LAQ from scripts/saq-src/laqs.py) are kept.
+    try: old = json.load(open(os.path.join(ROOT, "practice.json")))["sections"]
+    except Exception: old = []
+    practice["sections"] += [s for s in old if s["name"] not in {x["name"] for x in practice["sections"]}]
     json.dump(practice, open(os.path.join(ROOT, "practice.json"), "w"), indent=1, ensure_ascii=False)
     json.dump(GUIDE, open(os.path.join(ROOT, "guide.json"), "w"), indent=1, ensure_ascii=False)
     json.dump([], open(os.path.join(ROOT, "scenarios.json"), "w"))
