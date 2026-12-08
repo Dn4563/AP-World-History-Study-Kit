@@ -201,6 +201,10 @@ DECKS = [
 ]
 
 
+from u4_more import MORE  # topics 4.3 to 4.8
+DECKS += MORE
+
+
 def main():
     root = os.path.join(os.path.dirname(os.path.abspath(__file__)), "../../content/unit-04")
     os.makedirs(root, exist_ok=True)

@@ -587,6 +587,27 @@
    "exp": "Vietnam rejected Chinese social customs such as foot binding."
   }
  ],
+ "Joseon Neo-Confucianism": [
+  {
+   "q": "A Korean adviser in 1424 says Buddhist monks \"sit around and eat\" and make the people poor. This view best reflects:",
+   "right": "Joseon rulers backing Neo-Confucianism",
+   "wrong": [
+    [
+     "Mongol rulers forcing Buddhism on Korea",
+     "He attacks Buddhism, not promotes it."
+    ],
+    [
+     "Korea adopting Islam from traders",
+     "Not connected."
+    ],
+    [
+     "Japan's shoguns ruling Korea",
+     "Korea had its own kings."
+    ]
+   ],
+   "exp": "The early Joseon state made Neo-Confucianism its official ideology and pushed Buddhism aside."
+  }
+ ],
  "Dar al-Islam": [
   {
    "q": "Which best explains how Dar al-Islam stayed culturally united while split among rulers?",
@@ -711,6 +732,27 @@
     ]
    ],
    "exp": "Al-Andalus was a center of learning on Europe's doorstep."
+  }
+ ],
+ "Ain Jalut (1260)": [
+  {
+   "q": "The Mongols destroyed Baghdad in 1258 but never took Egypt. What best explains this?",
+   "right": "Mamluk victory at Ain Jalut",
+   "wrong": [
+    [
+     "Seljuk Turks defending Cairo",
+     "The Seljuks were not the ones who stopped them."
+    ],
+    [
+     "A Mongol treaty with the caliph",
+     "The Mongols killed the caliph."
+    ],
+    [
+     "Crusader armies in Syria",
+     "The Mamluks stopped them."
+    ]
+   ],
+   "exp": "The Mamluks beat the Mongols at Ain Jalut in 1260."
   }
  ],
  "Preserving Greek learning": [
@@ -900,6 +942,27 @@
     ]
    ],
    "exp": "Unit 3 picks up with these three Muslim empires."
+  }
+ ],
+ "Sufism": [
+  {
+   "q": "Islam spread in South Asia and Africa partly by blending with local practices. Which group best fits this pattern?",
+   "right": "Sufi mystics",
+   "wrong": [
+    [
+     "Ottoman Janissary armies in the Balkans",
+     "That's conquest, and from a later unit."
+    ],
+    [
+     "Abbasid tax collectors",
+     "Not a way the faith spread."
+    ],
+    [
+     "Seljuk sultans",
+     "Rulers, not missionaries."
+    ]
+   ],
+   "exp": "Your guide lists Sufis with conquest, merchants and missionaries, and ties Sufism to religious syncretism in Africa and Asia."
   }
  ],
  "Delhi Sultanate": [
@@ -1763,6 +1826,27 @@
    "exp": "Iron was worked mainly into weapons."
   }
  ],
+ "Ethiopia": [
+  {
+   "q": "Your guide's Unit 1 chart lists which three African state systems together?",
+   "right": "Great Zimbabwe, Ethiopia, Hausa",
+   "wrong": [
+    [
+     "The Aztec, the Inca and Mississippi culture",
+     "Those are the Americas."
+    ],
+    [
+     "Seljuks, Mamluks and the Delhi Sultanate",
+     "Those are Islamic states."
+    ],
+    [
+     "Khmer, Majapahit and Srivijaya",
+     "Southeast Asia."
+    ]
+   ],
+   "exp": "The guide groups Great Zimbabwe, Ethiopia and the Hausa kingdoms as Africa's state systems."
+  }
+ ],
  "Griots": [
   {
    "q": "Why were griots so important in West Africa?",
@@ -2139,6 +2223,48 @@
     ]
    ],
    "exp": "Preserved classical works fed Europe's rebirth of learning."
+  }
+ ],
+ "Scholasticism": [
+  {
+   "q": "A medieval theologian backs his argument with a Bible verse and a quote from a Roman writer. This method is typical of:",
+   "right": "Scholastic thinkers",
+   "wrong": [
+    [
+     "Humanists rejecting religion",
+     "Humanists didn't reject religion, and he uses the Bible."
+    ],
+    [
+     "Monks withdrawing from the world",
+     "He is reasoning about society."
+    ],
+    [
+     "Popes claiming power over kings",
+     "Not about church power."
+    ]
+   ],
+   "exp": "Scholasticism joined faith and classical reason."
+  }
+ ],
+ "Thomas Aquinas": [
+  {
+   "q": "Aquinas's argument against selling goods for more than they are worth is best understood in the context of:",
+   "right": "Growing trade in Europe",
+   "wrong": [
+    [
+     "The Black Death emptying European towns",
+     "His argument comes from rising commerce."
+    ],
+    [
+     "The Crusades",
+     "Not about prices."
+    ],
+    [
+     "Feudal lords freeing serfs",
+     "Not about trade."
+    ]
+   ],
+   "exp": "Growing trade in the High Middle Ages raised questions about fair prices."
   }
  ]
 }

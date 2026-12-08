@@ -1,6 +1,241 @@
 {
  "sections": [
   {
+   "name": "Midterm guide practice",
+   "mode": "practice",
+   "tips": [
+    "These are the 36 practice questions from your teacher's midterm study guide (9 per unit), in the same order and with the same answer letters, so you can check against the printed key.",
+    "Try them without notes first, like the real test. For each one you miss, read why the right answer is right.",
+    "The real midterm has 30 multiple-choice questions in sets of 1 to 4 about a source, in about 30 minutes."
+   ],
+   "sources": {
+    "G7": {
+     "title": "Georgiewitz on the devshirme",
+     "attr": "Bartholomew Georgiewitz, Hungarian Christian who was held captive in the Ottoman Empire, account published in the mid-1500s",
+     "label": "Primary source from your teacher's midterm study guide.",
+     "paras": [
+      "Apart from the other tax burdens which the Christians had to bear under Turkish rule, from time to time their handsomest offspring were seized from them. Separating the children from their parents, the Turks would instruct them in the martial arts. These children, abducted by force, never returned to their parents. Alienated from the Christian religion, little by little they forgot faith, parents, brothers and sisters, and all their blood relatives, so that when they later encountered their parents they no longer even recognized them."
+     ]
+    },
+    "G8": {
+     "title": "The Kangxi Emperor's Sacred Edict",
+     "attr": "Selections from the Sacred Edict, Kangxi Emperor of the Qing dynasty, 1670",
+     "label": "Primary source from your teacher's midterm study guide.",
+     "paras": [
+      "1. Highly esteem filial piety and brotherly submission to give due weight to social relations; 2. Behave generously toward your family to promote harmony and peace; 4. Respect farming and the cultivation of mulberry trees to ensure sufficient clothing and food; 6. Give weight to schools and academies in order to honor the scholar; 7. Wipe out strange beliefs to elevate the correct doctrine."
+     ]
+    },
+    "G9": {
+     "title": "English merchants on the road to Isfahan",
+     "attr": "Richard Steel and John Crowther, English merchants, describing their journey from India to the Safavid capital of Isfahan, 1615-1616",
+     "label": "Primary source from your teacher's midterm study guide.",
+     "paras": [
+      "At this town [Farah, on the road into Persia], all merchants going into Persia must remain for seven, eight, or ten days; and here the king's treasurer sees all their packs weighed . . . and exacts a duty of three per cent. . . . On their way into Persia, merchants are used with much favor, lest they should make complaints to the king, who will have merchants kindly treated; but on their return into India, they are treated with extreme rigor, being searched to the very skin for money, as it is death to transport any gold or silver coin from Persia. . . . They likewise look narrowly for horses and slaves, neither of which are allowed to be taken out of the country."
+     ]
+    }
+   },
+   "questions": [
+    {
+     "id": "G19",
+     "type": "mcq",
+     "skill": "Purpose",
+     "topic": "Midterm guide",
+     "stem": "The Ottoman practice described in the passage was mainly intended to",
+     "options": [
+      "create soldiers and officials whose only loyalty was to the sultan",
+      "reduce the Christian population of the Balkans",
+      "raise money by selling captured children abroad",
+      "train Christian priests to serve in Ottoman lands"
+     ],
+     "ans": 0,
+     "exp": "Key: Boys cut off from their families were loyal only to the sultan.",
+     "why": [
+      "",
+      "The goal was loyal servants, not fewer Christians.",
+      "The boys were trained, not sold.",
+      "They were trained in martial arts and left Christianity."
+     ],
+     "src": "G7"
+    },
+    {
+     "id": "G20",
+     "type": "mcq",
+     "skill": "Sourcing",
+     "topic": "Midterm guide",
+     "stem": "Georgiewitz's focus on grieving parents and children losing their faith most likely reflects",
+     "options": [
+      "his role as an Ottoman official defending the system",
+      "his belief that the system made the Ottoman army weaker",
+      "his goal of describing Ottoman military training in detail",
+      "his point of view as a Christian writing for Christian readers in Europe"
+     ],
+     "ans": 3,
+     "exp": "Key: His sympathy is with the Christian families.",
+     "why": [
+      "He was a captive, not an official, and he isn't defending it.",
+      "He says nothing about the army being weaker.",
+      "He gives one line on training; the focus is the families.",
+      ""
+     ],
+     "src": "G7"
+    },
+    {
+     "id": "G21",
+     "type": "mcq",
+     "skill": "Comparison",
+     "topic": "Midterm guide",
+     "stem": "The system described is most similar to which earlier development?",
+     "options": [
+      "The Chinese civil service exam system",
+      "Serfdom on European manors",
+      "The Mamluk practice of training enslaved Turkish boys as soldiers and rulers",
+      "The Aztec practice of taking captives for sacrifice"
+     ],
+     "ans": 2,
+     "exp": "Key: Both the Mamluk and Ottoman systems turned enslaved outsiders into a military elite.",
+     "why": [
+      "Exams were open competitions, not seized boys.",
+      "Serfs farmed land; they weren't trained as an elite.",
+      "",
+      "Captives were sacrificed, not trained to serve."
+     ],
+     "src": "G7"
+    },
+    {
+     "id": "G22",
+     "type": "mcq",
+     "skill": "Causation",
+     "topic": "Midterm guide",
+     "stem": "The Kangxi Emperor's promotion of these values is best explained by",
+     "options": [
+      "the need of Manchu rulers to gain legitimacy with the Han Chinese majority",
+      "pressure from European missionaries to reform Chinese education",
+      "the Qing goal of replacing Confucianism with Manchu religious traditions",
+      "a rebellion by Chinese merchants against high taxes"
+     ],
+     "ans": 0,
+     "exp": "Key: The Manchus were a minority ruling a Han Chinese majority.",
+     "why": [
+      "",
+      "These are Confucian values, not missionary ones.",
+      "The edict promotes Confucian values.",
+      "No rebellion is mentioned."
+     ],
+     "src": "G8"
+    },
+    {
+     "id": "G23",
+     "type": "mcq",
+     "skill": "Comparison",
+     "topic": "Midterm guide",
+     "stem": "The edict's command to \"wipe out strange beliefs\" is most similar to which development in another land-based empire?",
+     "options": [
+      "The Mughal emperor Akbar welcoming scholars of many faiths to his court",
+      "The Safavid shahs making Shia Islam the official religion and pressuring others to convert",
+      "The Ottoman millet system allowing religious communities to run their own affairs",
+      "The Mongol khans honoring the holidays of several religions"
+     ],
+     "ans": 1,
+     "exp": "Key: The Safavids also enforced one official belief system.",
+     "why": [
+      "That's tolerance, the opposite.",
+      "",
+      "Millets allowed other faiths.",
+      "That's tolerance too."
+     ],
+     "src": "G8"
+    },
+    {
+     "id": "G24",
+     "type": "mcq",
+     "skill": "Purpose",
+     "topic": "Midterm guide",
+     "stem": "Which of the following best describes the purpose of the edict as a whole?",
+     "options": [
+      "To encourage merchants to expand overseas trade",
+      "To prepare the population for war with Russia",
+      "To build a stable, orderly society based on family duty, farming, and Confucian learning",
+      "To weaken the power of the scholar-official class"
+     ],
+     "ans": 2,
+     "exp": "Key: Every rule ties family, farming, or learning to social order.",
+     "why": [
+      "Trade isn't mentioned.",
+      "War isn't mentioned.",
+      "",
+      "It says to honor the scholar."
+     ],
+     "src": "G8"
+    },
+    {
+     "id": "G25",
+     "type": "mcq",
+     "skill": "Claim in a source",
+     "topic": "Midterm guide",
+     "stem": "The rules described in the passage show that the Safavid state",
+     "options": [
+      "allowed merchants to trade without any government involvement",
+      "banned all foreign merchants from entering Persia",
+      "relied on European trading companies to collect its taxes",
+      "used control of trade to raise revenue and keep valuable resources inside the empire"
+     ],
+     "ans": 3,
+     "exp": "Key: The state collected duties and blocked exports of coin, horses, and slaves.",
+     "why": [
+      "The king's treasurer weighs packs and takes a duty.",
+      "Merchants are let in, even treated with favor.",
+      "The king's treasurer collects it.",
+      ""
+     ],
+     "src": "G9"
+    },
+    {
+     "id": "G26",
+     "type": "mcq",
+     "skill": "Comparison",
+     "topic": "Midterm guide",
+     "stem": "The ban on taking gold and silver coin out of Persia is most similar to",
+     "options": [
+      "European mercantilist policies aimed at keeping bullion in the home country",
+      "the Ming dynasty requiring taxes to be paid in silver",
+      "Mansa Musa giving away gold on his pilgrimage to Mecca",
+      "the Spanish shipping American silver to Manila"
+     ],
+     "ans": 0,
+     "exp": "Key: Mercantilists also tried to keep gold and silver at home.",
+     "why": [
+      "",
+      "Collecting taxes in silver isn't banning its export.",
+      "Giving gold away is the opposite of keeping it.",
+      "That sends silver out."
+     ],
+     "src": "G9"
+    },
+    {
+     "id": "G27",
+     "type": "mcq",
+     "skill": "Sourcing",
+     "topic": "Midterm guide",
+     "stem": "The authors most likely included these details because their intended audience was",
+     "options": [
+      "Safavid officials who needed instructions for collecting taxes",
+      "other English merchants who would need to know the rules before traveling",
+      "Mughal rulers planning to invade Persia",
+      "Christian missionaries hoping to convert the shah"
+     ],
+     "ans": 1,
+     "exp": "Key: These are practical warnings meant for other traders.",
+     "why": [
+      "Officials already knew their own rules.",
+      "",
+      "Nothing military in it.",
+      "Nothing about religion."
+     ],
+     "src": "G9"
+    }
+   ]
+  },
+  {
    "name": "MCQ Set A",
    "mode": "practice",
    "tips": [
@@ -4033,6 +4268,417 @@
       }
      ],
      "src": "P6"
+    }
+   ]
+  },
+  {
+   "name": "Midterm guide short answers",
+   "mode": "practice",
+   "tips": [
+    "These are the three short-answer practice questions from your teacher's midterm study guide. On the midterm you get two SAQs: one with a primary source and one with no source, like these.",
+    "Short answers are graded 2 points per part. Answer in complete sentences and use a specific historical example in every part.",
+    "Use TEA for every part: Topic sentence (answer directly), Evidence (a specific person, place, term or date), Analysis (\"because,\" \"which led to,\" \"this allowed\").",
+    "About 15 minutes per SAQ."
+   ],
+   "questions": [
+    {
+     "id": "GSAQ2",
+     "type": "saq",
+     "kind": "guide",
+     "lead": "Answer parts A, B, and C. (Midterm study guide, short answer practice 2.)",
+     "parts": [
+      {
+       "k": "A",
+       "prompt": "Identify ONE way gunpowder weapons helped a land-based empire expand in the period circa 1450-1750.",
+       "skill": "Identifying",
+       "model": "Ottoman cannons helped the empire expand. In 1453 Sultan Mehmed II used giant cannons to break the walls of Constantinople, ending the Byzantine Empire and giving the Ottomans control of the Bosporus Strait.",
+       "tea": [
+        "Ottoman cannons helped the empire expand.",
+        "Ottoman cannons helped the empire expand.",
+        "In 1453 Sultan Mehmed II used giant cannons to break the walls of Constantinople, ending the Byzantine Empire and giving the Ottomans control of the Bosporus Strait."
+       ],
+       "earns": "You name a specific empire and how gunpowder weapons helped it take land.",
+       "weak": "\"Guns helped.\" Name the empire and the battle or conquest.",
+       "check": [
+        [
+         "cannon",
+         "cannons",
+         "musket",
+         "muskets",
+         "firearms",
+         "guns",
+         "gunpowder",
+         "matchlock",
+         "matchlocks"
+        ],
+        [
+         "ottoman",
+         "ottomans",
+         "mughal",
+         "mughals",
+         "safavid",
+         "safavids",
+         "russia",
+         "qing",
+         "constantinople",
+         "panipat",
+         "chaldiran",
+         "mohacs",
+         "mohács"
+        ]
+       ],
+       "checkLabels": [
+        "Names a gunpowder weapon",
+        "Names a specific empire or battle"
+       ]
+      },
+      {
+       "k": "B",
+       "prompt": "Explain ONE way a land-based empire collected revenue to pay for its expansion in the period circa 1450-1750.",
+       "skill": "Explaining",
+       "model": "The Mughal Empire collected land revenue through zamindars, local tax collectors who kept part of what they gathered. This system brought steady revenue to the emperor, which paid for the armies and officials that let the empire expand and hold northern India.",
+       "tea": [
+        "The Mughal Empire collected land revenue through zamindars, local tax collectors who kept part of what they gathered.",
+        "The Mughal Empire collected land revenue through zamindars, local tax collectors who kept part of what they gathered.",
+        "This system brought steady revenue to the emperor, which paid for the armies and officials that let the empire expand and hold northern India."
+       ],
+       "earns": "You name a specific revenue system (zamindars, tax farming, tribute) and explain how it paid for expansion.",
+       "weak": "\"They taxed people.\" Name the system and how it worked.",
+       "check": [
+        [
+         "zamindar",
+         "zamindars",
+         "tax farming",
+         "tax farmer",
+         "tax farmers",
+         "tribute",
+         "land revenue",
+         "jizya",
+         "duty",
+         "duties",
+         "silver"
+        ],
+        [
+         "because",
+         "as",
+         "sparking",
+         "angered",
+         "drained",
+         "weakened",
+         "divided",
+         "created",
+         "spread",
+         "ended",
+         "so",
+         "so that",
+         "which",
+         "this meant",
+         "this let",
+         "this made",
+         "this gave",
+         "this allowed",
+         "led to",
+         "leading to",
+         "allowed",
+         "let",
+         "made",
+         "helped",
+         "as a result",
+         "therefore",
+         "since",
+         "meaning",
+         "caused",
+         "resulted",
+         "enabled",
+         "by",
+         "through"
+        ]
+       ],
+       "checkLabels": [
+        "Names a revenue system (zamindars, tax farming, tribute, jizya)",
+        "Explains how or why (because, so, which, led to)"
+       ]
+      },
+      {
+       "k": "C",
+       "prompt": "Explain ONE way the rulers of a land-based empire dealt with religious or ethnic diversity among their subjects in the period circa 1450-1750.",
+       "skill": "Explaining",
+       "model": "The Ottomans used the millet system, which let Jewish and Christian communities run their own religious affairs in exchange for a tax. This allowed the sultans to rule many faiths peacefully and kept tax money flowing, so diversity strengthened the empire instead of dividing it.",
+       "tea": [
+        "The Ottomans used the millet system, which let Jewish and Christian communities run their own religious affairs in exchange for a tax.",
+        "The Ottomans used the millet system, which let Jewish and Christian communities run their own religious affairs in exchange for a tax.",
+        "This allowed the sultans to rule many faiths peacefully and kept tax money flowing, so diversity strengthened the empire instead of dividing it."
+       ],
+       "earns": "You name a specific policy (millets, Akbar's tolerance, the jizya, the queue) and explain its purpose or effect.",
+       "weak": "\"They were tolerant.\" Name the policy and explain why.",
+       "check": [
+        [
+         "millet",
+         "millets",
+         "akbar",
+         "jizya",
+         "queue",
+         "devshirme",
+         "tolerance",
+         "tolerated",
+         "din-i ilahi",
+         "shi'a",
+         "sikh"
+        ],
+        [
+         "because",
+         "as",
+         "sparking",
+         "angered",
+         "drained",
+         "weakened",
+         "divided",
+         "created",
+         "spread",
+         "ended",
+         "so",
+         "so that",
+         "which",
+         "this meant",
+         "this let",
+         "this made",
+         "this gave",
+         "this allowed",
+         "led to",
+         "leading to",
+         "allowed",
+         "let",
+         "made",
+         "helped",
+         "as a result",
+         "therefore",
+         "since",
+         "meaning",
+         "caused",
+         "resulted",
+         "enabled",
+         "by",
+         "through"
+        ]
+       ],
+       "checkLabels": [
+        "Names a specific policy (millets, Akbar, the jizya, the queue)",
+        "Explains how or why (because, so, which, led to)"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Midterm essay prompts",
+   "mode": "practice",
+   "tips": [
+    "Two of these four prompts will be on the midterm, and you will write on one (your teacher's study guide). The mock midterm gives you two of them.",
+    "For each prompt, plan a thesis, a sentence or two of context, and at least two specific pieces of evidence. About 40 minutes, including planning.",
+    "Here each rubric point has its own box so you can check them one at a time; on the test it's one essay.",
+    "\"Evaluate the extent\" means take a side on how much (greatly, largely, only partly) and say why, then show the limit (\"However…\")."
+   ],
+   "questions": [
+    {
+     "id": "LEQ-G3",
+     "type": "saq",
+     "laq": true,
+     "kind": "guide",
+     "label": "Long essay (LEQ)",
+     "title": "Midterm essay prompt 3",
+     "lead": "In the period circa 1450 to 1750, rulers of land-based empires, such as the Mughal, the Ottoman, and the Safavid empires, used a variety of religious, political, and economic methods to legitimize and consolidate their power. Develop an argument that evaluates the extent to which a land-based empire successfully consolidated or expanded its power during this period.",
+     "parts": [
+      {
+       "k": "A",
+       "prompt": "Thesis",
+       "skill": "Thesis (1 point)",
+       "ph": "One or two sentences: your claim, and the reasons you'll argue.",
+       "model": "The Ottoman Empire successfully expanded and consolidated its power to a great extent, because it used gunpowder weapons, a loyal slave-soldier elite and religious authority. However, by the 1600s its expansion slowed, and its power began to weaken.",
+       "earns": "You make a claim that answers the prompt and can be defended, and it sets up your reasons (not just restating the prompt).",
+       "check": [
+        [
+         "great extent",
+         "largely",
+         "greatly",
+         "successfully",
+         "limited extent",
+         "partly"
+        ],
+        [
+         "gunpowder",
+         "cannons",
+         "devshirme",
+         "janissaries",
+         "millet",
+         "religious",
+         "religion"
+        ]
+       ],
+       "checkLabels": [
+        "Takes a position on how successful",
+        "Gives reasons (gunpowder, the devshirme, religion)"
+       ]
+      },
+      {
+       "k": "B",
+       "prompt": "Context",
+       "skill": "Contextualization (1 point)",
+       "ph": "Two or three sentences on the bigger picture before or around this period.",
+       "model": "After the Mongol Empire broke apart, new Turkic empires filled the gap across Southwest Asia, using gunpowder weapons that had spread from China. The Ottomans, Safavids and Mughals each conquered large territories with many different peoples.",
+       "earns": "You describe a broader development before or during the period and connect it to the prompt.",
+       "check": [
+        [
+         "mongol",
+         "mongols",
+         "turkic",
+         "gunpowder",
+         "broke apart",
+         "power vacuum"
+        ]
+       ],
+       "checkLabels": [
+        "Describes the bigger picture (Mongol collapse, Turkic empires, gunpowder)"
+       ]
+      },
+      {
+       "k": "C",
+       "prompt": "Evidence 1",
+       "skill": "Evidence (1 point)",
+       "ph": "A specific example (a person, place, policy or date) and how it supports your thesis.",
+       "model": "The Ottomans expanded with gunpowder: in 1453 Mehmed II used giant cannons to break the walls of Constantinople, and Suleiman the Magnificent later took most of Hungary at Mohács in 1526. These conquests gave the empire control of key trade routes.",
+       "earns": "You give a specific, accurate example relevant to the prompt (together with D, two examples earn the first evidence point).",
+       "check": [
+        [
+         "constantinople",
+         "1453",
+         "mehmed",
+         "mohács",
+         "mohacs",
+         "hungary",
+         "suleiman",
+         "chaldiran",
+         "panipat"
+        ]
+       ],
+       "checkLabels": [
+        "A specific conquest (Constantinople 1453, Mohács, Suleiman)"
+       ]
+      },
+      {
+       "k": "D",
+       "prompt": "Evidence 2",
+       "skill": "Evidence supporting an argument (1 point)",
+       "ph": "A second specific example, and how it supports your thesis.",
+       "model": "To consolidate power, the Ottomans used the devshirme, taking Christian boys and training them as Janissaries and officials loyal only to the sultan, and the millet system, which let religious communities run their own affairs in exchange for a tax. These methods kept a diverse empire loyal and paying.",
+       "earns": "You give a second specific example and explain how your examples support your argument.",
+       "check": [
+        [
+         "devshirme",
+         "janissaries",
+         "millet",
+         "jizya",
+         "zamindar",
+         "zamindars",
+         "akbar",
+         "tax farming"
+        ],
+        [
+         "because",
+         "as",
+         "sparking",
+         "angered",
+         "drained",
+         "weakened",
+         "divided",
+         "created",
+         "spread",
+         "ended",
+         "so",
+         "so that",
+         "which",
+         "this meant",
+         "this let",
+         "this made",
+         "this gave",
+         "this allowed",
+         "led to",
+         "leading to",
+         "allowed",
+         "let",
+         "made",
+         "helped",
+         "as a result",
+         "therefore",
+         "since",
+         "meaning",
+         "caused",
+         "resulted",
+         "enabled",
+         "by",
+         "through"
+        ]
+       ],
+       "checkLabels": [
+        "A specific method of consolidating (devshirme, millets, zamindars)",
+        "Explains how or why (because, so, which, led to)"
+       ]
+      },
+      {
+       "k": "E",
+       "prompt": "Reasoning",
+       "skill": "Historical reasoning (1 point)",
+       "ph": "Tie it together with causation, comparison, or continuity and change.",
+       "model": "In comparison with the Safavids, who forced Shi'a Islam on their subjects and fought constant wars with their Sunni neighbors, the Ottomans held together more peoples because their methods tolerated diversity, which led to a longer and larger empire.",
+       "earns": "You use causation, comparison, or continuity and change to frame your argument, not just list facts.",
+       "check": [
+        [
+         "in comparison",
+         "compared",
+         "while",
+         "whereas",
+         "unlike",
+         "because",
+         "led to",
+         "continuity"
+        ]
+       ],
+       "checkLabels": [
+        "Uses comparison, causation, or continuity and change"
+       ]
+      },
+      {
+       "k": "F",
+       "prompt": "Complexity",
+       "skill": "Complexity (1 point)",
+       "ph": "Show the other side or a limit, and how your argument handles it.",
+       "model": "However, Ottoman success had limits. The siege of Vienna failed, and after about 1600 the Islamic gunpowder empires began to weaken while European states grew stronger at sea, so the Ottomans consolidated their power but could not keep expanding.",
+       "earns": "You show complex understanding: both sides, a similarity and a difference, more than one cause, or a link to another period.",
+       "check": [
+        [
+         "however",
+         "although",
+         "but",
+         "on the other hand",
+         "yet",
+         "limits"
+        ],
+        [
+         "vienna",
+         "weaken",
+         "weakened",
+         "decline",
+         "1600",
+         "europe",
+         "european"
+        ]
+       ],
+       "checkLabels": [
+        "Shows the other side (however, limits)",
+        "Names a limit (Vienna, decline after 1600)"
+       ]
+      }
+     ]
     }
    ]
   },

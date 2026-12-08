@@ -1,6 +1,241 @@
 {
   "sections": [
     {
+      "name": "Midterm guide practice",
+      "mode": "practice",
+      "tips": [
+        "These are the 36 practice questions from your teacher's midterm study guide (9 per unit), in the same order and with the same answer letters, so you can check against the printed key.",
+        "Try them without notes first, like the real test. For each one you miss, read why the right answer is right.",
+        "The real midterm has 30 multiple-choice questions in sets of 1 to 4 about a source, in about 30 minutes."
+      ],
+      "sources": {
+        "G4": {
+          "title": "Ibn Battuta in Mogadishu",
+          "attr": "Ibn Battuta, Muslim traveler, describing Mogadishu on the Swahili Coast, 1331",
+          "label": "Primary source from your teacher's midterm study guide.",
+          "paras": [
+            "When a vessel reaches the port, it is met by sumbuqs, which are small boats, in each of which are a number of young men, each carrying a covered dish containing food. He presents this to one of the merchants on the ship saying \"This is my guest.\" . . . The host then sells his goods for him and buys for him, and if anyone buys anything from him at too low a price, or sells to him in the absence of his host, the sale is regarded by them as invalid. . . . [On Friday] the qadi [Islamic judge] and one of the wazirs [high-ranking ministers] brought me a set of garments. We then went to the mosque and prayed behind the [sultan's] screen."
+          ]
+        },
+        "G5": {
+          "title": "Ganapatideva's edict to sea traders",
+          "attr": "Ganapatideva, ruler of the Kakatiya state in southern India, edict, c. 1245",
+          "label": "Primary source from your teacher's midterm study guide.",
+          "paras": [
+            "By the glorious king Ganapatideva the following edict assuring safety has been granted to sea traders . . . Formerly kings used to take away by force the whole cargo (elephants, horses, gems, etc.) carried by ships . . . which were attacked by storms and wrecked ashore. But We, out of mercy, for the sake of glory and merit, hereby pledge to leave everything except the fixed duty to those who have incurred the great risk of a sea-voyage. . . . The rate of this duty is one thirtieth on all exports and imports."
+          ]
+        },
+        "G6": {
+          "title": "Carpini on Kiev",
+          "attr": "Giovanni da Pian del Carpine, the pope's envoy to the Mongol khan, traveling through Kiev, 1246",
+          "label": "Primary source from your teacher's midterm study guide.",
+          "paras": [
+            "They [the Mongols] attacked Russia, where they made great havoc, destroying cities and fortresses and slaughtering men; and they laid siege to Kiev, the capital of Russia; after they had besieged the city for a long time, they took it and put the inhabitants to death. When we were journeying through that land we came across countless skulls and bones of dead men lying about on the ground. Kiev had been a very large and thickly populated town, but now it has been reduced almost to nothing."
+          ]
+        }
+      },
+      "questions": [
+        {
+          "id": "G10",
+          "type": "mcq",
+          "skill": "Claim in a source",
+          "topic": "Midterm guide",
+          "stem": "The main purpose of the host system described in the passage was to",
+          "options": [
+            "let the sultan collect taxes on every sale",
+            "protect visiting merchants from being cheated in an unfamiliar market",
+            "keep foreign merchants from staying in the city overnight",
+            "give local merchants a monopoly over all imported goods"
+          ],
+          "ans": 1,
+          "exp": "Key: The host protects the visitor from bad deals.",
+          "why": [
+            "Taxes aren't mentioned; the host guards the guest's sales.",
+            "",
+            "The guest is welcomed and housed.",
+            "Unfair sales are cancelled; that protects the visitor."
+          ],
+          "src": "G4"
+        },
+        {
+          "id": "G11",
+          "type": "mcq",
+          "skill": "Causation",
+          "topic": "Midterm guide",
+          "stem": "Arrangements like the host system were needed in Indian Ocean ports mainly because",
+          "options": [
+            "merchants traveled overland and arrived exhausted",
+            "European navies controlled most of the shipping lanes",
+            "monsoon winds meant merchants often had to wait months in port before sailing home",
+            "Indian Ocean rulers banned merchants from owning ships"
+          ],
+          "ans": 2,
+          "exp": "Key: Monsoon timing kept merchants in port for months.",
+          "why": [
+            "They arrived by sea.",
+            "In 1331 there were no European navies there.",
+            "",
+            "No such ban; merchants came on their own ships."
+          ],
+          "src": "G4"
+        },
+        {
+          "id": "G12",
+          "type": "mcq",
+          "skill": "Context",
+          "topic": "Midterm guide",
+          "stem": "The presence of a qadi and a mosque in Mogadishu is best explained by",
+          "options": [
+            "Mongol rulers spreading Islam across their empire",
+            "Ottoman conquest of the East African coast",
+            "Portuguese missionaries converting coastal rulers",
+            "the spread of Islam along the Swahili Coast through trade"
+          ],
+          "ans": 3,
+          "exp": "Key: Islam spread down the Swahili Coast with Muslim traders.",
+          "why": [
+            "The Mongols never ruled East Africa.",
+            "No Ottoman conquest there in 1331.",
+            "The Portuguese arrived after 1498, and they were Christian.",
+            ""
+          ],
+          "src": "G4"
+        },
+        {
+          "id": "G13",
+          "type": "mcq",
+          "skill": "Purpose",
+          "topic": "Midterm guide",
+          "stem": "Ganapatideva most likely issued this edict in order to",
+          "options": [
+            "attract foreign merchants to his ports and earn steady tax revenue",
+            "punish ship captains who lost their cargo in storms",
+            "stop foreign merchants from trading in southern India",
+            "convert visiting merchants to Hinduism"
+          ],
+          "ans": 0,
+          "exp": "Key: A fair, fixed duty draws merchants, and their trade brings revenue.",
+          "why": [
+            "",
+            "He stops seizing their cargo; that protects them.",
+            "He invites them with a low, fixed duty.",
+            "Religion isn't mentioned."
+          ],
+          "src": "G5"
+        },
+        {
+          "id": "G14",
+          "type": "mcq",
+          "skill": "Context",
+          "topic": "Midterm guide",
+          "stem": "The edict is best understood as evidence of which feature of Indian Ocean trade?",
+          "options": [
+            "One empire controlled every major port in the Indian Ocean.",
+            "European trading companies set the rules for Asian ports.",
+            "Most trade goods were carried overland rather than by sea.",
+            "Coastal rulers competed to make their ports safe and attractive for merchants."
+          ],
+          "ans": 3,
+          "exp": "Key: Indian Ocean ports competed with each other for trade.",
+          "why": [
+            "Many separate rulers held ports.",
+            "No European companies in 1245.",
+            "The edict is about sea traders.",
+            ""
+          ],
+          "src": "G5"
+        },
+        {
+          "id": "G15",
+          "type": "mcq",
+          "skill": "Comparison",
+          "topic": "Midterm guide",
+          "stem": "Ganapatideva's policy is most similar to which other development from 1200 to 1450?",
+          "options": [
+            "Aztec rulers demanding tribute from conquered city-states",
+            "Mongol rulers protecting merchants and trade routes across Eurasia",
+            "European lords tying peasants to the land as serfs",
+            "The Ming emperor ending Zheng He's voyages"
+          ],
+          "ans": 1,
+          "exp": "Key: Both rulers protected merchants to encourage trade.",
+          "why": [
+            "Tribute is taken by force; he promises not to take by force.",
+            "",
+            "Serfdom is about peasants, not traders.",
+            "That pulled back from sea trade."
+          ],
+          "src": "G5"
+        },
+        {
+          "id": "G16",
+          "type": "mcq",
+          "skill": "Purpose",
+          "topic": "Midterm guide",
+          "stem": "Carpini's purpose in describing Kiev this way was most likely to",
+          "options": [
+            "convince the pope to send missionaries to Russia",
+            "praise the Mongols' skill at siege warfare",
+            "warn the pope that the Mongols were a serious threat to Christian Europe",
+            "encourage European merchants to trade with the Mongols"
+          ],
+          "ans": 2,
+          "exp": "Key: He was reporting back to the pope about a possible threat.",
+          "why": [
+            "He describes destruction, not a mission field.",
+            "The skulls and bones aren't praise.",
+            "",
+            "Nothing in it invites trade."
+          ],
+          "src": "G6"
+        },
+        {
+          "id": "G17",
+          "type": "mcq",
+          "skill": "Context",
+          "topic": "Midterm guide",
+          "stem": "The destruction of Kiev is best understood as an example of",
+          "options": [
+            "the Mongol use of terror against cities that resisted conquest",
+            "a plague outbreak spreading along the Silk Roads",
+            "a civil war among Russian princes",
+            "a peasant revolt against heavy taxes"
+          ],
+          "ans": 0,
+          "exp": "Key: The Mongols destroyed cities that resisted them to scare others into giving up.",
+          "why": [
+            "",
+            "He says the Mongols killed the people, not disease.",
+            "The attackers were Mongols.",
+            "No revolt; it was a siege."
+          ],
+          "src": "G6"
+        },
+        {
+          "id": "G18",
+          "type": "mcq",
+          "skill": "Comparison",
+          "topic": "Midterm guide",
+          "stem": "Which of the following would a historian most likely use to show a different side of Mongol rule than the one Carpini describes?",
+          "options": [
+            "The Mongol sack of Baghdad in 1258",
+            "The failed Mongol invasions of Japan",
+            "Mongol protection of Silk Road trade and the movement of goods, ideas, and experts across Eurasia",
+            "The splitting of the Mongol Empire into separate khanates"
+          ],
+          "ans": 2,
+          "exp": "Key: The Pax Mongolica shows the side of Mongol rule that encouraged exchange.",
+          "why": [
+            "That's more destruction, the same side.",
+            "Still about war.",
+            "",
+            "About decline, not a different side of their rule."
+          ],
+          "src": "G6"
+        }
+      ]
+    },
+    {
       "name": "MCQ Set A",
       "mode": "practice",
       "tips": [
@@ -3163,6 +3398,409 @@
               "checkLabels": [
                 "Names a specific city",
                 "Names a cause (invasion, plague, instability)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Midterm essay prompts",
+      "mode": "practice",
+      "tips": [
+        "Two of these four prompts will be on the midterm, and you will write on one (your teacher's study guide). The mock midterm gives you two of them.",
+        "For each prompt, plan a thesis, a sentence or two of context, and at least two specific pieces of evidence. About 40 minutes, including planning.",
+        "Here each rubric point has its own box so you can check them one at a time; on the test it's one essay.",
+        "\"Evaluate the extent\" means take a side on how much (greatly, largely, only partly) and say why, then show the limit (\"However…\")."
+      ],
+      "questions": [
+        {
+          "id": "LEQ-G1",
+          "type": "saq",
+          "laq": true,
+          "kind": "guide",
+          "label": "Long essay (LEQ)",
+          "title": "Midterm essay prompt 1",
+          "lead": "In the period circa 1200 to 1450, the expansion of empires such as the Mongol Empire facilitated trade and communication across Eurasia. Develop an argument that evaluates the extent to which Mongol expansion affected the peoples of Eurasia during this period.",
+          "parts": [
+            {
+              "k": "A",
+              "prompt": "Thesis",
+              "skill": "Thesis (1 point)",
+              "ph": "One or two sentences: your claim, and the reasons you'll argue.",
+              "model": "Mongol expansion affected the peoples of Eurasia to a great extent, because the Pax Mongolica connected trade routes and spread ideas across the continent. However, the Mongols also destroyed cities such as Baghdad and Kiev and helped spread the Black Death.",
+              "earns": "You make a claim that answers the prompt and can be defended, and it sets up your reasons (not just restating the prompt).",
+              "check": [
+                [
+                  "great extent",
+                  "greatly",
+                  "largely",
+                  "limited extent",
+                  "some extent",
+                  "partly"
+                ],
+                [
+                  "pax mongolica",
+                  "trade",
+                  "routes",
+                  "ideas",
+                  "destroyed",
+                  "black death"
+                ]
+              ],
+              "checkLabels": [
+                "Takes a position on how much (greatly, largely, partly)",
+                "Gives reasons (Pax Mongolica, trade, destruction)"
+              ]
+            },
+            {
+              "k": "B",
+              "prompt": "Context",
+              "skill": "Contextualization (1 point)",
+              "ph": "Two or three sentences on the bigger picture before or around this period.",
+              "model": "Before 1200, the Silk Roads already carried luxury goods such as silk and porcelain, and merchants used tools such as caravanserai and paper money. The Mongols conquered the lands along these routes and brought much of Eurasia under one authority for the first time.",
+              "earns": "You describe a broader development before or during the period and connect it to the prompt.",
+              "check": [
+                [
+                  "silk roads",
+                  "caravanserai",
+                  "paper money",
+                  "before 1200",
+                  "conquered"
+                ]
+              ],
+              "checkLabels": [
+                "Describes the bigger picture before or during the period"
+              ]
+            },
+            {
+              "k": "C",
+              "prompt": "Evidence 1",
+              "skill": "Evidence (1 point)",
+              "ph": "A specific example (a person, place, policy or date) and how it supports your thesis.",
+              "model": "During the Pax Mongolica, the Mongols protected merchants and punished banditry on the roads. Safer routes led more merchants to cross Eurasia, and the yam relay system carried messages across the empire.",
+              "earns": "You give a specific, accurate example relevant to the prompt (together with D, two examples earn the first evidence point).",
+              "check": [
+                [
+                  "pax mongolica",
+                  "banditry",
+                  "yam",
+                  "relay",
+                  "merchants",
+                  "protected"
+                ]
+              ],
+              "checkLabels": [
+                "A specific example (Pax Mongolica, the yam, protecting merchants)"
+              ]
+            },
+            {
+              "k": "D",
+              "prompt": "Evidence 2",
+              "skill": "Evidence supporting an argument (1 point)",
+              "ph": "A second specific example, and how it supports your thesis.",
+              "model": "Ideas and knowledge moved along these routes. Greek and Islamic medical knowledge and Hindu-Arabic numerals reached Europe through Mongol-era contact, and visitors such as Marco Polo wrote about the court of Kublai Khan for European readers.",
+              "earns": "You give a second specific example and explain how your examples support your argument.",
+              "check": [
+                [
+                  "medical",
+                  "medicine",
+                  "numerals",
+                  "marco polo",
+                  "kublai",
+                  "gunpowder",
+                  "paper"
+                ],
+                [
+                  "because",
+                  "as",
+                  "sparking",
+                  "angered",
+                  "drained",
+                  "weakened",
+                  "divided",
+                  "created",
+                  "spread",
+                  "ended",
+                  "so",
+                  "so that",
+                  "which",
+                  "this meant",
+                  "this let",
+                  "this made",
+                  "this gave",
+                  "this allowed",
+                  "led to",
+                  "leading to",
+                  "allowed",
+                  "let",
+                  "made",
+                  "helped",
+                  "as a result",
+                  "therefore",
+                  "since",
+                  "meaning",
+                  "caused",
+                  "resulted",
+                  "enabled",
+                  "by",
+                  "through"
+                ]
+              ],
+              "checkLabels": [
+                "A second example (medicine, numerals, Marco Polo)",
+                "Explains how or why (because, so, which, led to)"
+              ]
+            },
+            {
+              "k": "E",
+              "prompt": "Reasoning",
+              "skill": "Historical reasoning (1 point)",
+              "ph": "Tie it together with causation, comparison, or continuity and change.",
+              "model": "These were effects of Mongol rule: because the khans connected the routes and tolerated many religions, goods and ideas moved farther and faster than before, which led to a more connected Eurasia.",
+              "earns": "You use causation, comparison, or continuity and change to frame your argument, not just list facts.",
+              "check": [
+                [
+                  "because",
+                  "led to",
+                  "effect",
+                  "effects",
+                  "caused",
+                  "result"
+                ]
+              ],
+              "checkLabels": [
+                "Uses causation (because, led to, effects)"
+              ]
+            },
+            {
+              "k": "F",
+              "prompt": "Complexity",
+              "skill": "Complexity (1 point)",
+              "ph": "Show the other side or a limit, and how your argument handles it.",
+              "model": "However, Mongol expansion also brought destruction. The Golden Horde destroyed Kiev in 1240, Hulegu destroyed Baghdad in 1258, and the same trade routes carried the Black Death, so the Mongols affected Eurasia's peoples through both connection and devastation.",
+              "earns": "You show complex understanding: both sides, a similarity and a difference, more than one cause, or a link to another period.",
+              "check": [
+                [
+                  "however",
+                  "although",
+                  "but",
+                  "on the other hand",
+                  "yet",
+                  "while"
+                ],
+                [
+                  "kiev",
+                  "baghdad",
+                  "black death",
+                  "plague",
+                  "destroyed",
+                  "destruction"
+                ]
+              ],
+              "checkLabels": [
+                "Shows the other side (however, although)",
+                "Names destruction or disease (Kiev, Baghdad, the Black Death)"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "LEQ-G2",
+          "type": "saq",
+          "laq": true,
+          "kind": "guide",
+          "label": "Long essay (LEQ)",
+          "title": "Midterm essay prompt 2",
+          "lead": "During the period 1200-1450, the Silk Road trade networks and the trans-Saharan trade networks facilitated a flourishing trade in luxury goods across Afro-Eurasia. Develop an argument that evaluates the extent to which new transportation technologies or commercial practices affected the Silk Road trade networks compared to the trans-Saharan trade networks in this period.",
+          "parts": [
+            {
+              "k": "A",
+              "prompt": "Thesis",
+              "skill": "Thesis (1 point)",
+              "ph": "One or two sentences: your claim, and the reasons you'll argue.",
+              "model": "New transportation technologies and commercial practices affected both networks to a large extent, because the camel saddle and caravans carried more goods farther. However, commercial practices such as paper money and banking changed the Silk Roads more, while the trans-Saharan trade relied mainly on camels and caravans.",
+              "earns": "You make a claim that answers the prompt and can be defended, and it sets up your reasons (not just restating the prompt).",
+              "check": [
+                [
+                  "great extent",
+                  "large extent",
+                  "largely",
+                  "greatly",
+                  "limited extent",
+                  "some extent",
+                  "partly"
+                ],
+                [
+                  "camel saddle",
+                  "saddle",
+                  "caravan",
+                  "caravans",
+                  "paper money",
+                  "banking",
+                  "credit",
+                  "flying cash",
+                  "bills of exchange"
+                ]
+              ],
+              "checkLabels": [
+                "Takes a position on how much",
+                "Names technologies or practices (camel saddle, paper money, banking)"
+              ]
+            },
+            {
+              "k": "B",
+              "prompt": "Context",
+              "skill": "Contextualization (1 point)",
+              "ph": "Two or three sentences on the bigger picture before or around this period.",
+              "model": "Both networks were old by 1200: the Silk Roads linked China and the Mediterranean, and trans-Saharan routes linked West Africa to North Africa. What changed after 1200 was the volume of trade, as states such as the Mongols and Mali protected the routes.",
+              "earns": "You describe a broader development before or during the period and connect it to the prompt.",
+              "check": [
+                [
+                  "by 1200",
+                  "old",
+                  "already",
+                  "existed",
+                  "mongols",
+                  "mali"
+                ]
+              ],
+              "checkLabels": [
+                "Describes the bigger picture (old routes, states protecting them)"
+              ]
+            },
+            {
+              "k": "C",
+              "prompt": "Evidence 1",
+              "skill": "Evidence (1 point)",
+              "ph": "A specific example (a person, place, policy or date) and how it supports your thesis.",
+              "model": "On the Silk Roads, caravanserai gave merchants roadside shelter, and China's flying cash and Europe's bills of exchange let merchants pay without carrying heavy coins. These practices lowered the cost and risk of long journeys, so more luxury goods such as silk and porcelain moved west.",
+              "earns": "You give a specific, accurate example relevant to the prompt (together with D, two examples earn the first evidence point).",
+              "check": [
+                [
+                  "caravanserai",
+                  "flying cash",
+                  "bills of exchange",
+                  "paper money",
+                  "banking",
+                  "credit"
+                ],
+                [
+                  "because",
+                  "as",
+                  "sparking",
+                  "angered",
+                  "drained",
+                  "weakened",
+                  "divided",
+                  "created",
+                  "spread",
+                  "ended",
+                  "so",
+                  "so that",
+                  "which",
+                  "this meant",
+                  "this let",
+                  "this made",
+                  "this gave",
+                  "this allowed",
+                  "led to",
+                  "leading to",
+                  "allowed",
+                  "let",
+                  "made",
+                  "helped",
+                  "as a result",
+                  "therefore",
+                  "since",
+                  "meaning",
+                  "caused",
+                  "resulted",
+                  "enabled",
+                  "by",
+                  "through"
+                ]
+              ],
+              "checkLabels": [
+                "A specific Silk Road example (caravanserai, flying cash, bills of exchange)",
+                "Explains how or why (because, so, which, led to)"
+              ]
+            },
+            {
+              "k": "D",
+              "prompt": "Evidence 2",
+              "skill": "Evidence supporting an argument (1 point)",
+              "ph": "A second specific example, and how it supports your thesis.",
+              "model": "In the trans-Saharan trade, the camel saddle let camels carry far heavier loads across the desert, and merchants traveled in large caravans for safety. This allowed gold from West Africa and salt from the Sahara to move in greater amounts, which made Mali rich.",
+              "earns": "You give a second specific example and explain how your examples support your argument.",
+              "check": [
+                [
+                  "camel saddle",
+                  "saddle",
+                  "caravans",
+                  "caravan",
+                  "camels"
+                ],
+                [
+                  "gold",
+                  "salt",
+                  "mali"
+                ]
+              ],
+              "checkLabels": [
+                "A specific trans-Saharan technology (camel saddle, caravans)",
+                "Its effect on goods or states (gold, salt, Mali)"
+              ]
+            },
+            {
+              "k": "E",
+              "prompt": "Reasoning",
+              "skill": "Historical reasoning (1 point)",
+              "ph": "Tie it together with causation, comparison, or continuity and change.",
+              "model": "In comparison, both networks depended on improved existing technologies rather than new inventions, but geography shaped them differently: the Silk Roads crossed many states and needed credit and inns, while the desert route depended most on the camel.",
+              "earns": "You use causation, comparison, or continuity and change to frame your argument, not just list facts.",
+              "check": [
+                [
+                  "in comparison",
+                  "compared",
+                  "both",
+                  "while",
+                  "whereas",
+                  "unlike",
+                  "differently"
+                ]
+              ],
+              "checkLabels": [
+                "Uses comparison (both, while, unlike)"
+              ]
+            },
+            {
+              "k": "F",
+              "prompt": "Complexity",
+              "skill": "Complexity (1 point)",
+              "ph": "Show the other side or a limit, and how your argument handles it.",
+              "model": "However, technology was not the only cause. Political stability mattered just as much: the Pax Mongolica made the Silk Roads safer, and Mali's rulers protected the trans-Saharan routes, so states as well as technologies made the trade flourish.",
+              "earns": "You show complex understanding: both sides, a similarity and a difference, more than one cause, or a link to another period.",
+              "check": [
+                [
+                  "however",
+                  "although",
+                  "but",
+                  "not the only",
+                  "yet"
+                ],
+                [
+                  "pax mongolica",
+                  "mali",
+                  "states",
+                  "political",
+                  "stability",
+                  "rulers"
+                ]
+              ],
+              "checkLabels": [
+                "Shows a limit (however, not the only cause)",
+                "Names another cause (states, the Pax Mongolica, Mali's rulers)"
               ]
             }
           ]

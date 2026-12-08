@@ -5,6 +5,30 @@
    "mode": "bank",
    "tips": [],
    "sources": {
+    "W11": {
+     "title": "A planter's letter",
+     "attr": "Practice passage in the voice of a sugar planter in colonial Brazil, about 1620",
+     "label": "Practice passage written for this kit from your class notes; not a real quotation.",
+     "paras": [
+      "Of the Native people who worked these fields when my father came, few remain; the sickness took them village by village, and those who lived fled to the forests. Without hands the cane rots in the field, so each year we buy more Africans from the ships at the coast, though the price rises. Every chest of sugar we make goes to Lisbon, and from there to all of Europe."
+     ]
+    },
+    "W12": {
+     "title": "A royal minister's advice",
+     "attr": "Practice passage in the voice of a minister advising a European king, about 1660",
+     "label": "Practice passage written for this kit from your class notes; not a real quotation.",
+     "paras": [
+      "A kingdom grows rich only as its neighbors grow poor, for there is only so much gold and silver in the world. Let us sell our cloth abroad and buy little; let our colonies send us sugar and timber and buy our goods alone, and let no foreign ship carry their trade. The company your majesty has chartered for the Indies must have the sole right to that trade, or the Dutch will take it from us."
+     ]
+    },
+    "W13": {
+     "title": "A colonial census report",
+     "attr": "Practice passage in the voice of a Spanish official in Mexico City, about 1700",
+     "label": "Practice passage written for this kit from your class notes; not a real quotation.",
+     "paras": [
+      "The offices of viceroy, judge and bishop are held by men born in Spain. The sons of Spaniards born here may hold lesser posts. Those of mixed blood, Spanish and Indian or Spanish and African, may keep shops and trades but may not be priests or officials, and the Indians and the enslaved Africans are bound to labor."
+     ]
+    },
     "W10": {
      "title": "A captain's letter to Lisbon",
      "attr": "Practice passage in the voice of a Portuguese captain at a fortified post on the Indian coast, about 1510",
@@ -22,17 +46,17 @@
      "stem": "The captain's strategy is an example of:",
      "options": [
       "A land empire built by conquest",
-      "A trading-post empire",
       "The encomienda system",
-      "A search for a northern passage"
+      "A search for a northern passage",
+      "A trading-post empire"
      ],
-     "ans": 1,
+     "ans": 3,
      "exp": "Forts at harbors and straits to control trade: Portugal's trading-post empire.",
      "why": [
       "He says Portugal does not rule the land behind the coast.",
-      "",
       "That was Spain's forced labor.",
-      "That was England and France."
+      "That was England and France.",
+      ""
      ],
      "src": "W10"
     },
@@ -43,16 +67,16 @@
      "stem": "Compared with Spain in the Americas, the captain's approach focuses MORE on:",
      "options": [
       "Mining and farming conquered land",
-      "Controlling the routes trade used",
       "Spreading Catholicism by forced labor",
+      "Controlling the routes trade used",
       "Trading furs with Native peoples"
      ],
-     "ans": 1,
+     "ans": 2,
      "exp": "Portugal controlled trade, not land; Spain conquered land and pulled out wealth.",
      "why": [
       "That was Spain's model.",
-      "",
       "Not his focus.",
+      "",
       "That was North America."
      ],
      "src": "W10"
@@ -63,17 +87,17 @@
      "topic": "Unit 4: Exploration",
      "stem": "The second paragraph BEST reflects which cause of exploration?",
      "options": [
+      "Cutting out overland middlemen",
       "Finding a northern route to Asia",
       "Proving that the oceans connect",
-      "Cutting out overland middlemen",
       "Escaping Spanish control"
      ],
-     "ans": 2,
+     "ans": 0,
      "exp": "Pepper sailing straight to Lisbon skips the traders and Ottoman taxes.",
      "why": [
+      "",
       "That was Cabot and Cartier.",
       "That was Magellan–Elcano.",
-      "",
       "Not in the passage."
      ],
      "src": "W10"
@@ -85,16 +109,16 @@
      "stem": "Why could a sailor in 1500 find his latitude but not his longitude?",
      "options": [
       "The astrolabe had not reached Europe yet",
-      "The compass pointed only east and west",
       "Longitude needed exact time at sea",
+      "The compass pointed only east and west",
       "Trade winds hid the stars"
      ],
-     "ans": 2,
+     "ans": 1,
      "exp": "The chronometer, which kept exact time at sea, was proven only in 1761.",
      "why": [
       "Portuguese sailors already used it.",
-      "It showed direction.",
       "",
+      "It showed direction.",
       "Not on your sheet."
      ]
     },
@@ -105,17 +129,17 @@
      "stem": "Which BEST describes where Europe's ocean-going technology came from?",
      "options": [
       "Nearly all of it was invented in Portugal",
+      "Much was borrowed and improved",
       "Most came from the Americas",
-      "It was invented after 1750",
-      "Much was borrowed and improved"
+      "It was invented after 1750"
      ],
-     "ans": 3,
+     "ans": 1,
      "exp": "Europe adopted and improved tools from China and the Islamic world.",
      "why": [
       "The compass came from China; the rudder from Asian and Islamic ships.",
+      "",
       "Not on your sheet.",
-      "It was used from the 1400s.",
-      ""
+      "It was used from the 1400s."
      ]
     },
     {
@@ -124,18 +148,18 @@
      "topic": "Unit 4: Exploration",
      "stem": "A historian argues that states drove early exploration. Which evidence BEST supports this?",
      "options": [
+      "Prince Henry paying for voyages",
       "Ottoman officials taxing the trade routes",
       "Dutch ships needing small crews",
-      "The Gulf Stream speeding trips",
-      "Prince Henry paying for voyages"
+      "The Gulf Stream speeding trips"
      ],
-     "ans": 3,
+     "ans": 0,
      "exp": "Prince Henry funded voyages, ships and experts like Jehuda Cresques.",
      "why": [
+      "",
       "That raised costs; it doesn't show states sponsoring voyages.",
       "That is about ship design.",
-      "A current, not a state.",
-      ""
+      "A current, not a state."
      ]
     },
     {
@@ -145,17 +169,17 @@
      "stem": "Columbus's voyage and Cabot's voyage were SIMILAR in that both:",
      "options": [
       "Sailed around the Cape of Good Hope",
-      "Sought a sea route to Asia",
       "Were paid for by Portugal",
-      "Founded posts in India"
+      "Founded posts in India",
+      "Sought a sea route to Asia"
      ],
-     "ans": 1,
+     "ans": 3,
      "exp": "Columbus sailed west for Asia; Cabot searched for a Northwest Passage.",
      "why": [
       "That was the route around Africa.",
-      "",
       "Spain sent Columbus; England sent Cabot.",
-      "That was Portugal."
+      "That was Portugal.",
+      ""
      ]
     },
     {
@@ -164,18 +188,18 @@
      "topic": "Unit 4: Exploration",
      "stem": "The Dutch supply station at the Cape (1652) is BEST explained by:",
      "options": [
-      "Growing Dutch trade in Asia",
       "Spain's conquest of the Caribbean",
       "France's search in Canada",
-      "Dias reaching India in 1498"
+      "Dias reaching India in 1498",
+      "Growing Dutch trade in Asia"
      ],
-     "ans": 0,
+     "ans": 3,
      "exp": "After 1602 the Dutch East India Company's ships passed the Cape on the way to Asia.",
      "why": [
-      "",
       "Not related to the Cape.",
       "That was in North America.",
-      "Dias rounded the Cape in 1488; da Gama reached India."
+      "Dias rounded the Cape in 1488; da Gama reached India.",
+      ""
      ]
     },
     {
@@ -184,18 +208,18 @@
      "topic": "Unit 4: Exploration",
      "stem": "Which was a CONTINUITY from before 1450 into the age of exploration?",
      "options": [
-      "European demand for Asian goods",
       "Reliance on land routes for all Asian goods",
       "No contact with the Americas",
-      "The use of only Spanish ships"
+      "The use of only Spanish ships",
+      "European demand for Asian goods"
      ],
-     "ans": 0,
+     "ans": 3,
      "exp": "Europe still wanted Asian goods; what changed was the route.",
      "why": [
-      "",
       "Sea routes changed that.",
       "Columbus changed that.",
-      "Many states sailed."
+      "Many states sailed.",
+      ""
      ]
     },
     {
@@ -204,18 +228,327 @@
      "topic": "Unit 4: Exploration",
      "stem": "The encomienda system BEST shows which motive behind Spain's empire?",
      "options": [
-      "Getting wealth from forced labor",
       "Finding a northern passage to Asia",
       "Controlling sea chokepoints",
+      "Getting wealth from forced labor",
       "Charting ocean currents"
      ],
-     "ans": 0,
+     "ans": 2,
      "exp": "Forced Native labor produced wealth for Spain: the economic motive.",
      "why": [
-      "",
       "That was England and France.",
       "That was Portugal.",
+      "",
       "Not a motive."
+     ]
+    },
+    {
+     "id": "MB-04-11",
+     "type": "mcq",
+     "topic": "Unit 4: Columbian Exchange",
+     "stem": "The \"sickness\" in the first paragraph is BEST explained by:",
+     "options": [
+      "Famine after Europeans destroyed all of the cane fields",
+      "Wars between Native groups over sugar land",
+      "Diseases Native people had no immunity to",
+      "Malnutrition from eating potatoes"
+     ],
+     "ans": 2,
+     "exp": "Smallpox and measles from the Eastern Hemisphere devastated Native Americans, who had no immunity.",
+     "why": [
+      "The planter grows cane; he blames sickness.",
+      "He says sickness took them.",
+      "",
+      "Potatoes were American crops that fed people."
+     ],
+     "src": "W11"
+    },
+    {
+     "id": "MB-04-12",
+     "type": "mcq",
+     "topic": "Unit 4: Columbian Exchange",
+     "stem": "The planter's decision to buy Africans BEST illustrates:",
+     "options": [
+      "Indentured servants replacing slaves after their contracts",
+      "The mit'a being used in the sugar fields",
+      "Free wage labor growing in Brazil",
+      "Native deaths driving the slave trade"
+     ],
+     "ans": 3,
+     "exp": "Disease cut Native workers; planters turned to enslaved Africans.",
+     "why": [
+      "He buys Africans, not contract workers.",
+      "The mit'a was Andean and Native.",
+      "Enslaved labor grew.",
+      ""
+     ],
+     "src": "W11"
+    },
+    {
+     "id": "MB-04-13",
+     "type": "mcq",
+     "topic": "Unit 4: Columbian Exchange",
+     "stem": "The last sentence BEST shows that sugar was a:",
+     "options": [
+      "Cash crop grown for export",
+      "Staple grown to feed workers",
+      "Crop that fed Brazil's planters",
+      "Tax paid to Native rulers"
+     ],
+     "ans": 0,
+     "exp": "Cash crops were grown on plantations and exported mainly to Europe.",
+     "why": [
+      "",
+      "It is shipped to Europe, not eaten locally.",
+      "It all goes to Lisbon and Europe.",
+      "No."
+     ],
+     "src": "W11"
+    },
+    {
+     "id": "MB-04-14",
+     "type": "mcq",
+     "topic": "Unit 4: Maritime empires",
+     "stem": "The minister's advice BEST reflects which economic idea?",
+     "options": [
+      "Free trade",
+      "The putting-out system",
+      "Mercantilism",
+      "Isolationist policy"
+     ],
+     "ans": 2,
+     "exp": "Export more, import less, keep bullion, and make colonies trade only with the home country.",
+     "why": [
+      "He wants to buy little and keep the colonies' trade.",
+      "That's about how cloth was made.",
+      "",
+      "He wants to sell abroad."
+     ],
+     "src": "W12"
+    },
+    {
+     "id": "MB-04-15",
+     "type": "mcq",
+     "topic": "Unit 4: Maritime empires",
+     "stem": "The \"company\" in the last sentence is BEST described as a:",
+     "options": [
+      "Guild of artisans regulating city trades",
+      "Royal army sent to conquer India",
+      "Chartered monopoly company",
+      "Mit'a labor gang"
+     ],
+     "ans": 2,
+     "exp": "A charter gave it exclusive trading rights, like the Dutch or British East India Companies.",
+     "why": [
+      "It holds the sole right to Indies trade.",
+      "A trading company.",
+      "",
+      "No."
+     ],
+     "src": "W12"
+    },
+    {
+     "id": "MB-04-16",
+     "type": "mcq",
+     "topic": "Unit 4: Maritime empires",
+     "stem": "The minister's fear of the Dutch BEST reflects which pattern?",
+     "options": [
+      "European states agreeing to share colonial trade",
+      "Asian states closing their ports to Europe",
+      "Trade rivalry leading to conflict",
+      "Spain and Portugal splitting the Americas"
+     ],
+     "ans": 2,
+     "exp": "Mercantilists saw wealth as limited, so trade rivalries turned into wars, such as the Anglo-Dutch Wars.",
+     "why": [
+      "He fears losing trade to them.",
+      "That's Ming and Tokugawa policy.",
+      "",
+      "That's Tordesillas."
+     ],
+     "src": "W12"
+    },
+    {
+     "id": "MB-04-17",
+     "type": "mcq",
+     "topic": "Unit 4: Social hierarchies",
+     "stem": "The system described in the report is the:",
+     "options": [
+      "Casta system",
+      "Ottoman millet system",
+      "Encomienda system",
+      "The devshirme"
+     ],
+     "ans": 0,
+     "exp": "Spanish America ranked people by ancestry and birthplace.",
+     "why": [
+      "",
+      "That's Ottoman and based on religion.",
+      "The report ranks people by birth and ancestry.",
+      "Ottoman."
+     ],
+     "src": "W13"
+    },
+    {
+     "id": "MB-04-18",
+     "type": "mcq",
+     "topic": "Unit 4: Social hierarchies",
+     "stem": "\"The sons of Spaniards born here\" are the:",
+     "options": [
+      "Peninsulares",
+      "Mestizos",
+      "Zambos",
+      "Creoles"
+     ],
+     "ans": 3,
+     "exp": "Creoles were Europeans born in the Americas, ranked below peninsulares.",
+     "why": [
+      "Peninsulares were born in Spain.",
+      "Mestizos had mixed ancestry.",
+      "Zambos were African and Indigenous.",
+      ""
+     ],
+     "src": "W13"
+    },
+    {
+     "id": "MB-04-19",
+     "type": "mcq",
+     "topic": "Unit 4: Social hierarchies",
+     "stem": "The report is BEST used as evidence that, from 1450 to 1750:",
+     "options": [
+      "Conquest created new race-based elites",
+      "Social rank in the colonies depended only on wealth",
+      "Mixed-ancestry people held top church offices",
+      "Hierarchy ended"
+     ],
+     "ans": 0,
+     "exp": "Imperial conquest produced new elites and a racial hierarchy.",
+     "why": [
+      "",
+      "Birthplace and ancestry set rank.",
+      "They may not be priests.",
+      "It was rigid."
+     ],
+     "src": "W13"
+    },
+    {
+     "id": "MB-04-20",
+     "type": "mcq",
+     "topic": "Unit 4: Maritime empires",
+     "stem": "Which is the BEST evidence that Europeans did NOT control Indian Ocean trade by 1700?",
+     "options": [
+      "The Portuguese built forts at Goa and at other key harbors",
+      "Gujarati and Omani merchants stayed central",
+      "The Dutch East India Company was chartered",
+      "Da Gama reached India"
+     ],
+     "ans": 1,
+     "exp": "Asian merchants kept carrying most of the trade; intra-Asian trade continued.",
+     "why": [
+      "Forts show presence, not control.",
+      "",
+      "A company isn't control of the whole ocean.",
+      "Reaching isn't controlling."
+     ]
+    },
+    {
+     "id": "MB-04-21",
+     "type": "mcq",
+     "topic": "Unit 4: Maritime empires",
+     "stem": "Tokugawa Japan's limits on European trade and the Kongo's trade with Portugal BEST show:",
+     "options": [
+      "Every state welcomed European traders",
+      "Different responses to Europeans",
+      "Europe conquered Japan and the Kongo",
+      "A shared religion"
+     ],
+     "ans": 1,
+     "exp": "Some states joined the trade to gain power; others restricted it to protect their control.",
+     "why": [
+      "Japan restricted them.",
+      "",
+      "Neither was conquered then.",
+      "No."
+     ]
+    },
+    {
+     "id": "MB-04-22",
+     "type": "mcq",
+     "topic": "Unit 4: Resistance",
+     "stem": "The Pueblo Revolt, the Fronde and Metacom's War are BEST explained by:",
+     "options": [
+      "Opposition to the spread of industrial factories",
+      "Resistance to expanding state power",
+      "Protests against the Columbian Exchange's crops",
+      "Mongol invasions"
+     ],
+     "ans": 1,
+     "exp": "State centralization and expansion provoked resistance on several continents.",
+     "why": [
+      "No factories yet.",
+      "",
+      "No.",
+      "Wrong period."
+     ]
+    },
+    {
+     "id": "MB-04-23",
+     "type": "mcq",
+     "topic": "Unit 4: Resistance",
+     "stem": "Maroon communities in the Caribbean and Brazil are BEST described as:",
+     "options": [
+      "Organized resistance by enslaved people",
+      "Spanish forts built to guard the silver fleets",
+      "Plantations owned by free Africans",
+      "Missions"
+     ],
+     "ans": 0,
+     "exp": "Escaped enslaved Africans built independent communities and defended them.",
+     "why": [
+      "",
+      "They were escaped enslaved people's settlements.",
+      "No.",
+      "No."
+     ]
+    },
+    {
+     "id": "MB-04-24",
+     "type": "mcq",
+     "topic": "Unit 4: Continuity and change",
+     "stem": "Which pairing shows BOTH continuity and change in labor, 1450 to 1750?",
+     "options": [
+      "Factories replaced farming as the main source of work",
+      "The mit'a went on as chattel slavery grew",
+      "Slavery ended in Africa as it began in the Americas",
+      "Serfdom ended in Russia"
+     ],
+     "ans": 1,
+     "exp": "Older systems continued alongside new ones.",
+     "why": [
+      "Agriculture stayed central.",
+      "",
+      "African slavery continued.",
+      "It hardened."
+     ]
+    },
+    {
+     "id": "MB-04-25",
+     "type": "mcq",
+     "topic": "Unit 4: Continuity and change",
+     "stem": "Silver from Spanish America ending up in China is BEST explained by:",
+     "options": [
+      "Chinese demand for silver",
+      "Spain's conquest of Ming China",
+      "The Atlantic triangular trade",
+      "Isolationism"
+     ],
+     "ans": 0,
+     "exp": "Chinese demand pulled American silver around the world, for example through Manila.",
+     "why": [
+      "",
+      "Spain never conquered China.",
+      "Silver crossed the Pacific to Manila and Asia.",
+      "No."
      ]
     }
    ]

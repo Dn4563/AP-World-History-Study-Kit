@@ -463,6 +463,38 @@ DECKS = [
 ]
 
 
+# Gap cards from "AP World Midterm Study Guide Units 1-4" (AP World/Midterm 2026): its Unit 1 chart and answer key.
+GUIDE_GAPS = [
+ ("Dar al-Islam", "Muslim states", ("Ain Jalut (1260)", "The battle where the Mamluks of Egypt stopped the Mongol advance, two years after the Mongols sacked Baghdad in 1258.", "Where the Mongols were stopped.",
+  ("The Mongols destroyed Baghdad in 1258 but never took Egypt. What best explains this?", "Mamluk victory at Ain Jalut",
+   [("Seljuk Turks defending Cairo", "The Seljuks were not the ones who stopped them."), ("A Mongol treaty with the caliph", "The Mongols killed the caliph."), ("Crusader armies in Syria", "The Mamluks stopped them.")],
+   "The Mamluks beat the Mongols at Ain Jalut in 1260."))),
+ ("Dar al-Islam", "Learning and society", ("Sufism", "Islamic mysticism, focused on a personal, inner experience of God; Sufis were one of the ways the faith spread into Africa and Asia.", "Mystics carry the faith.",
+  ("Islam spread in South Asia and Africa partly by blending with local practices. Which group best fits this pattern?", "Sufi mystics",
+   [("Ottoman Janissary armies in the Balkans", "That's conquest, and from a later unit."), ("Abbasid tax collectors", "Not a way the faith spread."), ("Seljuk sultans", "Rulers, not missionaries.")],
+   "Your guide lists Sufis with conquest, merchants and missionaries, and ties Sufism to religious syncretism in Africa and Asia."))),
+ ("Japan, Korea and Vietnam", "Korea and Vietnam", ("Joseon Neo-Confucianism", "The early kings of Korea's Joseon dynasty built their state on Neo-Confucian ideas, and their Confucian scholars attacked Buddhism as useless.", "Confucius in, monks out.",
+  ("A Korean adviser in 1424 says Buddhist monks \"sit around and eat\" and make the people poor. This view best reflects:", "Joseon rulers backing Neo-Confucianism",
+   [("Mongol rulers forcing Buddhism on Korea", "He attacks Buddhism, not promotes it."), ("Korea adopting Islam from traders", "Not connected."), ("Japan's shoguns ruling Korea", "Korea had its own kings.")],
+   "The early Joseon state made Neo-Confucianism its official ideology and pushed Buddhism aside."))),
+ ("Africa", "States and trade", ("Ethiopia", "An African state your midterm guide lists, with Great Zimbabwe and the Hausa kingdoms, among Africa's state systems of 1200 to 1450.", "On the guide's list.",
+  ("Your guide's Unit 1 chart lists which three African state systems together?", "Great Zimbabwe, Ethiopia, Hausa",
+   [("The Aztec, the Inca and Mississippi culture", "Those are the Americas."), ("Seljuks, Mamluks and the Delhi Sultanate", "Those are Islamic states."), ("Khmer, Majapahit and Srivijaya", "Southeast Asia.")],
+   "The guide groups Great Zimbabwe, Ethiopia and the Hausa kingdoms as Africa's state systems."))),
+ ("Europe", "Church, kings and change", ("Scholasticism", "A way of thinking in medieval Europe that combined Christian faith with classical (Greek and Roman) reasoning.", "Faith plus logic.",
+  ("A medieval theologian backs his argument with a Bible verse and a quote from a Roman writer. This method is typical of:", "Scholastic thinkers",
+   [("Humanists rejecting religion", "Humanists didn't reject religion, and he uses the Bible."), ("Monks withdrawing from the world", "He is reasoning about society."), ("Popes claiming power over kings", "Not about church power.")],
+   "Scholasticism joined faith and classical reason."))),
+ ("Europe", "Church, kings and change", ("Thomas Aquinas", "A Christian theologian who argued in 1273 that selling a thing for more than its worth is unjust, a question raised by Europe's growing trade.", "A fair price is a moral duty.",
+  ("Aquinas's argument against selling goods for more than they are worth is best understood in the context of:", "Growing trade in Europe",
+   [("The Black Death emptying European towns", "His argument comes from rising commerce."), ("The Crusades", "Not about prices."), ("Feudal lords freeing serfs", "Not about trade.")],
+   "Growing trade in the High Middle Ages raised questions about fair prices."))),
+]
+for dname, sname, card in GUIDE_GAPS:
+    sec = [x for d in DECKS if d[0] == dname for x in d[2] if x[0] == sname]
+    assert sec, (dname, sname); sec[0][2].append(card)
+
+
 def main():
     root = os.path.join(os.path.dirname(os.path.abspath(__file__)), "../../content/unit-01")
     os.makedirs(root, exist_ok=True)

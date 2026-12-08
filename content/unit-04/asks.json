@@ -880,5 +880,2063 @@
    ],
    "exp": "England, France and the Dutch made money from colonies, trading companies and the fur trade."
   }
+ ],
+ "Columbian Exchange": [
+  {
+   "q": "Potatoes become a staple in Europe while horses spread across the Americas. Both are best explained by:",
+   "right": "Voyages linking the hemispheres",
+   "wrong": [
+    [
+     "The spread of industrial factories after 1750",
+     "The exchange began with sailing voyages, not industry."
+    ],
+    [
+     "Mongol rule reconnecting the Silk Roads",
+     "That was Eurasia, 1200 to 1450, not the Americas."
+    ],
+    [
+     "Trade carried only by Indian Ocean monsoon winds",
+     "Monsoons don't link Europe and the Americas."
+    ]
+   ],
+   "exp": "European voyages from 1492 connected the hemispheres, so crops and animals crossed both ways."
+  }
+ ],
+ "Smallpox and measles": [
+  {
+   "q": "Why did diseases that were common in Europe kill so many more people in the Americas?",
+   "right": "Indigenous people had no immunity",
+   "wrong": [
+    [
+     "Europeans spread them on purpose as their main war plan",
+     "Your sheet says the transfer was largely unintentional."
+    ],
+    [
+     "The diseases came from American crops like maize",
+     "They came from the Eastern Hemisphere."
+    ],
+    [
+     "American cities had more doctors",
+     "Not the reason; immunity was."
+    ]
+   ],
+   "exp": "These diseases were endemic in the Eastern Hemisphere; Indigenous Americans had never been exposed."
+  }
+ ],
+ "Malaria": [
+  {
+   "q": "Malaria reaching the Americas is best connected to which other development?",
+   "right": "The forced migration of Africans",
+   "wrong": [
+    [
+     "The spread of potatoes to China",
+     "That moved the other way, and it's a crop."
+    ],
+    [
+     "Joint-stock companies in Amsterdam",
+     "That is finance, not disease."
+    ],
+    [
+     "Song China's rice",
+     "Wrong period and region."
+    ]
+   ],
+   "exp": "Your sheet links malaria in the Americas to the arrival of enslaved Africans, with mosquitoes as the carrier."
+  }
+ ],
+ "Disease vectors": [
+  {
+   "q": "A historian says disease spread to the Americas was \"largely unintentional.\" Which evidence best supports this?",
+   "right": "Rats and mosquitoes rode on ships",
+   "wrong": [
+    [
+     "Spanish rulers ordered that diseases be spread among Native towns",
+     "That would show intent; your sheet warns against this claim."
+    ],
+    [
+     "Potatoes were planted in Ireland",
+     "That's a crop, not a disease."
+    ],
+    [
+     "Cash crops went to Europe",
+     "Not about disease."
+    ]
+   ],
+   "exp": "Vectors traveled on ships by accident, so the spread was mostly unintended."
+  }
+ ],
+ "Maize and potatoes": [
+  {
+   "q": "Between 1500 and 1750 populations grew in parts of Africa, Europe and Asia. Which part of the Columbian Exchange best explains this?",
+   "right": "New calorie-rich American crops",
+   "wrong": [
+    [
+     "Horses and cattle brought to the Americas",
+     "Those went to the Americas, not Afro-Eurasia."
+    ],
+    [
+     "Smallpox spreading in the Americas",
+     "That cut populations in the Americas."
+    ],
+    [
+     "Sugar plantations in Brazil",
+     "Sugar was an export crop, not a staple that fed Afro-Eurasia's growth."
+    ]
+   ],
+   "exp": "Maize and potatoes were high-yield staples that fed Afro-Eurasian population growth."
+  }
+ ],
+ "Domesticated animals (4.3)": [
+  {
+   "q": "Before 1492 the Americas had no horses. Bringing them over is an example of:",
+   "right": "Afro-Eurasian animals reshaping America",
+   "wrong": [
+    [
+     "American crops improving nutrition in Europe",
+     "Wrong direction: horses went to the Americas."
+    ],
+    [
+     "A disease vector moving by accident",
+     "Horses were brought on purpose and aren't disease carriers."
+    ],
+    [
+     "Bullion",
+     "Unrelated."
+    ]
+   ],
+   "exp": "Europeans brought draft and farm animals, which changed Indigenous life and the environment."
+  }
+ ],
+ "Sugar, wheat and citrus": [
+  {
+   "q": "Sugarcane growing in Brazil and the Caribbean after 1500 is an example of:",
+   "right": "An Afro-Eurasian crop moved west",
+   "wrong": [
+    [
+     "A crop native to the Americas spreading east",
+     "Sugarcane is Afro-Eurasian."
+    ],
+    [
+     "A crop brought only by Indigenous traders",
+     "Europeans brought it."
+    ],
+    [
+     "Indian Ocean trade",
+     "This is the Atlantic."
+    ]
+   ],
+   "exp": "Sugarcane, wheat and citrus crossed from Afro-Eurasia to the Americas."
+  }
+ ],
+ "Okra and rice in the Americas": [
+  {
+   "q": "Okra and rice in the colonial Americas show that:",
+   "right": "Enslaved Africans shaped colonial food",
+   "wrong": [
+    [
+     "Only Europeans chose which crops crossed",
+     "Your sheet credits enslaved Africans."
+    ],
+    [
+     "American crops never left the Americas",
+     "Unrelated, and false."
+    ],
+    [
+     "The exchange was mainly about disease",
+     "These are foods."
+    ]
+   ],
+   "exp": "Some foods crossed specifically because enslaved Africans brought them."
+  }
+ ],
+ "Indigenous population collapse": [
+  {
+   "q": "A student writes that Indigenous populations fell mostly because of battles with Spanish soldiers. What is the best correction?",
+   "right": "Disease caused most of the deaths",
+   "wrong": [
+    [
+     "Food shortages from potatoes caused most of the deaths",
+     "Potatoes were native and fed people."
+    ],
+    [
+     "Most Indigenous people moved to Europe",
+     "Not true."
+    ],
+    [
+     "Populations actually grew after contact",
+     "They fell sharply."
+    ]
+   ],
+   "exp": "Your sheet: depopulation was mainly caused by disease, not only by military conflict or coercion."
+  }
+ ],
+ "Cash crops": [
+  {
+   "q": "Tobacco grown in Virginia and shipped to London is an example of:",
+   "right": "A crop grown for export",
+   "wrong": [
+    [
+     "Subsistence farming to feed one family",
+     "It was shipped away to sell."
+    ],
+    [
+     "A staple that fed Afro-Eurasian growth",
+     "Tobacco isn't a food staple."
+    ],
+    [
+     "A disease vector",
+     "It's a crop."
+    ]
+   ],
+   "exp": "Cash crops were grown to sell abroad, mainly in Europe."
+  }
+ ],
+ "Plantations": [
+  {
+   "q": "Which pair of features best describes a sugar estate in colonial Brazil?",
+   "right": "Export crop, enslaved labor",
+   "wrong": [
+    [
+     "Food for local villages, paid by free wage workers",
+     "Plantations exported and used coerced labor."
+    ],
+    [
+     "Silk weaving, done in family workshops",
+     "That describes artisan labor in China."
+    ],
+    [
+     "Fur trading with Native allies",
+     "That was the French."
+    ]
+   ],
+   "exp": "Plantations exported cash crops and depended on coerced labor."
+  }
+ ],
+ "Demand for coerced labor": [
+  {
+   "q": "Which chain best explains the growth of the Atlantic slave trade?",
+   "right": "Disease, labor shortage, enslaved Africans",
+   "wrong": [
+    [
+     "Maize, population growth, fewer workers needed",
+     "That's Afro-Eurasia, and it would lower demand."
+    ],
+    [
+     "Mercantilism, free trade, wage labor",
+     "Mercantilism restricted trade, and plantations used forced labor."
+    ],
+    [
+     "Compass, longitude, fluyt",
+     "Those are navigation and ships."
+    ]
+   ],
+   "exp": "Disease cut Native workers while plantations grew, so planters turned to enslaved Africans."
+  }
+ ],
+ "Uneven effects": [
+  {
+   "q": "Which statement best compares the Columbian Exchange's effects on the two hemispheres?",
+   "right": "Afro-Eurasia grew; the Americas shrank",
+   "wrong": [
+    [
+     "Both hemispheres gained and lost in about equal measure",
+     "Your sheet warns against treating it as balanced."
+    ],
+    [
+     "Only the Americas gained new foods from the exchange",
+     "Afro-Eurasia gained maize and potatoes."
+    ],
+    [
+     "Neither changed",
+     "Both changed greatly."
+    ]
+   ],
+   "exp": "New crops boosted Afro-Eurasian populations; disease devastated the Americas."
+  }
+ ],
+ "Trading posts": [
+  {
+   "q": "In Africa and Asia before 1750, European expansion mostly took the form of:",
+   "right": "Fortified coastal posts",
+   "wrong": [
+    [
+     "Conquest of large inland territories",
+     "Your sheet says many started as coastal trading posts."
+    ],
+    [
+     "Mass settlement by European farmers",
+     "That fits parts of the Americas, not Africa or Asia."
+    ],
+    [
+     "Overland caravans",
+     "These were sea empires."
+    ]
+   ],
+   "exp": "Trading-post empires plugged into existing commerce from the coast."
+  }
+ ],
+ "European rivalries (4.4)": [
+  {
+   "q": "Why did several European states build maritime empires at the same time?",
+   "right": "They competed with one another",
+   "wrong": [
+    [
+     "They had agreed to share Asian trade equally",
+     "They were rivals, not partners."
+    ],
+    [
+     "Asian rulers invited them to govern Asia's ports",
+     "Several Asian states restricted them."
+    ],
+    [
+     "Their land empires had collapsed",
+     "Not the reason."
+    ]
+   ],
+   "exp": "Political, religious and economic rivalries drove expansion."
+  }
+ ],
+ "Asante": [
+  {
+   "q": "The Asante gaining power in the 1600s and 1700s challenges which claim?",
+   "right": "That Africans were only victims",
+   "wrong": [
+    [
+     "That Europeans built trading posts on the West African coast",
+     "That's true, and it doesn't challenge anything."
+    ],
+    [
+     "That trade grew in this period",
+     "That's true."
+    ],
+    [
+     "That sugar is a cash crop",
+     "Unrelated."
+    ]
+   ],
+   "exp": "Your sheet: African states like the Asante gained real influence through maritime trade."
+  }
+ ],
+ "Kingdom of the Kongo": [
+  {
+   "q": "Which comparison is most accurate for the period 1450 to 1750?",
+   "right": "Kongo joined trade; Japan limited it",
+   "wrong": [
+    [
+     "Kongo and Tokugawa Japan both closed themselves to European trade",
+     "Kongo joined the trade networks."
+    ],
+    [
+     "Kongo and Ming China both became European colonies",
+     "Neither did in this period."
+    ],
+    [
+     "Both were Mughal",
+     "Neither was."
+    ]
+   ],
+   "exp": "African states like the Kongo joined the trade; Tokugawa Japan restricted contact."
+  }
+ ],
+ "Guns and cloth for captives": [
+  {
+   "q": "A ledger at a West African fort lists muskets and cloth coming in and captives going out. It shows:",
+   "right": "Europeans buying enslaved Africans",
+   "wrong": [
+    [
+     "Europeans buying gold for the spice trade in Asia",
+     "The ledger shows captives going out."
+    ],
+    [
+     "The mit'a in the Andes",
+     "That is in South America."
+    ],
+    [
+     "Silk",
+     "Not in the ledger."
+    ]
+   ],
+   "exp": "Posts on the West African coast traded firearms and textiles for enslaved people."
+  }
+ ],
+ "Isolationist trade policies": [
+  {
+   "q": "Historians describe Tokugawa Japan's limits on European trade as a choice, not weakness. Why?",
+   "right": "It protected the rulers' control",
+   "wrong": [
+    [
+     "Japan had no ships of its own to trade with",
+     "Not the reason given in your sheet."
+    ],
+    [
+     "Europeans refused to trade with Japan",
+     "Portuguese and Dutch traders came first."
+    ],
+    [
+     "It wanted Spanish rule",
+     "The opposite."
+    ]
+   ],
+   "exp": "Restrictive policies were a deliberate strategy to protect power and culture."
+  }
+ ],
+ "Japan: open, then closed": [
+  {
+   "q": "Which sequence best describes Japan's dealings with Europeans in this period?",
+   "right": "Welcomed traders, then restricted them",
+   "wrong": [
+    [
+     "Restricted traders from the start, then opened every port",
+     "It went the other way."
+    ],
+    [
+     "Was conquered by Portugal",
+     "Japan was never conquered."
+    ],
+    [
+     "Ignored them",
+     "It first welcomed them."
+    ]
+   ],
+   "exp": "Japan first welcomed Portuguese and Dutch traders, then limited contact."
+  }
+ ],
+ "Ming and Qing trade limits": [
+  {
+   "q": "Compared with the Kongo, China's response to European traders was to:",
+   "right": "Restrict and control access",
+   "wrong": [
+    [
+     "Join the European-dominated trade networks to gain power",
+     "That describes the Kongo."
+    ],
+    [
+     "Become a Portuguese colony",
+     "Not true."
+    ],
+    [
+     "Ban silver",
+     "China wanted silver."
+    ]
+   ],
+   "exp": "Ming and Qing rulers restricted European access."
+  }
+ ],
+ "Asian merchants in the Indian Ocean": [
+  {
+   "q": "Which evidence best supports the claim that Europeans did NOT control Indian Ocean trade?",
+   "right": "Gujarati and Omani merchants stayed central",
+   "wrong": [
+    [
+     "The Portuguese built forts at a few key harbors in the region",
+     "Forts show a presence, not control of the trade."
+    ],
+    [
+     "Da Gama reached India in 1498",
+     "Reaching India isn't controlling trade."
+    ],
+    [
+     "Cape Town was founded",
+     "Not about control."
+    ]
+   ],
+   "exp": "Asian merchants kept carrying most Indian Ocean trade."
+  }
+ ],
+ "Intra-Asian trade": [
+  {
+   "q": "Textiles from India sold in Java and porcelain from China sold in India, 1600, are examples of:",
+   "right": "Trade within Asia continuing",
+   "wrong": [
+    [
+     "The Atlantic triangular trade between three continents",
+     "That links Europe, Africa and the Americas."
+    ],
+    [
+     "Mercantilist colonies",
+     "These are Asian merchants."
+    ],
+    [
+     "The Columbian Exchange",
+     "Not between hemispheres."
+    ]
+   ],
+   "exp": "Intra-Asian trade kept going after Europeans arrived: a continuity."
+  }
+ ],
+ "Treaty of Tordesillas (1494)": [
+  {
+   "q": "Why do people in Brazil speak Portuguese while most of Latin America speaks Spanish?",
+   "right": "A 1494 treaty gave Portugal Brazil",
+   "wrong": [
+    [
+     "Portugal conquered the Inca Empire in the Andes",
+     "Spain took the Inca."
+    ],
+    [
+     "Spain sold Brazil to Portugal in 1750",
+     "Not in your sheet."
+    ],
+    [
+     "Brazil was Dutch",
+     "Not true."
+    ]
+   ],
+   "exp": "The Treaty of Tordesillas divided claims; Portugal received Brazil."
+  }
+ ],
+ "Spanish conquest of the Aztec and Inca": [
+  {
+   "q": "Which set of causes best explains how small Spanish forces defeated the Aztec and Inca?",
+   "right": "Disease, weapons and Native allies",
+   "wrong": [
+    [
+     "Larger armies than the Aztecs and Inca had",
+     "They were small forces."
+    ],
+    [
+     "Treaties that the empires signed willingly",
+     "They were conquered."
+    ],
+    [
+     "Monsoon winds",
+     "Unrelated."
+    ]
+   ],
+   "exp": "Your sheet lists disease, weapons and alliances with rival Indigenous groups."
+  }
+ ],
+ "Mexico City and Lima": [
+  {
+   "q": "Mexico City and Lima best show that Spain in the Americas:",
+   "right": "Ruled territory through capitals",
+   "wrong": [
+    [
+     "Only held coastal trading posts like Portugal in Asia",
+     "Spain ruled large territories."
+    ],
+    [
+     "Shared rule with the Dutch",
+     "Not true."
+    ],
+    [
+     "Never left the Caribbean",
+     "It ruled Mexico and Peru."
+    ]
+   ],
+   "exp": "Spain governed land empires from administrative centers."
+  }
+ ],
+ "British colonies (4.4)": [
+  {
+   "q": "Compared with the French in North America, the British mostly:",
+   "right": "Settled the eastern seaboard",
+   "wrong": [
+    [
+     "Traded furs along the St. Lawrence and the Great Lakes",
+     "That describes the French."
+    ],
+    [
+     "Held Brazil",
+     "That was Portugal."
+    ],
+    [
+     "Ruled Lima",
+     "That was Spain."
+    ]
+   ],
+   "exp": "British colonies lined the eastern seaboard and parts of the Caribbean."
+  }
+ ],
+ "French North America": [
+  {
+   "q": "Why did the French depend more on alliances with Indigenous groups than the British did?",
+   "right": "Their empire rested on trade",
+   "wrong": [
+    [
+     "They had more settlers than all other European colonies combined",
+     "Not in your sheet."
+    ],
+    [
+     "They ruled the Aztec capital",
+     "That was Spain."
+    ],
+    [
+     "They had no ships",
+     "Not true."
+    ]
+   ],
+   "exp": "The French focused on trade relationships with Indigenous groups in the St. Lawrence and Great Lakes regions."
+  }
+ ],
+ "Chattel slavery": [
+  {
+   "q": "What made the slavery of Atlantic plantations different from household slavery in Africa?",
+   "right": "People were hereditary property",
+   "wrong": [
+    [
+     "Enslaved people were brought into households as dependents",
+     "That describes the older African form."
+    ],
+    [
+     "It was a contract for a set number of years",
+     "That's indentured servitude."
+    ],
+    [
+     "It was paid",
+     "It was forced and unpaid."
+    ]
+   ],
+   "exp": "Chattel slavery made people property for life and passed the status to children."
+  }
+ ],
+ "Indentured servitude": [
+  {
+   "q": "A worker signs a contract to labor for seven years in Virginia in exchange for his passage. This is:",
+   "right": "Indentured servitude",
+   "wrong": [
+    [
+     "Chattel slavery for life, passed to his children",
+     "He has a contract and goes free."
+    ],
+    [
+     "The mit'a",
+     "That was Andean rotating labor."
+    ],
+    [
+     "Encomienda",
+     "That was forced Native labor."
+    ]
+   ],
+   "exp": "Contract labor for a set time in exchange for passage."
+  }
+ ],
+ "Hacienda": [
+  {
+   "q": "Which labor term is correctly defined?",
+   "right": "Hacienda: large estate with forced labor",
+   "wrong": [
+    [
+     "Hacienda: contract labor in exchange for passage across the ocean",
+     "That's indentured servitude."
+    ],
+    [
+     "Hacienda: Dutch cargo ship",
+     "That's the fluyt."
+    ],
+    [
+     "Hacienda: a tax",
+     "It's an estate."
+    ]
+   ],
+   "exp": "Haciendas were large estates in Spanish America using coerced labor."
+  }
+ ],
+ "Mit'a under Spain": [
+  {
+   "q": "Spain's use of the mit'a in its silver mines is best described as:",
+   "right": "Continuity with a change",
+   "wrong": [
+    [
+     "A completely new labor system brought from Europe",
+     "The mit'a was Incan."
+    ],
+    [
+     "An end to forced labor in the Andes",
+     "It forced people into the mines."
+    ],
+    [
+     "Indentured servitude",
+     "No contract or passage."
+    ]
+   ],
+   "exp": "An existing Incan system continued, but now served Spanish silver mining."
+  }
+ ],
+ "Potosí": [
+  {
+   "q": "Silver from Potosí is best connected to which global development?",
+   "right": "Silver flowing around the world",
+   "wrong": [
+    [
+     "Disease vectors crossing the Atlantic by accident",
+     "Potosí is about silver, not disease."
+    ],
+    [
+     "The Fronde",
+     "That was France."
+    ],
+    [
+     "Okra",
+     "A crop."
+    ]
+   ],
+   "exp": "Spanish American silver, much of it from Potosí, circulated worldwide."
+  }
+ ],
+ "Slavery in Africa (continuity)": [
+  {
+   "q": "Which statement about slavery in Africa, 1450 to 1750, is most accurate?",
+   "right": "Old forms continued as a new one grew",
+   "wrong": [
+    [
+     "Europeans brought slavery to Africa for the very first time",
+     "It existed before; your sheet calls this a myth."
+    ],
+    [
+     "Slavery ended in Africa",
+     "It continued."
+    ],
+    [
+     "Only the Indian Ocean trade existed",
+     "The Atlantic trade grew too."
+    ]
+   ],
+   "exp": "Traditional forms continued while the Atlantic plantation demand created something new in scale."
+  }
+ ],
+ "Atlantic plantation demand": [
+  {
+   "q": "What was most NEW about slavery in this period?",
+   "right": "The scale of the Atlantic trade",
+   "wrong": [
+    [
+     "Taking enslaved people into African households",
+     "That was an older form."
+    ],
+    [
+     "Exporting captives to the Mediterranean",
+     "That was older too."
+    ],
+    [
+     "That slavery existed",
+     "It existed before."
+    ]
+   ],
+   "exp": "The plantation economy created a new scale of forced migration."
+  }
+ ],
+ "Mercantilism": [
+  {
+   "q": "A king forbids his colonies to buy cloth from rival countries and orders them to ship raw cotton home. Which idea is he following?",
+   "right": "Mercantilism",
+   "wrong": [
+    [
+     "Free trade with every nation on equal terms",
+     "He is restricting trade."
+    ],
+    [
+     "Isolationism like Tokugawa Japan's",
+     "He is using colonies, not closing trade."
+    ],
+    [
+     "Syncretism",
+     "A religious idea."
+    ]
+   ],
+   "exp": "Colonies supply raw materials and buy from the home country: mercantilism."
+  }
+ ],
+ "Bullion": [
+  {
+   "q": "Under mercantilism, a state measured its wealth mainly by its:",
+   "right": "Gold and silver",
+   "wrong": [
+    [
+     "Number of trading partners it allowed its colonies",
+     "Mercantilists limited partners."
+    ],
+    [
+     "Population of peasants",
+     "Not the measure."
+    ],
+    [
+     "Ships' speed",
+     "Not the measure."
+    ]
+   ],
+   "exp": "Mercantilists measured wealth in bullion."
+  }
+ ],
+ "Colonies as captive markets": [
+  {
+   "q": "Why did mercantilist rulers bar colonists from buying goods from other nations?",
+   "right": "To keep wealth inside the empire",
+   "wrong": [
+    [
+     "To protect colonists from paying high prices",
+     "The goal was the home country's wealth."
+    ],
+    [
+     "Because other nations had no goods",
+     "Not the reason."
+    ],
+    [
+     "To spread religion",
+     "An economic rule."
+    ]
+   ],
+   "exp": "Selling to captive colonial markets kept wealth at home."
+  }
+ ],
+ "Joint-stock companies": [
+  {
+   "q": "Why could a joint-stock company afford voyages that one merchant could not?",
+   "right": "Many investors shared the risk",
+   "wrong": [
+    [
+     "The state paid all of its costs and kept all of the profit",
+     "Investors pooled money and shared profit."
+    ],
+    [
+     "It didn't need ships",
+     "It did."
+    ],
+    [
+     "It was a government",
+     "Your sheet: not a government."
+    ]
+   ],
+   "exp": "Pooling money spread the risk across many investors."
+  }
+ ],
+ "Chartered monopoly companies": [
+  {
+   "q": "The Dutch East India Company received the sole right to Dutch trade in Asia. This made it a:",
+   "right": "Chartered monopoly company",
+   "wrong": [
+    [
+     "Guild that trained young artisans in a craft",
+     "Guilds trained artisans."
+    ],
+    [
+     "Maroon society",
+     "Escaped enslaved people's community."
+    ],
+    [
+     "Hacienda",
+     "An estate."
+    ]
+   ],
+   "exp": "A charter gave it exclusive trading rights."
+  }
+ ],
+ "British East India Company": [
+  {
+   "q": "Mughal decline later opened South Asia to which outside power?",
+   "right": "The British East India Company",
+   "wrong": [
+    [
+     "The Royal African Company of England",
+     "That traded in West Africa."
+    ],
+    [
+     "The Pueblo",
+     "In North America."
+    ],
+    [
+     "The Asante",
+     "In West Africa."
+    ]
+   ],
+   "exp": "Your 4.6 sheet: Mughal decline opened the door to the British East India Company."
+  }
+ ],
+ "Royal African Company": [
+  {
+   "q": "Which company best shows a mercantilist state profiting from the Atlantic slave trade?",
+   "right": "The Royal African Company",
+   "wrong": [
+    [
+     "The Dutch East India Company in the spice trade",
+     "That traded spices in Asia."
+    ],
+    [
+     "The British East India Company in India",
+     "That traded in South Asia."
+    ],
+    [
+     "The Fronde",
+     "A revolt."
+    ]
+   ],
+   "exp": "The Royal African Company ran England's West African slave trade."
+  }
+ ],
+ "Economic rivalry and war": [
+  {
+   "q": "The Anglo-Dutch Wars (1652 to 1674) over shipping and trading posts are best explained by:",
+   "right": "Mercantilist trade rivalry",
+   "wrong": [
+    [
+     "Religious disputes between Protestants and Catholics",
+     "Both were Protestant; the fight was over trade."
+    ],
+    [
+     "A shared fear of the Mughals",
+     "Not in your sheet."
+    ],
+    [
+     "Disease",
+     "Unrelated."
+    ]
+   ],
+   "exp": "Mercantilist competition over trade routes led to wars."
+  }
+ ],
+ "Morocco and Songhai": [
+  {
+   "q": "Morocco's 1591 invasion of Songhai is an example of:",
+   "right": "Competition over trade routes",
+   "wrong": [
+    [
+     "A European state seizing an Asian trading post",
+     "Morocco is North African and Songhai West African."
+    ],
+    [
+     "Syncretism",
+     "Religious blending."
+    ],
+    [
+     "Isolationism",
+     "The opposite."
+    ]
+   ],
+   "exp": "Your sheets list Morocco and Songhai as a competition over West African trade."
+  }
+ ],
+ "Global flow of silver": [
+  {
+   "q": "Silver mined in Peru ending up in China is best explained by:",
+   "right": "Chinese demand for silver",
+   "wrong": [
+    [
+     "Spain's ban on all trade with Asian merchants",
+     "Merchants used silver to buy Asian goods."
+    ],
+    [
+     "The Fronde",
+     "A French revolt."
+    ],
+    [
+     "Maize",
+     "A crop."
+    ]
+   ],
+   "exp": "Chinese demand pulled American silver across the world."
+  }
+ ],
+ "Silver buys Asian goods": [
+  {
+   "q": "Why did silk and porcelain become more common in Europe and the Americas after 1570?",
+   "right": "American silver paid for them",
+   "wrong": [
+    [
+     "Europe started making its own porcelain on a large scale",
+     "Not in your sheet."
+    ],
+    [
+     "Asian rulers gave them away",
+     "They were bought."
+    ],
+    [
+     "Monsoons changed",
+     "Not the reason."
+    ]
+   ],
+   "exp": "Silver let merchants buy Asian goods for Atlantic markets."
+  }
+ ],
+ "Atlantic trading system": [
+  {
+   "q": "Which sequence matches the triangular trade?",
+   "right": "Guns to Africa, captives west, sugar to Europe",
+   "wrong": [
+    [
+     "Silk to Africa, gold to China, potatoes to America",
+     "Not the Atlantic triangle."
+    ],
+    [
+     "Furs to Asia, silver to Africa, tea to America",
+     "Not the triangle."
+    ],
+    [
+     "Spices to Lima, wool to Japan, rum to India",
+     "Not the triangle."
+    ]
+   ],
+   "exp": "Europe sent manufactured goods to Africa, enslaved people went to the Americas, raw materials went to Europe."
+  }
+ ],
+ "Middle Passage": [
+  {
+   "q": "In the triangular trade, the Middle Passage was the leg that carried:",
+   "right": "Enslaved Africans to the Americas",
+   "wrong": [
+    [
+     "Manufactured goods from Europe to the coast of Africa",
+     "That's the first leg."
+    ],
+    [
+     "Sugar to Europe",
+     "That's the last leg."
+    ],
+    [
+     "Silver to China",
+     "Not part of the triangle."
+    ]
+   ],
+   "exp": "The Middle Passage carried enslaved Africans across the Atlantic."
+  }
+ ],
+ "Regional markets continued": [
+  {
+   "q": "Which is an example of continuity in this period?",
+   "right": "Afro-Eurasian markets kept thriving",
+   "wrong": [
+    [
+     "Chartered monopoly companies were created in Europe",
+     "That was new."
+    ],
+    [
+     "Atlantic trade reached a huge scale",
+     "That was a change."
+    ],
+    [
+     "Silver flowed worldwide",
+     "That was new."
+    ]
+   ],
+   "exp": "Your sheet: regional Afro-Eurasian markets did not collapse; they kept flourishing."
+  }
+ ],
+ "Peasant and artisan labor": [
+  {
+   "q": "Weavers in India making more cotton cloth for distant buyers is an example of:",
+   "right": "Older labor intensifying",
+   "wrong": [
+    [
+     "A new labor system created in the Americas",
+     "This is old artisan work in India."
+    ],
+    [
+     "Labor disappearing",
+     "It grew."
+    ],
+    [
+     "Chattel slavery",
+     "These are artisans."
+    ]
+   ],
+   "exp": "Peasant and artisan labor continued and intensified as demand grew."
+  }
+ ],
+ "Demographic change in Africa": [
+  {
+   "q": "A historian finds that in some West African regions women came to outnumber men after 1650. The best explanation is:",
+   "right": "The slave trade took more men",
+   "wrong": [
+    [
+     "Maize and potatoes caused a sudden baby boom",
+     "That wouldn't change the gender balance this way."
+    ],
+    [
+     "Disease from the Americas killed most women",
+     "Not in your sheet."
+    ],
+    [
+     "Isolationism",
+     "Unrelated."
+    ]
+   ],
+   "exp": "The trade in enslaved people restructured gender and family in Africa."
+  }
+ ],
+ "Cultural synthesis": [
+  {
+   "q": "Which statement best describes culture in the colonial Atlantic world?",
+   "right": "All groups shaped a mixed culture",
+   "wrong": [
+    [
+     "Europeans alone shaped the new culture of the colonies",
+     "Your sheet: not one-directional."
+    ],
+    [
+     "African culture vanished on arrival",
+     "It spread into American societies."
+    ],
+    [
+     "Nothing changed",
+     "Cultures blended."
+    ]
+   ],
+   "exp": "African, American and European peoples all contributed."
+  }
+ ],
+ "Syncretic belief systems": [
+  {
+   "q": "Why did blended religions matter to enslaved people in the Americas?",
+   "right": "They kept parts of their identity",
+   "wrong": [
+    [
+     "They let them leave the plantations legally",
+     "Not in your sheet."
+    ],
+    [
+     "They replaced Christianity completely",
+     "They blended with it."
+    ],
+    [
+     "They were Mughal",
+     "Wrong region."
+    ]
+   ],
+   "exp": "Syncretism let people hold on to their traditions under Christian rule."
+  }
+ ],
+ "Santería": [
+  {
+   "q": "Santería in Cuba is an example of:",
+   "right": "A Yoruba–Catholic blend",
+   "wrong": [
+    [
+     "An Indigenous Mexican devotion to Mary",
+     "That's the Virgin of Guadalupe."
+    ],
+    [
+     "A Protestant church founded by Dutch traders",
+     "Not a blend; not in Cuba."
+    ],
+    [
+     "Sikhism",
+     "That's South Asia."
+    ]
+   ],
+   "exp": "Santería blends Yoruba traditions and Catholicism."
+  }
+ ],
+ "Vodun": [
+  {
+   "q": "Which blended religion is matched to its place?",
+   "right": "Vodun: Haiti",
+   "wrong": [
+    [
+     "Vodun: Mexico, as an Indigenous devotion to Mary",
+     "That's the Virgin of Guadalupe."
+    ],
+    [
+     "Vodun: Japan",
+     "No."
+    ],
+    [
+     "Vodun: Brazil",
+     "Brazil is Candomblé."
+    ]
+   ],
+   "exp": "Vodun is Haitian, blending West African traditions and Christianity."
+  }
+ ],
+ "Candomblé": [
+  {
+   "q": "Candomblé developing in Brazil best shows:",
+   "right": "African and Catholic traditions mixing",
+   "wrong": [
+    [
+     "Portugal wiping out every African religious practice",
+     "Practices survived by blending."
+    ],
+    [
+     "The Treaty of Tordesillas",
+     "A treaty."
+    ],
+    [
+     "Isolationism",
+     "Unrelated."
+    ]
+   ],
+   "exp": "Candomblé blends Bantu and Yoruba traditions with Catholicism."
+  }
+ ],
+ "Virgin of Guadalupe": [
+  {
+   "q": "The Virgin of Guadalupe is best used as evidence of:",
+   "right": "Indigenous and Catholic blending",
+   "wrong": [
+    [
+     "African traditions surviving on Caribbean plantations",
+     "That's Santería or Vodun."
+    ],
+    [
+     "Protestant Reformation",
+     "Catholic, not Protestant."
+    ],
+    [
+     "Mercantilism",
+     "Economic."
+    ]
+   ],
+   "exp": "It blends Indigenous traditions with Catholic devotion."
+  }
+ ],
+ "State expansion and resistance": [
+  {
+   "q": "Revolts in France, Russia, New Mexico and Angola in the 1600s share which cause?",
+   "right": "States extending their control",
+   "wrong": [
+    [
+     "The spread of industrial factories in each region",
+     "No industry yet."
+    ],
+    [
+     "Mongol invasions",
+     "Wrong period."
+    ],
+    [
+     "Shortage of silver",
+     "Not the shared cause."
+    ]
+   ],
+   "exp": "Centralization and expansion provoked resistance on several continents."
+  }
+ ],
+ "Centralization": [
+  {
+   "q": "A king takes away nobles' right to collect their own taxes and sends royal officials instead. This is:",
+   "right": "Centralization",
+   "wrong": [
+    [
+     "Decentralization, giving power to the regions",
+     "Power moved to the center."
+    ],
+    [
+     "Syncretism",
+     "Religious blending."
+    ],
+    [
+     "Mercantilism",
+     "A trade policy."
+    ]
+   ],
+   "exp": "Power moves from local nobles to the crown."
+  }
+ ],
+ "Fronde (1648–1653)": [
+  {
+   "q": "Which group led much of the Fronde?",
+   "right": "French nobles",
+   "wrong": [
+    [
+     "Enslaved Africans in the French Caribbean colonies",
+     "That would be Maroon resistance."
+    ],
+    [
+     "Pueblo priests",
+     "That's New Mexico."
+    ],
+    [
+     "Cossacks",
+     "That's Russia."
+    ]
+   ],
+   "exp": "Nobles and commoners resisted royal taxes and power."
+  }
+ ],
+ "Lesson of the Fronde": [
+  {
+   "q": "How can a failed revolt like the Fronde still be important?",
+   "right": "It shaped how the king ruled",
+   "wrong": [
+    [
+     "It gave nobles permanent control of French taxes",
+     "It failed; absolutism grew."
+    ],
+    [
+     "It ended monarchy in France",
+     "Not in this period."
+    ],
+    [
+     "It started the slave trade",
+     "Unrelated."
+    ]
+   ],
+   "exp": "Louis XIV kept the nobles under watch, strengthening absolutism."
+  }
+ ],
+ "Absolutism": [
+  {
+   "q": "After the Fronde failed, French royal power became:",
+   "right": "More absolute",
+   "wrong": [
+    [
+     "Shared with an elected parliament of nobles",
+     "It moved the other way."
+    ],
+    [
+     "Ruled by Cossacks",
+     "No."
+    ],
+    [
+     "Dutch",
+     "No."
+    ]
+   ],
+   "exp": "The failed revolt helped strengthen absolutism."
+  }
+ ],
+ "Stenka Razin's rebellion (1670–71)": [
+  {
+   "q": "What was the long-run result of Cossack revolts such as Razin's?",
+   "right": "They were crushed; serfdom tightened",
+   "wrong": [
+    [
+     "Serfdom was abolished across all of Russia",
+     "Your sheet: serfdom tightened."
+    ],
+    [
+     "The Cossacks took Moscow",
+     "They were suppressed."
+    ],
+    [
+     "France gained Russia",
+     "No."
+    ]
+   ],
+   "exp": "Suppressed revolts; serfdom grew stronger."
+  }
+ ],
+ "Pugachev's Rebellion": [
+  {
+   "q": "Pugachev's Rebellion is best categorized as:",
+   "right": "One of the Cossack revolts",
+   "wrong": [
+    [
+     "A Pueblo uprising against Spanish missions in New Mexico",
+     "That was Popé's revolt."
+    ],
+    [
+     "A Maroon community",
+     "That's escaped enslaved people."
+    ],
+    [
+     "A Mughal war",
+     "That was the Marathas."
+    ]
+   ],
+   "exp": "Your sheet: one example of the broader Cossack revolts."
+  }
+ ],
+ "Ana Nzinga": [
+  {
+   "q": "Nzinga's temporary alliance with the Dutch is best explained by:",
+   "right": "European rivalry she could use",
+   "wrong": [
+    [
+     "Her wish to join the Portuguese slave trade on their terms",
+     "She resisted it."
+    ],
+    [
+     "A shared religion with the Dutch",
+     "Not in your sheet."
+    ],
+    [
+     "Mughal pressure",
+     "Wrong region."
+    ]
+   ],
+   "exp": "She played one European rival against another to resist Portugal."
+  }
+ ],
+ "Pueblo Revolt (1680)": [
+  {
+   "q": "What changed after the Spanish returned to New Mexico in 1692?",
+   "right": "They allowed more religious tolerance",
+   "wrong": [
+    [
+     "They banned all Pueblo religion more strictly than before",
+     "Your sheet: more tolerance."
+    ],
+    [
+     "They left for good",
+     "They returned."
+    ],
+    [
+     "They ended the hacienda",
+     "Not in your sheet."
+    ]
+   ],
+   "exp": "The revolt won temporary freedom and, later, more tolerance."
+  }
+ ],
+ "Popé": [
+  {
+   "q": "Popé being a religious leader fits which cause of the 1680 revolt?",
+   "right": "Spain suppressing Pueblo religion",
+   "wrong": [
+    [
+     "Spain's taxes on Pueblo silver exports to China",
+     "Your sheet names religion and forced labor."
+    ],
+    [
+     "Dutch competition",
+     "No."
+    ],
+    [
+     "Mercantilism",
+     "No."
+    ]
+   ],
+   "exp": "Religious suppression and forced labor sparked the revolt."
+  }
+ ],
+ "Metacom's War (1675–1678)": [
+  {
+   "q": "What was the main cause of Metacom's War?",
+   "right": "Colonists taking Native land",
+   "wrong": [
+    [
+     "A Spanish ban on Native religion in New Mexico",
+     "That was the Pueblo Revolt."
+    ],
+    [
+     "Cossack serfdom",
+     "Russia."
+    ],
+    [
+     "French taxes",
+     "That was the Fronde."
+    ]
+   ],
+   "exp": "Expanding settlement and loss of land caused the war."
+  }
+ ],
+ "Maroon societies": [
+  {
+   "q": "Maroon communities are the clearest example of:",
+   "right": "Organized resistance by the enslaved",
+   "wrong": [
+    [
+     "Nobles resisting royal taxes in France and Russia",
+     "That's the Fronde."
+    ],
+    [
+     "A mercantilist company",
+     "No."
+    ],
+    [
+     "Isolationism",
+     "No."
+    ]
+   ],
+   "exp": "Escaped enslaved people built and defended their own communities."
+  }
+ ],
+ "Why failed revolts matter": [
+  {
+   "q": "Which pairing best shows a revolt that failed yet changed policy?",
+   "right": "Pueblo Revolt: more tolerance later",
+   "wrong": [
+    [
+     "Metacom's War: colonists gave back all of the land they took",
+     "Native resistance was crushed."
+    ],
+    [
+     "Maroons: slavery ended",
+     "It didn't end."
+    ],
+    [
+     "Razin: serfs freed",
+     "Serfdom tightened."
+    ]
+   ],
+   "exp": "After 1692 the Spanish allowed more religious tolerance."
+  }
+ ],
+ "Accommodating diversity": [
+  {
+   "q": "Why did the Ottomans let Jews and Christians keep their own laws?",
+   "right": "It brought taxes and stability",
+   "wrong": [
+    [
+     "Ottoman law required equal treatment for every faith",
+     "Non-Muslims paid a tax and had a lower status."
+    ],
+    [
+     "They had no army",
+     "They did."
+    ],
+    [
+     "Europe forced them",
+     "No."
+    ]
+   ],
+   "exp": "Your sheet: tolerance was a strategy for taxes, soldiers and order, not kindness."
+  }
+ ],
+ "Expulsion of Jews (1492, 1497)": [
+  {
+   "q": "The fate of Jews expelled from Spain in 1492 best supports which claim?",
+   "right": "States treated the same group differently",
+   "wrong": [
+    [
+     "Every state in this period suppressed religious minorities",
+     "The Ottomans took them in."
+    ],
+    [
+     "Jews had no place in Europe",
+     "Poland and the Netherlands took some."
+    ],
+    [
+     "Spain grew tolerant",
+     "It expelled them."
+    ]
+   ],
+   "exp": "Spain and Portugal expelled them; the Ottomans and others accepted them."
+  }
+ ],
+ "Ottoman refuge for Jews": [
+  {
+   "q": "Compared with Spain in 1492, the Ottoman Empire's policy toward Jews was to:",
+   "right": "Accept them as subjects",
+   "wrong": [
+    [
+     "Expel them and seize their property, as Spain had done",
+     "That was Spain."
+    ],
+    [
+     "Force them to convert",
+     "No."
+    ],
+    [
+     "Send them to the Americas",
+     "No."
+    ]
+   ],
+   "exp": "The Ottomans accepted expelled Jews."
+  }
+ ],
+ "Han Chinese under the Qing": [
+  {
+   "q": "Qing rules for Han Chinese are best contrasted with which policy?",
+   "right": "Akbar's accommodation of Hindus",
+   "wrong": [
+    [
+     "Spain's expulsion of Jews and Muslims after 1492",
+     "That's another suppression, not a contrast."
+    ],
+    [
+     "Tokugawa bans on Christianity",
+     "Also suppression."
+    ],
+    [
+     "Casta rules",
+     "Also restrictive."
+    ]
+   ],
+   "exp": "Akbar accommodated; the Qing imposed customs on the Han."
+  }
+ ],
+ "Han elites who cooperated": [
+  {
+   "q": "How did a small Manchu elite rule a huge Han Chinese population?",
+   "right": "Control plus Han cooperation",
+   "wrong": [
+    [
+     "By replacing every official with a Manchu soldier",
+     "They kept the Confucian bureaucracy."
+    ],
+    [
+     "By leaving China",
+     "No."
+    ],
+    [
+     "With Dutch help",
+     "No."
+    ]
+   ],
+   "exp": "A mix of cooperation and control."
+  }
+ ],
+ "Tokugawa bans on Christianity": [
+  {
+   "q": "Which pair of states both suppressed religions they saw as a threat?",
+   "right": "Tokugawa Japan and Spanish America",
+   "wrong": [
+    [
+     "The Ottoman Empire and Akbar's Mughal Empire",
+     "Both accommodated."
+    ],
+    [
+     "The Netherlands and Poland",
+     "They took in Jews."
+    ],
+    [
+     "Asante and Kongo",
+     "Not in your sheet."
+    ]
+   ],
+   "exp": "Japan suppressed Christianity; Spain suppressed Indigenous religions."
+  }
+ ],
+ "New elites (4.7)": [
+  {
+   "q": "The rise of the Qing and the casta system share which cause?",
+   "right": "Conquest creating new elites",
+   "wrong": [
+    [
+     "Industrial factories creating a new working class",
+     "No industry yet."
+    ],
+    [
+     "Peaceful elections",
+     "No."
+    ],
+    [
+     "Syncretism",
+     "No."
+    ]
+   ],
+   "exp": "Imperial expansion and economic opportunity created new elites."
+  }
+ ],
+ "Old elites vs. stronger monarchs": [
+  {
+   "q": "Russian boyars and French nobles in this period both:",
+   "right": "Lost power to stronger rulers",
+   "wrong": [
+    [
+     "Took over royal government from weaker kings",
+     "Monarchs grew stronger."
+    ],
+    [
+     "Disappeared completely",
+     "They kept their positions."
+    ],
+    [
+     "Became merchants",
+     "Not in your sheet."
+    ]
+   ],
+   "exp": "Existing elites' power fell as monarchs centralized."
+  }
+ ],
+ "Timar holders": [
+  {
+   "q": "Ottoman timar holders are best compared with:",
+   "right": "Russian boyars",
+   "wrong": [
+    [
+     "Spanish peninsulares in the Americas",
+     "A new colonial elite, not an old landed one."
+    ],
+    [
+     "Maroons",
+     "Escaped enslaved people."
+    ],
+    [
+     "Cossacks",
+     "Frontier rebels."
+    ]
+   ],
+   "exp": "Both were older landed elites who lost ground to stronger monarchs."
+  }
+ ],
+ "Serfdom in Russia vs. the West": [
+  {
+   "q": "Which statement about serfdom, 1450 to 1750, is most accurate?",
+   "right": "It weakened west, hardened in Russia",
+   "wrong": [
+    [
+     "It ended across all of Europe by 1600",
+     "It hardened in Russia."
+    ],
+    [
+     "It spread to the Americas as the main labor system",
+     "The Americas used other systems."
+    ],
+    [
+     "It began in this period",
+     "It was older."
+    ]
+   ],
+   "exp": "A continuity-and-change contrast: fading in the West, strengthening in Russia."
+  }
+ ],
+ "Rising merchant class": [
+  {
+   "q": "Growing global trade most directly changed European society by:",
+   "right": "Enriching merchants",
+   "wrong": [
+    [
+     "Ending the power of kings in every European state",
+     "Monarchs grew stronger."
+    ],
+    [
+     "Abolishing serfdom in Russia",
+     "It hardened there."
+    ],
+    [
+     "Creating the casta system",
+     "That was in the Americas."
+    ]
+   ],
+   "exp": "Merchant and commercial elites grew alongside the nobility."
+  }
+ ],
+ "Ottoman women by class": [
+  {
+   "q": "Elite women gaining influence through court politics while peasant women carried heavy labor shows that:",
+   "right": "Class shaped women's status",
+   "wrong": [
+    [
+     "All women had the same rights",
+     "It varied by class."
+    ],
+    [
+     "Women ruled the empire",
+     "Not in your sheet."
+    ],
+    [
+     "Gender didn't matter",
+     "It did."
+    ]
+   ],
+   "exp": "Women's status depended on class, religion and region."
+  }
+ ],
+ "Casta system": [
+  {
+   "q": "A man of mixed Indigenous and European ancestry in New Spain is barred from becoming a bishop. Which system explains this?",
+   "right": "The casta system",
+   "wrong": [
+    [
+     "The millet system of self-governing faiths",
+     "That's Ottoman."
+    ],
+    [
+     "Indentured servitude",
+     "A labor contract."
+    ],
+    [
+     "Mercantilism",
+     "Economic policy."
+    ]
+   ],
+   "exp": "The casta system tied rights to ancestry and kept mixed people out of top posts."
+  }
+ ],
+ "Peninsulares": [
+  {
+   "q": "Two Spaniards in Mexico City, one born in Madrid and one in Mexico. Who could more easily become a viceroy?",
+   "right": "The one born in Madrid",
+   "wrong": [
+    [
+     "The one born in Mexico, because he knew the colony",
+     "Creoles ranked below peninsulares."
+    ],
+    [
+     "Neither could",
+     "Peninsulares held top offices."
+    ],
+    [
+     "Both equally",
+     "Birthplace mattered."
+    ]
+   ],
+   "exp": "Peninsulares, born in Spain or Portugal, held the top offices."
+  }
+ ],
+ "Creoles": [
+  {
+   "q": "In the casta system, creoles ranked:",
+   "right": "Just below peninsulares",
+   "wrong": [
+    [
+     "Above peninsulares because they were born locally",
+     "Birthplace in Iberia ranked higher."
+    ],
+    [
+     "At the bottom",
+     "That was enslaved Africans."
+    ],
+    [
+     "Equal to Indigenous people",
+     "Higher."
+    ]
+   ],
+   "exp": "Creoles were second, below peninsulares."
+  }
+ ],
+ "Mestizos": [
+  {
+   "q": "A person of mixed Indigenous and European ancestry was called a:",
+   "right": "Mestizo",
+   "wrong": [
+    [
+     "Zambo, a person of mixed African and Indigenous ancestry",
+     "That's African and Indigenous."
+    ],
+    [
+     "Creole",
+     "European born in the Americas."
+    ],
+    [
+     "Peninsular",
+     "Born in Spain or Portugal."
+    ]
+   ],
+   "exp": "Mestizos had mixed Indigenous and European ancestry."
+  }
+ ],
+ "Mulattoes": [
+  {
+   "q": "Which casta label is correctly defined?",
+   "right": "Mulatto: African and European",
+   "wrong": [
+    [
+     "Mulatto: Indigenous and European ancestry",
+     "That's mestizo."
+    ],
+    [
+     "Mulatto: born in Spain",
+     "That's peninsular."
+    ],
+    [
+     "Mulatto: a Cossack",
+     "No."
+    ]
+   ],
+   "exp": "Mulattoes had mixed African and European ancestry."
+  }
+ ],
+ "Zambos": [
+  {
+   "q": "In the casta system, zambos had what ancestry?",
+   "right": "African and Indigenous",
+   "wrong": [
+    [
+     "European, born in the Americas to Spanish parents",
+     "That's creole."
+    ],
+    [
+     "Indigenous and European",
+     "That's mestizo."
+    ],
+    [
+     "Manchu",
+     "No."
+    ]
+   ],
+   "exp": "Zambos had mixed African and Indigenous ancestry."
+  }
+ ],
+ "British North America's hierarchy": [
+  {
+   "q": "Compared with the casta system, social rank in the British colonies was:",
+   "right": "Less formal but still racial",
+   "wrong": [
+    [
+     "Completely equal for every group after a few years",
+     "Enslaved Africans stayed at the bottom."
+    ],
+    [
+     "Ranked mainly by religion",
+     "Race shaped it."
+    ],
+    [
+     "Identical",
+     "It was less formally coded."
+    ]
+   ],
+   "exp": "Less codified, but race still shaped position; white servants could rise after service."
+  }
+ ],
+ "First global trade network": [
+  {
+   "q": "What was most new about trade after 1500 compared with 1200 to 1450?",
+   "right": "It linked both hemispheres",
+   "wrong": [
+    [
+     "Merchants began trading luxury goods over long distances",
+     "That already happened on the Silk Roads."
+    ],
+    [
+     "Trade used ships",
+     "Ships were old."
+    ],
+    [
+     "Merchants used credit",
+     "Bills of exchange were older."
+    ]
+   ],
+   "exp": "Ocean voyages connected the hemispheres: the first global network."
+  }
+ ],
+ "Agriculture stayed central": [
+  {
+   "q": "Which is the best example of continuity, 1450 to 1750?",
+   "right": "Most people still farmed",
+   "wrong": [
+    [
+     "Plantations spreading across the Americas",
+     "That was a change."
+    ],
+    [
+     "Silver circulating worldwide",
+     "That was new."
+    ],
+    [
+     "The casta system",
+     "New."
+    ]
+   ],
+   "exp": "Agriculture remained the backbone of most economies."
+  }
+ ],
+ "Old and new labor systems together": [
+  {
+   "q": "A historian argues that labor in this period showed both continuity and change. Which evidence fits best?",
+   "right": "Mit'a went on as chattel slavery grew",
+   "wrong": [
+    [
+     "Wage factories replaced slavery and every other form of forced labor",
+     "No factories yet, and forced labor grew."
+    ],
+    [
+     "Labor stopped mattering",
+     "No."
+    ],
+    [
+     "Only free peasants worked",
+     "No."
+    ]
+   ],
+   "exp": "Existing systems continued alongside new ones."
+  }
+ ],
+ "Putting-out system": [
+  {
+   "q": "Merchants dropping off raw wool at farm households and collecting finished cloth is an example of:",
+   "right": "The putting-out system",
+   "wrong": [
+    [
+     "A guild workshop in the city training apprentices",
+     "Putting-out moved work out of guilds."
+    ],
+    [
+     "Chattel slavery",
+     "They were paid."
+    ],
+    [
+     "Encomienda",
+     "That was Native forced labor."
+    ]
+   ],
+   "exp": "Production moved from city guilds to rural homes."
+  }
+ ],
+ "Peasants growing for distant markets": [
+  {
+   "q": "A peasant family switching from growing its own food to growing tobacco to sell shows:",
+   "right": "Farming tied to distant markets",
+   "wrong": [
+    [
+     "Farming coming to an end in Europe",
+     "Agriculture stayed central."
+    ],
+    [
+     "Isolationism",
+     "No."
+    ],
+    [
+     "The mit'a",
+     "No."
+    ]
+   ],
+   "exp": "Peasant farming grew more commercial."
+  }
+ ],
+ "Plantations and environmental damage": [
+  {
+   "q": "Which environmental change is most closely linked to sugar plantations?",
+   "right": "Deforestation and worn-out soil",
+   "wrong": [
+    [
+     "New forests growing back on cleared plantation land",
+     "Plantations cleared forests."
+    ],
+    [
+     "The Little Ice Age",
+     "Not in your sheet."
+    ],
+    [
+     "Monsoons",
+     "No."
+    ]
+   ],
+   "exp": "Intensive single-crop farming cleared forests and depleted soil."
+  }
+ ],
+ "Rulers and subjects changed each other": [
+  {
+   "q": "The Qing keeping Chinese officials and Spain using Indigenous leaders both show that:",
+   "right": "Empires adapted to local systems",
+   "wrong": [
+    [
+     "Empires always wiped out local institutions",
+     "They kept many."
+    ],
+    [
+     "Local elites ruled alone",
+     "Empires ruled."
+    ],
+    [
+     "Neither empire had officials",
+     "Both did."
+    ]
+   ],
+   "exp": "Empires used local elites and institutions, and were shaped by them."
+  }
+ ],
+ "Seven Years' War (1756–1763)": [
+  {
+   "q": "The Seven Years' War is best used as evidence that:",
+   "right": "Trade rivalry led to global war",
+   "wrong": [
+    [
+     "European states cooperated to share their colonies",
+     "They fought over them."
+    ],
+    [
+     "Asian states controlled Europe",
+     "No."
+    ],
+    [
+     "Mercantilism ended",
+     "No."
+    ]
+   ],
+   "exp": "Economic disputes led to conflict between states."
+  }
+ ],
+ "Dutch–Portuguese War": [
+  {
+   "q": "Why did the Dutch and Portuguese fight in the 1600s?",
+   "right": "To control trade routes",
+   "wrong": [
+    [
+     "Over which Catholic saint to honor in their colonies",
+     "Your sheet: control of trade routes."
+    ],
+    [
+     "Over Russian serfdom",
+     "No."
+    ],
+    [
+     "Over the queue",
+     "No."
+    ]
+   ],
+   "exp": "They fought for Asian and Atlantic trade; the Dutch won much of the East Indies."
+  }
  ]
 }

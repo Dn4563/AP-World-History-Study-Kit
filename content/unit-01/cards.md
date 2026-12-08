@@ -68,6 +68,7 @@
 | Korean aristocracy | Korea's nobles were stronger than China's and blocked reforms, such as opening the civil service exam to peasants. | Nobles said no. |
 | Vietnam's borrowing | Vietnam adapted Chinese writing and architecture but was the least Chinese-influenced of the three and often rebelled against China. | Borrowed least, rebelled most. |
 | Women in Vietnam | Vietnamese women had more independence than Chinese women; Vietnam preferred nuclear families and rejected foot binding and polygyny. | More freedom, no binding. |
+| Joseon Neo-Confucianism | The early kings of Korea's Joseon dynasty built their state on Neo-Confucian ideas, and their Confucian scholars attacked Buddhism as useless. | Confucius in, monks out. |
 
 # Deck 3: Dar al-Islam
 
@@ -85,6 +86,7 @@
 | Seljuk Turks | Turkic Muslim rulers who held power over the lands of the declining Abbasid Empire. | Turks over the caliph. |
 | Mamluk Sultanate | A Muslim state, led by former slave soldiers, that was one of the leading powers of the medieval Muslim world. | Soldiers become sultans. |
 | Al-Andalus | Muslim-ruled Spain, a center of learning whose capital, Córdoba, had the largest library of its time. | Islamic Spain, big library. |
+| Ain Jalut (1260) | The battle where the Mamluks of Egypt stopped the Mongol advance, two years after the Mongols sacked Baghdad in 1258. | Where the Mongols were stopped. |
 
 ## Learning and society
 
@@ -101,6 +103,7 @@
 | Muslim women's rights | Muslim women could inherit property, divorce and testify in court, more rights than Christian or Jewish women had then, though they were limited as wives and concubines. | More rights, still limits. |
 | Merchants in Islam | Merchants held high status in Muslim society, which helped trade and the faith spread together. | Traders respected. |
 | Later Islamic empires | After the Mongols, the Islamic world split into three: the Ottoman Empire in Turkey, the Safavid Empire in Persia and the Mughal Empire in India. | Three heirs. |
+| Sufism | Islamic mysticism, focused on a personal, inner experience of God; Sufis were one of the ways the faith spread into Africa and Asia. | Mystics carry the faith. |
 
 # Deck 4: South and Southeast Asia
 
@@ -196,6 +199,7 @@
 | Zimbabwe decline | Great Zimbabwe weakened from farming problems such as overgrazing. | Too many cattle, too little grass. |
 | African trade goods | Gold, ivory and salt came mostly from West Africa; gold and enslaved people mostly from East Africa. | Gold everywhere. |
 | African iron | Iron working (metallurgy), used a great deal for weapons. | Iron for weapons. |
+| Ethiopia | An African state your midterm guide lists, with Great Zimbabwe and the Hausa kingdoms, among Africa's state systems of 1200 to 1450. | On the guide's list. |
 
 ## Society and culture
 
@@ -239,3 +243,5 @@
 | Burghers | A new middle class of townspeople, also called the bourgeoisie, that grew with trade. | Town merchants rise. |
 | Kievan Rus | An early state that emerged in Eastern Europe and later became Russia. | Russia's beginning. |
 | Renaissance | A renewal of Greek and Latin arts, philosophy and literature that began in Europe near the end of this period. | Rebirth of the classics. |
+| Scholasticism | A way of thinking in medieval Europe that combined Christian faith with classical (Greek and Roman) reasoning. | Faith plus logic. |
+| Thomas Aquinas | A Christian theologian who argued in 1273 that selling a thing for more than its worth is unjust, a question raised by Europe's growing trade. | A fair price is a moral duty. |

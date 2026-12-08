@@ -59,6 +59,66 @@
     "Mining, farming, encomienda",
     "Wealth and Catholicism"
    ]
+  },
+  {
+   "id": "FC6",
+   "title": "From disease to the slave trade",
+   "deck": 5,
+   "steps": [
+    "Smallpox and measles cross the Atlantic",
+    "Indigenous populations collapse",
+    "Plantations need workers",
+    "Demand for coerced labor",
+    "Millions of Africans enslaved and shipped"
+   ]
+  },
+  {
+   "id": "FC7",
+   "title": "How American silver reached China",
+   "deck": 7,
+   "steps": [
+    "Forced mit'a labor at Potosí",
+    "Silver shipped out of Spanish America",
+    "Merchants carry it to Asia",
+    "Strong Chinese demand for silver",
+    "Silk and porcelain bought for Atlantic markets"
+   ]
+  },
+  {
+   "id": "FC8",
+   "title": "Mercantilism in one chain",
+   "deck": 7,
+   "steps": [
+    "Wealth is seen as limited",
+    "Export more than you import; pile up bullion",
+    "Colonies supply raw materials and buy home goods",
+    "One state's gain is another's loss",
+    "Trade disputes turn into wars"
+   ]
+  },
+  {
+   "id": "FC9",
+   "title": "Why rulers faced revolts",
+   "deck": 8,
+   "steps": [
+    "States centralize and expand",
+    "Higher taxes, lost land, forced labor or banned religion",
+    "Nobles, peasants, Cossacks or colonized peoples revolt",
+    "Most revolts are crushed",
+    "Rulers change how they govern"
+   ]
+  },
+  {
+   "id": "FC10",
+   "title": "Accommodate or suppress?",
+   "deck": 9,
+   "steps": [
+    "A ruler governs many peoples",
+    "Accommodate (Ottomans, Mughals): keep taxes, skills, loyalty",
+    "or Suppress (Qing over the Han, Tokugawa bans on Christianity)",
+    "Either way, a strategy for control",
+    "Hierarchies shift"
+   ]
   }
  ],
  "tables": [
@@ -130,6 +190,178 @@
    ]
   },
   {
+   "title": "Which way did it cross?",
+   "deck": 5,
+   "rows": [
+    [
+     "Direction",
+     "Plants and animals",
+     "Diseases and people"
+    ],
+    [
+     "Afro-Eurasia to the Americas",
+     "Horses, pigs, cattle; sugar, wheat, citrus; okra and rice (carried by enslaved Africans)",
+     "Smallpox, measles, malaria; enslaved Africans; Europeans"
+    ],
+    [
+     "Americas to Afro-Eurasia",
+     "Maize, potatoes, tomatoes, cacao, tobacco",
+     "None in your sheets"
+    ]
+   ]
+  },
+  {
+   "title": "Labor systems in the Americas",
+   "deck": 6,
+   "rows": [
+    [
+     "System",
+     "Who",
+     "Key point"
+    ],
+    [
+     "Chattel slavery",
+     "Enslaved Africans",
+     "Property for life; passed to children"
+    ],
+    [
+     "Indentured servitude",
+     "Mostly Europeans",
+     "A set number of years, then free"
+    ],
+    [
+     "Encomienda",
+     "Indigenous people",
+     "Spanish crown grant of Native labor"
+    ],
+    [
+     "Hacienda",
+     "Indigenous and mixed workers",
+     "Large estate using coerced labor"
+    ],
+    [
+     "Mit'a under Spain",
+     "Indigenous Andeans",
+     "Inca rotating labor, reused for silver mines (Potosí)"
+    ]
+   ]
+  },
+  {
+   "title": "Who resisted whom",
+   "deck": 8,
+   "rows": [
+    [
+     "Revolt",
+     "Where, when",
+     "Against",
+     "Result"
+    ],
+    [
+     "Fronde",
+     "France, 1648–1653",
+     "Royal taxes and power (Mazarin)",
+     "Failed; Louis XIV distrusts nobles"
+    ],
+    [
+     "Stenka Razin",
+     "Russia (Volga), 1670–71",
+     "The tsar",
+     "Crushed; Razin executed"
+    ],
+    [
+     "Pugachev",
+     "Russia",
+     "The Russian state",
+     "Failed"
+    ],
+    [
+     "Ana Nzinga",
+     "Ndongo and Matamba (Angola)",
+     "Portuguese colonization and slave trade",
+     "Diplomacy, war, Dutch alliance"
+    ],
+    [
+     "Pueblo Revolt",
+     "New Mexico, 1680",
+     "Spanish religious suppression and forced labor",
+     "Spanish driven out for a time"
+    ],
+    [
+     "Metacom's War",
+     "New England, 1675–1678",
+     "British colonists taking land",
+     "Ended largely in defeat"
+    ],
+    [
+     "Maroons",
+     "Caribbean and Brazil",
+     "Slavery",
+     "Some won treaties"
+    ]
+   ]
+  },
+  {
+   "title": "Casta ranks, top to bottom",
+   "deck": 9,
+   "rows": [
+    [
+     "Rank",
+     "Who"
+    ],
+    [
+     "1",
+     "Peninsulares: born in Spain or Portugal"
+    ],
+    [
+     "2",
+     "Creoles: Europeans born in the Americas"
+    ],
+    [
+     "3",
+     "Mixed ancestry: mestizos (Indigenous + European), mulattoes (African + European), zambos (African + Indigenous)"
+    ],
+    [
+     "4",
+     "Indigenous peoples"
+    ],
+    [
+     "5",
+     "Enslaved Africans"
+    ]
+   ]
+  },
+  {
+   "title": "Syncretic religions",
+   "deck": 7,
+   "rows": [
+    [
+     "Religion",
+     "Where",
+     "Blends"
+    ],
+    [
+     "Santería",
+     "Cuba",
+     "Yoruba traditions + Catholicism"
+    ],
+    [
+     "Vodun",
+     "Haiti",
+     "West African spirit worship + Christianity"
+    ],
+    [
+     "Candomblé",
+     "Brazil",
+     "Bantu and Yoruba traditions + Catholicism"
+    ],
+    [
+     "Virgin of Guadalupe",
+     "Mexico",
+     "Indigenous traditions + devotion to Mary"
+    ]
+   ]
+  },
+  {
    "title": "Ships and their jobs",
    "deck": 1,
    "rows": [
@@ -163,10 +395,11 @@
  ],
  "cheat": [
   {
-   "title": "Unit 4 so far in one sentence",
+   "title": "Unit 4 in two sentences",
    "kind": "list",
    "items": [
-    "Using tools borrowed from China and the Islamic world, European states paid for voyages to reach Asian trade directly: Portugal built trading posts around Africa to Asia, Spain built a land empire in the Americas, and England, France and the Dutch searched the North Atlantic."
+    "Using tools borrowed from China and the Islamic world, European states paid for voyages to reach Asian trade directly: Portugal built trading posts around Africa to Asia, Spain built a land empire in the Americas, and England, France and the Dutch searched the North Atlantic.",
+    "The voyages started the Columbian Exchange and the first global trade network: disease emptied the Americas, plantations and silver mines ran on coerced and enslaved labor, mercantilist rivals fought over trade, and states faced revolts while social hierarchies (like the casta system) were rebuilt around new elites."
    ]
   },
   {
@@ -212,6 +445,48 @@
    ]
   },
   {
+   "title": "Timeline, 4.3 to 4.8",
+   "kind": "table",
+   "rows": [
+    [
+     "Year",
+     "Event"
+    ],
+    [
+     "1492, 1497",
+     "Spain, then Portugal, expel their Jews; many go to the Ottoman Empire"
+    ],
+    [
+     "1494",
+     "Treaty of Tordesillas"
+    ],
+    [
+     "1591",
+     "Morocco invades Songhai"
+    ],
+    [
+     "1648–1653",
+     "Fronde in France"
+    ],
+    [
+     "1670–71",
+     "Stenka Razin's rebellion"
+    ],
+    [
+     "1675–1678",
+     "Metacom's War"
+    ],
+    [
+     "1680",
+     "Pueblo Revolt"
+    ],
+    [
+     "1756–1763",
+     "Seven Years' War (after 1750, but on your sheet)"
+    ]
+   ]
+  },
+  {
    "title": "Don't mix these up",
    "kind": "list",
    "items": [
@@ -220,7 +495,13 @@
     "Trade winds take you west. Westerlies bring you back east.",
     "Invented vs. adopted: Europe adopted and improved the compass and the astrolabe.",
     "Columbus was trying to reach Asia, not America.",
-    "The Ottomans taxed trade; they didn't close it."
+    "The Ottomans taxed trade; they didn't close it.",
+    "Disease, not war, caused most Native deaths.",
+    "Encomienda = Spain's grant of Native labor. Mit'a = the Inca system Spain reused. Hacienda = the estate.",
+    "Chattel slavery is for life and inherited; indentured servitude ends after a set term.",
+    "Peninsulares (born in Europe) outrank creoles (Europeans born in the Americas).",
+    "Accommodating diversity was a strategy for taxes and loyalty, not modern tolerance.",
+    "Mercantilism: wealth is limited, so trade is a contest."
    ]
   }
  ]

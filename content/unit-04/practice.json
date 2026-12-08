@@ -12,7 +12,7 @@
     "S1": {
      "title": "A pilot's notes",
      "attr": "Practice passage in the voice of a Portuguese ship's pilot, about 1500.",
-     "label": "Practice passage written from your class materials (the 4.1 and 4.2 study sheets); not a real quotation.",
+     "label": "Practice passage written from your class materials (the Unit 4 study sheets and TLDR sheets); not a real quotation.",
      "paras": [
       "At noon I take the height of the sun with the astrolabe and read the tables of the learned Zacuto, and so I know how far south we have come. The needle of the compass, which they say came to us from the far east, keeps our heading through the night.",
       "But how far east or west we are, no man aboard can say. We guess it by our speed and the days we have sailed, and many a ship has been lost by a wrong guess."
@@ -21,7 +21,7 @@
     "S2": {
      "title": "A merchant's complaint",
      "attr": "Practice passage in the voice of a European spice merchant, before 1498.",
-     "label": "Practice passage written from your class materials (the 4.1 and 4.2 study sheets); not a real quotation.",
+     "label": "Practice passage written from your class materials (the Unit 4 study sheets and TLDR sheets); not a real quotation.",
      "paras": [
       "The pepper I sell has passed through many hands before it reaches me. Each trader on the long road from the Indies adds his price, and the Ottoman officials take their tax at every port they hold. By the time it comes to my shop, a sack costs many times what it cost where it grew.",
       "If a ship could sail straight to the Indies and back, the man who owned that route would grow richer than any king."
@@ -30,7 +30,7 @@
     "S3": {
      "title": "A royal chronicler",
      "attr": "Practice passage in the voice of a chronicler at the Portuguese court.",
-     "label": "Practice passage written from your class materials (the 4.1 and 4.2 study sheets); not a real quotation.",
+     "label": "Practice passage written from your class materials (the Unit 4 study sheets and TLDR sheets); not a real quotation.",
      "paras": [
       "Our prince spent his fortune on ships and on learned men. He brought to his court mapmakers, among them the skilled Jehuda Cresques, and men who knew the stars, and he sent out his captains, year after year, farther down the coast of Africa.",
       "Some at court called it waste. But the prince said that whoever found the way around Africa would bring the wealth of the Indies to Portugal."
@@ -39,7 +39,7 @@
     "S4": {
      "title": "A Spanish official's report",
      "attr": "Practice passage in the voice of a Spanish colonial official in the Americas.",
-     "label": "Practice passage written from your class materials (the 4.1 and 4.2 study sheets); not a real quotation.",
+     "label": "Practice passage written from your class materials (the Unit 4 study sheets and TLDR sheets); not a real quotation.",
      "paras": [
       "The Native people of this district are assigned to labor for the Spanish settlers, in the mines and in the fields, as the crown has granted. The silver and the harvests they produce are sent to Spain.",
       "The priests also teach them the Catholic faith, so that the crown may say it brings both wealth and the true religion to these lands."
@@ -269,6 +269,265 @@
    ]
   },
   {
+   "name": "MCQ Set B (4.3 to 4.8)",
+   "mode": "practice",
+   "tips": [
+    "Read the attribution line first: who is speaking, and from where. These are practice passages written from your study sheets.",
+    "Find the main idea of each paragraph before you look at the choices.",
+    "For \"best explained by\" questions, name the bigger development first (borrowed technology, state support, trading posts, land empire), then match it."
+   ],
+   "sources": {
+    "S6": {
+     "title": "A Spanish priest's report",
+     "attr": "Practice passage in the voice of a Spanish priest in New Spain, about 1580.",
+     "label": "Practice passage written from your class materials (the Unit 4 study sheets and TLDR sheets); not a real quotation.",
+     "paras": [
+      "In the towns where I preach, half the people I baptized ten years ago are in their graves. The fever and the spots come, and whole families die in a week; our own people take the same sickness and most of them recover.",
+      "The settlers complain that there are too few hands for the fields and the mines, and they send to the coast for Africans. Meanwhile the horses and cattle we brought have multiplied on the plains beyond counting."
+     ]
+    },
+    "S7": {
+     "title": "A queen's envoy",
+     "attr": "Practice passage in the voice of an envoy of Queen Nzinga of Ndongo and Matamba, about 1640.",
+     "label": "Practice passage written from your class materials (the Unit 4 study sheets and TLDR sheets); not a real quotation.",
+     "paras": [
+      "Our queen does not come to the Portuguese as a subject but as a ruler equal to their governor. She will trade with them, but she will not let them take her people in chains or build forts in her lands.",
+      "When the Portuguese broke their word, she made friends of their enemies, the Dutch, and her soldiers fought beside them. Let the governor know that the queen will defend her kingdoms with treaties or with arms."
+     ]
+    },
+    "S8": {
+     "title": "A traveler in Istanbul",
+     "attr": "Practice passage in the voice of a European traveler in the Ottoman Empire, about 1550.",
+     "label": "Practice passage written from your class materials (the Unit 4 study sheets and TLDR sheets); not a real quotation.",
+     "paras": [
+      "In this city live many Jews whom the kings of Spain and Portugal drove from their lands. The sultan received them, and they live in their own community under their own leaders.",
+      "Among them are physicians, printers and merchants, and the sultan profits from their skill and their trade. Christians too keep their churches here, for the sultan finds it wiser to use his many peoples than to force them into one faith."
+     ]
+    }
+   },
+   "questions": [
+    {
+     "id": "B-1",
+     "type": "mcq",
+     "skill": "Claim in a source",
+     "topic": "Columbian Exchange",
+     "stem": "The priest's description of \"the fever and the spots\" BEST supports which claim?",
+     "options": [
+      "Disease hit Native people hardest",
+      "Spanish soldiers killed most Native people in battle",
+      "Native people had more immunity than Spaniards",
+      "Famine came from the horses and cattle"
+     ],
+     "ans": 0,
+     "exp": "Eastern Hemisphere diseases killed Indigenous people who had no immunity; the Spanish mostly recovered.",
+     "why": [
+      "",
+      "He describes a sickness, not war.",
+      "Most Spaniards recovered; Native families died.",
+      "He blames the fever."
+     ],
+     "src": "S6"
+    },
+    {
+     "id": "B-2",
+     "type": "mcq",
+     "skill": "Causation",
+     "topic": "Columbian Exchange",
+     "stem": "The settlers sending \"to the coast for Africans\" is BEST explained by:",
+     "options": [
+      "Native deaths creating labor shortages",
+      "A Spanish law freeing all Native workers",
+      "Africans asking to work in the mines",
+      "Falling demand for silver"
+     ],
+     "ans": 0,
+     "exp": "Disease cut the Native workforce, so settlers turned to enslaved Africans.",
+     "why": [
+      "",
+      "Not in the passage.",
+      "They were enslaved, not volunteers.",
+      "Demand for workers rose."
+     ],
+     "src": "S6"
+    },
+    {
+     "id": "B-3",
+     "type": "mcq",
+     "skill": "Effect",
+     "topic": "Columbian Exchange",
+     "stem": "The horses and cattle in the last sentence are an example of:",
+     "options": [
+      "American animals spreading to Europe's farms",
+      "Disease vectors crossing by accident",
+      "Cash crops",
+      "Afro-Eurasian animals changing America"
+     ],
+     "ans": 3,
+     "exp": "Europeans brought horses and cattle, which changed Indigenous life and the land.",
+     "why": [
+      "They were brought from Europe.",
+      "They were brought on purpose.",
+      "They are animals.",
+      ""
+     ],
+     "src": "S6"
+    },
+    {
+     "id": "B-4",
+     "type": "mcq",
+     "skill": "Claim in a source",
+     "topic": "Resistance",
+     "stem": "The envoy's main point is that Nzinga:",
+     "options": [
+      "Wanted to become a subject of the Portuguese king",
+      "Would resist Portugal by any means",
+      "Had stopped all trade with Europeans",
+      "Was Dutch"
+     ],
+     "ans": 1,
+     "exp": "She used diplomacy, war and a Dutch alliance to resist Portuguese colonization and the slave trade.",
+     "why": [
+      "She comes as an equal, not a subject.",
+      "",
+      "She will trade with them.",
+      "She allied with the Dutch."
+     ],
+     "src": "S7"
+    },
+    {
+     "id": "B-5",
+     "type": "mcq",
+     "skill": "Context",
+     "topic": "Resistance",
+     "stem": "Nzinga's alliance with the Dutch is BEST understood in the context of:",
+     "options": [
+      "Dutch efforts to end the Atlantic slave trade",
+      "Mughal expansion",
+      "Rivalry among European powers",
+      "The Columbian Exchange"
+     ],
+     "ans": 2,
+     "exp": "European rivals competed for trade and posts, and African rulers could use that rivalry.",
+     "why": [
+      "Not in your sheets.",
+      "Wrong region.",
+      "",
+      "Not the context."
+     ],
+     "src": "S7"
+    },
+    {
+     "id": "B-6",
+     "type": "mcq",
+     "skill": "Comparison",
+     "topic": "Resistance",
+     "stem": "Nzinga's resistance is MOST similar to which other development?",
+     "options": [
+      "The Fronde against the French king's taxes",
+      "The Pueblo Revolt against Spain",
+      "Cossack revolts against the tsar",
+      "The casta system"
+     ],
+     "ans": 1,
+     "exp": "Both resisted colonization by an outside European power.",
+     "why": [
+      "That was internal, by French nobles.",
+      "",
+      "Internal resistance in Russia.",
+      "A hierarchy, not resistance."
+     ],
+     "src": "S7"
+    },
+    {
+     "id": "B-7",
+     "type": "mcq",
+     "skill": "Claim in a source",
+     "topic": "Social hierarchies",
+     "stem": "The Jews described in the passage came to Istanbul because they had been:",
+     "options": [
+      "Invited by the Spanish king to trade in Istanbul",
+      "Captured in war by the sultan",
+      "Expelled from Spain and Portugal",
+      "Sent as missionaries"
+     ],
+     "ans": 2,
+     "exp": "Spain (1492) and Portugal (1497) expelled their Jews; many settled in the Ottoman Empire.",
+     "why": [
+      "The kings drove them out.",
+      "He received them.",
+      "",
+      "No."
+     ],
+     "src": "S8"
+    },
+    {
+     "id": "B-8",
+     "type": "mcq",
+     "skill": "Purpose",
+     "topic": "Social hierarchies",
+     "stem": "The passage suggests the sultan welcomed Jews MAINLY because:",
+     "options": [
+      "Their skills and trade profited him",
+      "Ottoman law treated every religion exactly the same",
+      "He planned to convert them",
+      "Spain asked him to"
+     ],
+     "ans": 0,
+     "exp": "Accommodating diversity was a strategy for taxes and skills, not kindness.",
+     "why": [
+      "",
+      "The passage shows separate communities, not equal treatment.",
+      "Not in the passage.",
+      "No."
+     ],
+     "src": "S8"
+    },
+    {
+     "id": "B-9",
+     "type": "mcq",
+     "skill": "Comparison",
+     "topic": "Social hierarchies",
+     "stem": "The Ottoman policy in the passage is BEST contrasted with:",
+     "options": [
+      "The Mughal emperor Akbar removing the jizya",
+      "Qing restrictions on the Han",
+      "Millets for Christians",
+      "Tolerance in Poland"
+     ],
+     "ans": 1,
+     "exp": "The Ottomans accommodated minorities; the Qing imposed customs on the Han majority.",
+     "why": [
+      "That's another accommodation, not a contrast.",
+      "",
+      "That's the same policy.",
+      "Similar, not a contrast."
+     ],
+     "src": "S8"
+    },
+    {
+     "id": "B-10",
+     "type": "mcq",
+     "skill": "Continuity and change",
+     "topic": "Continuity and change",
+     "stem": "Which pairing BEST shows continuity and change, 1450 to 1750?",
+     "options": [
+      "Industry replaced farming; slavery ended",
+      "Indian Ocean trade collapsed; Asia closed",
+      "Nothing changed",
+      "Farming stayed central; plantations grew"
+     ],
+     "ans": 3,
+     "exp": "Agriculture remained the backbone while plantation agriculture and the Atlantic slave trade expanded.",
+     "why": [
+      "Neither happened in this period.",
+      "Indian Ocean trade kept flourishing.",
+      "Much changed.",
+      ""
+     ]
+    }
+   ]
+  },
+  {
    "name": "SAQs",
    "mode": "practice",
    "tips": [
@@ -281,7 +540,7 @@
     "S1": {
      "title": "A pilot's notes",
      "attr": "Practice passage in the voice of a Portuguese ship's pilot, about 1500.",
-     "label": "Practice passage written from your class materials (the 4.1 and 4.2 study sheets); not a real quotation.",
+     "label": "Practice passage written from your class materials (the Unit 4 study sheets and TLDR sheets); not a real quotation.",
      "paras": [
       "At noon I take the height of the sun with the astrolabe and read the tables of the learned Zacuto, and so I know how far south we have come. The needle of the compass, which they say came to us from the far east, keeps our heading through the night.",
       "But how far east or west we are, no man aboard can say. We guess it by our speed and the days we have sailed, and many a ship has been lost by a wrong guess."
@@ -290,10 +549,19 @@
     "S2": {
      "title": "A merchant's complaint",
      "attr": "Practice passage in the voice of a European spice merchant, before 1498.",
-     "label": "Practice passage written from your class materials (the 4.1 and 4.2 study sheets); not a real quotation.",
+     "label": "Practice passage written from your class materials (the Unit 4 study sheets and TLDR sheets); not a real quotation.",
      "paras": [
       "The pepper I sell has passed through many hands before it reaches me. Each trader on the long road from the Indies adds his price, and the Ottoman officials take their tax at every port they hold. By the time it comes to my shop, a sack costs many times what it cost where it grew.",
       "If a ship could sail straight to the Indies and back, the man who owned that route would grow richer than any king."
+     ]
+    },
+    "S6": {
+     "title": "A Spanish priest's report",
+     "attr": "Practice passage in the voice of a Spanish priest in New Spain, about 1580.",
+     "label": "Practice passage written from your class materials (the Unit 4 study sheets and TLDR sheets); not a real quotation.",
+     "paras": [
+      "In the towns where I preach, half the people I baptized ten years ago are in their graves. The fever and the spots come, and whole families die in a week; our own people take the same sickness and most of them recover.",
+      "The settlers complain that there are too few hands for the fields and the mines, and they send to the coast for Africans. Meanwhile the horses and cattle we brought have multiplied on the plains beyond counting."
      ]
     }
    },
@@ -581,6 +849,155 @@
        ]
       }
      ]
+    },
+    {
+     "id": "SAQ3",
+     "type": "saq",
+     "src": "S6",
+     "lead": "Using the passage, answer (A), (B), and (C).",
+     "parts": [
+      {
+       "k": "A",
+       "prompt": "Identify one effect of the Columbian Exchange described in the passage.",
+       "skill": "Identifying evidence in a source",
+       "model": "The passage describes Native people dying of \"the fever and the spots,\" diseases from the Eastern Hemisphere. Whole families died while most Spaniards recovered.",
+       "earns": "You name disease killing Native people, the labor shortage, or the spread of horses and cattle.",
+       "weak": "\"People got sick.\" Say who died and why.",
+       "tea": [
+        "The passage describes Native people dying of \"the fever and the spots,\" diseases from the Eastern Hemisphere.",
+        "The passage describes Native people dying of \"the fever and the spots,\" diseases from the Eastern Hemisphere.",
+        "Whole families died while most Spaniards recovered."
+       ],
+       "check": [
+        [
+         "disease",
+         "diseases",
+         "fever",
+         "smallpox",
+         "measles",
+         "died",
+         "death",
+         "deaths",
+         "labor shortage",
+         "horses",
+         "cattle"
+        ]
+       ],
+       "checkLabels": [
+        "Names an effect (disease deaths, labor shortage, horses and cattle)"
+       ]
+      },
+      {
+       "k": "B",
+       "prompt": "Explain one way the developments in the passage contributed to the growth of the Atlantic slave trade in the period 1450–1750.",
+       "skill": "Explaining a cause",
+       "model": "Disease killed so many Native workers that settlers could not find enough labor for their mines and plantations. Because demand for coerced labor kept growing, Europeans turned to enslaved Africans, shipping millions across the Middle Passage.",
+       "earns": "You link Native population collapse to the demand for coerced labor and to enslaved Africans.",
+       "weak": "\"They needed workers.\" Explain why, and who replaced them.",
+       "tea": [
+        "Disease killed so many Native workers that settlers could not find enough labor for their mines and plantations.",
+        "Disease killed so many Native workers that settlers could not find enough labor for their mines and plantations.",
+        "Because demand for coerced labor kept growing, Europeans turned to enslaved Africans, shipping millions across the Middle Passage."
+       ],
+       "check": [
+        [
+         "disease",
+         "died",
+         "deaths",
+         "population",
+         "shortage",
+         "workers",
+         "labor"
+        ],
+        [
+         "african",
+         "africans",
+         "enslaved",
+         "slave",
+         "slaves",
+         "middle passage"
+        ],
+        [
+         "because",
+         "as",
+         "sparking",
+         "angered",
+         "drained",
+         "weakened",
+         "divided",
+         "created",
+         "spread",
+         "ended",
+         "so",
+         "so that",
+         "which",
+         "this meant",
+         "this let",
+         "this made",
+         "this gave",
+         "this allowed",
+         "led to",
+         "leading to",
+         "allowed",
+         "let",
+         "made",
+         "helped",
+         "as a result",
+         "therefore",
+         "since",
+         "meaning",
+         "caused",
+         "resulted",
+         "enabled",
+         "by",
+         "through"
+        ]
+       ],
+       "checkLabels": [
+        "Links Native deaths or labor shortage",
+        "Names enslaved Africans",
+        "Explains how or why (because, so, which, led to)"
+       ]
+      },
+      {
+       "k": "C",
+       "prompt": "Explain one way the Columbian Exchange affected Afro-Eurasia differently from the Americas.",
+       "skill": "Comparison",
+       "model": "American crops such as maize and potatoes became staples in Europe, Asia and Africa, improving nutrition and supporting population growth. The Americas instead lost much of their Indigenous population to disease, so the exchange's effects were uneven.",
+       "earns": "You contrast new foods and population growth in Afro-Eurasia with population collapse in the Americas.",
+       "weak": "\"Both sides traded things.\" Show how the effects differed.",
+       "tea": [
+        "American crops such as maize and potatoes became staples in Europe, Asia and Africa, improving nutrition and supporting population growth.",
+        "American crops such as maize and potatoes became staples in Europe, Asia and Africa, improving nutrition and supporting population growth.",
+        "The Americas instead lost much of their Indigenous population to disease, so the exchange's effects were uneven."
+       ],
+       "check": [
+        [
+         "maize",
+         "potato",
+         "potatoes",
+         "crops",
+         "food",
+         "foods",
+         "nutrition",
+         "population growth",
+         "grew"
+        ],
+        [
+         "population",
+         "died",
+         "deaths",
+         "disease",
+         "collapse",
+         "lost"
+        ]
+       ],
+       "checkLabels": [
+        "Names a gain in Afro-Eurasia (crops, population growth)",
+        "Names a loss in the Americas (population collapse)"
+       ]
+      }
+     ]
     }
    ]
   },
@@ -602,7 +1019,7 @@
     "S5": {
      "title": "A Dutch trader's letter",
      "attr": "Practice passage in the voice of a Dutch merchant, early 1600s.",
-     "label": "Practice passage written from your class materials (the 4.1 and 4.2 study sheets); not a real quotation.",
+     "label": "Practice passage written from your class materials (the Unit 4 study sheets and TLDR sheets); not a real quotation.",
      "paras": [
       "Our new ships are broad in the belly and need only a few sailors, so we carry more goods for less money than any rival. The Company now holds the trade of the spice islands, and our ships stop at the Cape to take on water and food before the long run to Asia."
      ]
@@ -799,6 +1216,637 @@
       "That was Spain.",
       "That was Portugal.",
       ""
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Midterm guide practice",
+   "mode": "practice",
+   "tips": [
+    "These are the 36 practice questions from your teacher's midterm study guide (9 per unit), in the same order and with the same answer letters, so you can check against the printed key.",
+    "Try them without notes first, like the real test. For each one you miss, read why the right answer is right.",
+    "The real midterm has 30 multiple-choice questions in sets of 1 to 4 about a source, in about 30 minutes."
+   ],
+   "sources": {
+    "G10": {
+     "title": "Muslim merchants of Calicut",
+     "attr": "Muslim merchants of Calicut advising the Hindu ruler of Calicut, 1500, as recorded by Portuguese historian Fernão Lopes de Castanheda, 1551",
+     "label": "Primary source from your teacher's midterm study guide.",
+     "paras": [
+      "Your Majesty: we are astonished that you should lower yourself by receiving these Portuguese enemies into your kingdom, who seem to be pirates rather than merchants. We, your Muslim subjects, have always been loyal to you and have brought valuable foreign merchandise to this country and have exported its native products to increase your revenue greatly. . . . The true intent of the Portuguese in coming into these seas is to take possession of your city, and not to trade for spices as they pretend. The place you have given them for a trading post, they will convert into a fort, from where they will make war on you when you least expect it."
+     ]
+    },
+    "G11": {
+     "title": "Wang Xijue's report on silver",
+     "attr": "Wang Xijue, Ming dynasty court official, report to the emperor, 1593",
+     "label": "Primary source from your teacher's midterm study guide.",
+     "paras": [
+      "The venerable elders of my home district explain that the reason grain is cheap despite poor harvests in recent years is due entirely to the scarcity of silver coin. The national government requires silver for taxes but disburses little silver in its expenditures. As the price of grain falls, tillers of the soil receive lower returns on their labors, and thus less land is put into cultivation."
+     ]
+    },
+    "G12": {
+     "title": "Las Casas on Hispaniola",
+     "attr": "Bartolomé de Las Casas, Spanish priest, account of the treatment of Native peoples on Hispaniola, 1542",
+     "label": "Primary source from your teacher's midterm study guide.",
+     "paras": [
+      "[The Spaniards] grew more conceited every day and after a while refused to walk any distance. . . . [They] rode the backs of Indians . . . or were carried on hammocks by Indians running in relays. . . . They [the Indians] suffered and died in the mines and other labors in desperate silence, knowing not a soul in the world to whom they could turn for help. . . . From 1494 to 1508, over three million people had perished from war, slavery, and the mines. Who in future generations will believe this? I myself writing it as a knowledgeable eyewitness can hardly believe it."
+     ]
+    }
+   },
+   "questions": [
+    {
+     "id": "G28",
+     "type": "mcq",
+     "skill": "Claim in a source",
+     "topic": "Midterm guide",
+     "stem": "The merchants' central argument is that",
+     "options": [
+      "the ruler should convert to Islam",
+      "the ruler should ban all foreign merchants from Calicut",
+      "Portuguese goods are of poor quality",
+      "the Portuguese are using trade as a cover for conquest"
+     ],
+     "ans": 3,
+     "exp": "Key: \"Take possession of your city, and not to trade.\"",
+     "why": [
+      "They don't ask him to convert.",
+      "They are foreign trade's carriers themselves; they object only to the Portuguese.",
+      "They never discuss goods' quality.",
+      ""
+     ],
+     "src": "G10"
+    },
+    {
+     "id": "G29",
+     "type": "mcq",
+     "skill": "Context",
+     "topic": "Midterm guide",
+     "stem": "The Portuguese arrival in Calicut is best understood in the context of",
+     "options": [
+      "European efforts to find a sea route to Asia and avoid Venetian and Muslim middlemen in the spice trade",
+      "the Ottoman Empire sending fleets to protect Indian Ocean ports",
+      "European settlers looking for land to farm in South Asia",
+      "the Mughal Empire inviting Europeans to help build its navy"
+     ],
+     "ans": 0,
+     "exp": "Key: Portugal wanted direct access to the spice trade.",
+     "why": [
+      "",
+      "The Portuguese aren't Ottoman.",
+      "Portugal wanted trade, not farmland, in Asia.",
+      "The Mughal Empire didn't exist yet in 1500."
+     ],
+     "src": "G10"
+    },
+    {
+     "id": "G30",
+     "type": "mcq",
+     "skill": "Effect",
+     "topic": "Midterm guide",
+     "stem": "The merchants' warning about forts turned out to be accurate because the Portuguese later",
+     "options": [
+      "converted most rulers on the Indian coast to Christianity",
+      "built fortified trading posts and forced Asian ships to buy passes to trade",
+      "conquered the interior of India and ruled it directly",
+      "withdrew from the Indian Ocean after a few years"
+     ],
+     "ans": 1,
+     "exp": "Key: The Portuguese built a trading-post empire and made Asian ships buy passes called cartazes.",
+     "why": [
+      "Most coastal rulers didn't convert.",
+      "",
+      "They held coastal posts, not the interior.",
+      "They stayed for centuries."
+     ],
+     "src": "G10"
+    },
+    {
+     "id": "G31",
+     "type": "mcq",
+     "skill": "Claim in a source",
+     "topic": "Midterm guide",
+     "stem": "According to Wang Xijue, farmers are struggling because",
+     "options": [
+      "the government seized their land for military use",
+      "foreign merchants are flooding China with cheap grain",
+      "the government collects taxes in silver but puts little silver back into the economy",
+      "poor harvests have driven grain prices too high for anyone to buy"
+     ],
+     "ans": 2,
+     "exp": "Key: Silver is collected in taxes but rarely spent, so grain prices fall.",
+     "why": [
+      "No land is seized.",
+      "He blames scarce silver, not imports.",
+      "",
+      "He says grain is cheap, not too dear."
+     ],
+     "src": "G11"
+    },
+    {
+     "id": "G32",
+     "type": "mcq",
+     "skill": "Context",
+     "topic": "Midterm guide",
+     "stem": "The situation in the passage is best understood in the context of",
+     "options": [
+      "China's demand for silver, which pulled in silver from Japan and the Americas",
+      "the Ming dynasty banning the use of silver as money",
+      "European banks lending money to Chinese farmers",
+      "the decline of Silk Road trade after the Mongol Empire fell"
+     ],
+     "ans": 0,
+     "exp": "Key: Ming China became a \"silver sink\" for the world.",
+     "why": [
+      "",
+      "The government required silver for taxes.",
+      "No European banks in the passage.",
+      "The problem is silver, not the Silk Roads."
+     ],
+     "src": "G11"
+    },
+    {
+     "id": "G33",
+     "type": "mcq",
+     "skill": "Effect",
+     "topic": "Midterm guide",
+     "stem": "Which of the following was a direct result of China's demand for silver in the late 1500s?",
+     "options": [
+      "The Ming dynasty conquered the Philippines.",
+      "Chinese merchants moved their trade to the Atlantic Ocean.",
+      "The Portuguese stopped trading with China.",
+      "Spanish galleons carried American silver across the Pacific to Manila to trade for Chinese goods."
+     ],
+     "ans": 3,
+     "exp": "Key: The Manila galleons linked American silver to China.",
+     "why": [
+      "The Philippines were Spanish.",
+      "Chinese merchants traded in Asia.",
+      "They kept trading.",
+      ""
+     ],
+     "src": "G11"
+    },
+    {
+     "id": "G34",
+     "type": "mcq",
+     "skill": "Purpose",
+     "topic": "Midterm guide",
+     "stem": "Las Casas most likely wrote this account in order to",
+     "options": [
+      "convince Spanish authorities to reform how Native peoples were treated",
+      "encourage more Spaniards to settle in the Caribbean",
+      "praise the success of Spanish mining in the Americas",
+      "justify the use of forced labor in the colonies"
+     ],
+     "ans": 0,
+     "exp": "Key: He is an eyewitness pleading for reform.",
+     "why": [
+      "",
+      "He condemns the settlers.",
+      "He describes deaths in the mines.",
+      "He condemns forced labor."
+     ],
+     "src": "G12"
+    },
+    {
+     "id": "G35",
+     "type": "mcq",
+     "skill": "Causation",
+     "topic": "Midterm guide",
+     "stem": "Las Casas blames war, slavery, and the mines. Historians would add which factor as the biggest cause of the Native population collapse?",
+     "options": [
+      "Famine caused by a change in climate",
+      "Epidemic diseases such as smallpox brought from Europe",
+      "Wars between rival Native groups",
+      "Mass migration of Native peoples to North America"
+     ],
+     "ans": 1,
+     "exp": "Key: Disease killed far more people than war or forced labor.",
+     "why": [
+      "Not the main cause in your notes.",
+      "",
+      "Not the main cause; disease was.",
+      "No mass migration happened."
+     ],
+     "src": "G12"
+    },
+    {
+     "id": "G36",
+     "type": "mcq",
+     "skill": "Effect",
+     "topic": "Midterm guide",
+     "stem": "The decline of Native workers in the Caribbean most directly led to",
+     "options": [
+      "the end of plantation agriculture in the Americas",
+      "Spain abandoning its American colonies",
+      "the growth of the Atlantic slave trade to supply enslaved African labor",
+      "Spain switching to paid wage labor in its colonies"
+     ],
+     "ans": 2,
+     "exp": "Key: Enslaved Africans replaced Native laborers.",
+     "why": [
+      "Plantations grew.",
+      "Spain kept its colonies.",
+      "",
+      "Forced labor continued and grew."
+     ],
+     "src": "G12"
+    }
+   ]
+  },
+  {
+   "name": "Midterm guide short answers",
+   "mode": "practice",
+   "tips": [
+    "These are the three short-answer practice questions from your teacher's midterm study guide. On the midterm you get two SAQs: one with a primary source and one with no source, like these.",
+    "Short answers are graded 2 points per part. Answer in complete sentences and use a specific historical example in every part.",
+    "Use TEA for every part: Topic sentence (answer directly), Evidence (a specific person, place, term or date), Analysis (\"because,\" \"which led to,\" \"this allowed\").",
+    "About 15 minutes per SAQ."
+   ],
+   "questions": [
+    {
+     "id": "GSAQ3",
+     "type": "saq",
+     "kind": "guide",
+     "lead": "Answer parts A, B, and C. (Midterm study guide, short answer practice 3.)",
+     "parts": [
+      {
+       "k": "A",
+       "prompt": "Identify ONE technology that made European maritime exploration possible in the period circa 1450-1750.",
+       "skill": "Identifying",
+       "model": "The magnetic compass made European maritime exploration possible. It came to Europe from China and let sailors hold a steady course on the open ocean.",
+       "tea": [
+        "The magnetic compass made European maritime exploration possible.",
+        "The magnetic compass made European maritime exploration possible.",
+        "It came to Europe from China and let sailors hold a steady course on the open ocean."
+       ],
+       "earns": "You name a specific technology (compass, astrolabe, lateen sail, caravel, sternpost rudder).",
+       "weak": "\"Better ships.\" Name the technology.",
+       "check": [
+        [
+         "compass",
+         "astrolabe",
+         "lateen",
+         "caravel",
+         "carrack",
+         "sternpost",
+         "rudder",
+         "chronometer",
+         "zacuto"
+        ]
+       ],
+       "checkLabels": [
+        "Names a specific technology (compass, astrolabe, lateen sail, caravel...)"
+       ]
+      },
+      {
+       "k": "B",
+       "prompt": "Explain ONE way the Columbian Exchange affected the population of the Americas in the period circa 1450-1750.",
+       "skill": "Explaining",
+       "model": "The Columbian Exchange brought Eastern Hemisphere diseases such as smallpox and measles to the Americas. Because Indigenous people had no immunity, these diseases killed huge numbers of them, which caused a population collapse and weakened resistance to colonization.",
+       "tea": [
+        "The Columbian Exchange brought Eastern Hemisphere diseases such as smallpox and measles to the Americas.",
+        "The Columbian Exchange brought Eastern Hemisphere diseases such as smallpox and measles to the Americas.",
+        "Because Indigenous people had no immunity, these diseases killed huge numbers of them, which caused a population collapse and weakened resistance to colonization."
+       ],
+       "earns": "You name disease (smallpox, measles, malaria) or another transfer and explain its effect on the population.",
+       "weak": "\"Many people died.\" Name the cause and explain.",
+       "check": [
+        [
+         "smallpox",
+         "measles",
+         "malaria",
+         "disease",
+         "diseases",
+         "horses",
+         "cattle"
+        ],
+        [
+         "because",
+         "as",
+         "sparking",
+         "angered",
+         "drained",
+         "weakened",
+         "divided",
+         "created",
+         "spread",
+         "ended",
+         "so",
+         "so that",
+         "which",
+         "this meant",
+         "this let",
+         "this made",
+         "this gave",
+         "this allowed",
+         "led to",
+         "leading to",
+         "allowed",
+         "let",
+         "made",
+         "helped",
+         "as a result",
+         "therefore",
+         "since",
+         "meaning",
+         "caused",
+         "resulted",
+         "enabled",
+         "by",
+         "through"
+        ]
+       ],
+       "checkLabels": [
+        "Names a specific transfer (smallpox, measles, malaria, horses)",
+        "Explains how or why (because, so, which, led to)"
+       ]
+      },
+      {
+       "k": "C",
+       "prompt": "Explain ONE way European demand for labor in the Americas affected societies in Africa in the period circa 1450-1750.",
+       "skill": "Explaining",
+       "model": "As plantations in the Americas grew, European demand for enslaved workers led to the forced export of millions of Africans. This caused population losses and changed gender balance and family structure in Africa, while states such as the Asante gained power by taking part in the trade.",
+       "tea": [
+        "As plantations in the Americas grew, European demand for enslaved workers led to the forced export of millions of Africans.",
+        "As plantations in the Americas grew, European demand for enslaved workers led to the forced export of millions of Africans.",
+        "This caused population losses and changed gender balance and family structure in Africa, while states such as the Asante gained power by taking part in the trade."
+       ],
+       "earns": "You name a specific effect on Africa (population loss, gender and family change, the Asante or Kongo gaining power) and explain it.",
+       "weak": "Describing the Americas only. Explain the effect on Africa.",
+       "check": [
+        [
+         "enslaved",
+         "slave trade",
+         "slavery",
+         "slaves",
+         "captives",
+         "middle passage"
+        ],
+        [
+         "population",
+         "gender",
+         "family",
+         "families",
+         "asante",
+         "kongo",
+         "millions",
+         "demographic"
+        ],
+        [
+         "because",
+         "as",
+         "sparking",
+         "angered",
+         "drained",
+         "weakened",
+         "divided",
+         "created",
+         "spread",
+         "ended",
+         "so",
+         "so that",
+         "which",
+         "this meant",
+         "this let",
+         "this made",
+         "this gave",
+         "this allowed",
+         "led to",
+         "leading to",
+         "allowed",
+         "let",
+         "made",
+         "helped",
+         "as a result",
+         "therefore",
+         "since",
+         "meaning",
+         "caused",
+         "resulted",
+         "enabled",
+         "by",
+         "through"
+        ]
+       ],
+       "checkLabels": [
+        "Names the slave trade",
+        "Names an effect in Africa (population, gender and family, Asante or Kongo)",
+        "Explains how or why (because, so, which, led to)"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Midterm essay prompts",
+   "mode": "practice",
+   "tips": [
+    "Two of these four prompts will be on the midterm, and you will write on one (your teacher's study guide). The mock midterm gives you two of them.",
+    "For each prompt, plan a thesis, a sentence or two of context, and at least two specific pieces of evidence. About 40 minutes, including planning.",
+    "Here each rubric point has its own box so you can check them one at a time; on the test it's one essay.",
+    "\"Evaluate the extent\" means take a side on how much (greatly, largely, only partly) and say why, then show the limit (\"However…\")."
+   ],
+   "questions": [
+    {
+     "id": "LEQ-G4",
+     "type": "saq",
+     "laq": true,
+     "kind": "guide",
+     "label": "Long essay (LEQ)",
+     "title": "Midterm essay prompt 4",
+     "lead": "Beginning in the late 1400s, European states sent ships into the Indian Ocean. Develop an argument that evaluates the extent to which European involvement changed Indian Ocean trade in the period 1450-1750.",
+     "parts": [
+      {
+       "k": "A",
+       "prompt": "Thesis",
+       "skill": "Thesis (1 point)",
+       "ph": "One or two sentences: your claim, and the reasons you'll argue.",
+       "model": "European involvement changed Indian Ocean trade only to a limited extent, because Asian merchants and intra-Asian trade remained dominant. However, Europeans did change the trade by building fortified trading posts, forcing ships to buy passes, and creating chartered companies such as the Dutch East India Company.",
+       "earns": "You make a claim that answers the prompt and can be defended, and it sets up your reasons (not just restating the prompt).",
+       "check": [
+        [
+         "limited extent",
+         "great extent",
+         "largely",
+         "partly",
+         "some extent",
+         "greatly"
+        ],
+        [
+         "asian merchants",
+         "intra-asian",
+         "trading posts",
+         "forts",
+         "fortified",
+         "passes",
+         "east india company",
+         "companies"
+        ]
+       ],
+       "checkLabels": [
+        "Takes a position on how much it changed",
+        "Gives reasons (Asian merchants, trading posts, companies)"
+       ]
+      },
+      {
+       "k": "B",
+       "prompt": "Context",
+       "skill": "Contextualization (1 point)",
+       "ph": "Two or three sentences on the bigger picture before or around this period.",
+       "model": "Before the Europeans arrived, the Indian Ocean was already a busy network in which Swahili, Arab, Gujarati and Javanese merchants used the monsoon winds to trade spices, textiles and porcelain. European states wanted direct access to this trade to avoid paying overland middlemen and Ottoman taxes.",
+       "earns": "You describe a broader development before or during the period and connect it to the prompt.",
+       "check": [
+        [
+         "monsoon",
+         "monsoons",
+         "swahili",
+         "gujarati",
+         "gujaratis",
+         "middlemen",
+         "ottoman",
+         "already"
+        ]
+       ],
+       "checkLabels": [
+        "Describes the trade before Europeans (monsoons, Asian merchants, middlemen)"
+       ]
+      },
+      {
+       "k": "C",
+       "prompt": "Evidence 1",
+       "skill": "Evidence (1 point)",
+       "ph": "A specific example (a person, place, policy or date) and how it supports your thesis.",
+       "model": "Portugal changed the trade by force: after da Gama reached India in 1498, the Portuguese built fortified trading posts and made Asian ships buy passes called cartazes, so they could tax and control some of the trade at key points.",
+       "earns": "You give a specific, accurate example relevant to the prompt (together with D, two examples earn the first evidence point).",
+       "check": [
+        [
+         "da gama",
+         "1498",
+         "trading posts",
+         "fortified",
+         "cartazes",
+         "passes",
+         "portugal",
+         "portuguese"
+        ]
+       ],
+       "checkLabels": [
+        "A specific Portuguese example (da Gama, forts, cartazes)"
+       ]
+      },
+      {
+       "k": "D",
+       "prompt": "Evidence 2",
+       "skill": "Evidence supporting an argument (1 point)",
+       "ph": "A second specific example, and how it supports your thesis.",
+       "model": "Later, the Dutch East India Company, founded in 1602, used its charter and its cheap fluyt ships to take over much of the spice trade of Southeast Asia, which shows that European companies did gain control over certain goods.",
+       "earns": "You give a second specific example and explain how your examples support your argument.",
+       "check": [
+        [
+         "dutch east india",
+         "1602",
+         "voc",
+         "fluyt",
+         "spice",
+         "chartered"
+        ],
+        [
+         "because",
+         "as",
+         "sparking",
+         "angered",
+         "drained",
+         "weakened",
+         "divided",
+         "created",
+         "spread",
+         "ended",
+         "so",
+         "so that",
+         "which",
+         "this meant",
+         "this let",
+         "this made",
+         "this gave",
+         "this allowed",
+         "led to",
+         "leading to",
+         "allowed",
+         "let",
+         "made",
+         "helped",
+         "as a result",
+         "therefore",
+         "since",
+         "meaning",
+         "caused",
+         "resulted",
+         "enabled",
+         "by",
+         "through"
+        ]
+       ],
+       "checkLabels": [
+        "A second example (the Dutch East India Company, the fluyt)",
+        "Explains how or why (because, so, which, led to)"
+       ]
+      },
+      {
+       "k": "E",
+       "prompt": "Reasoning",
+       "skill": "Historical reasoning (1 point)",
+       "ph": "Tie it together with causation, comparison, or continuity and change.",
+       "model": "This is a story of continuity and change: Europeans added new forts, passes and companies, but the older network of Asian merchants and regional markets continued, because Europeans had to work within existing systems rather than replace them.",
+       "earns": "You use causation, comparison, or continuity and change to frame your argument, not just list facts.",
+       "check": [
+        [
+         "continuity",
+         "change",
+         "continued",
+         "because",
+         "led to",
+         "while"
+        ]
+       ],
+       "checkLabels": [
+        "Uses continuity and change or causation"
+       ]
+      },
+      {
+       "k": "F",
+       "prompt": "Complexity",
+       "skill": "Complexity (1 point)",
+       "ph": "Show the other side or a limit, and how your argument handles it.",
+       "model": "However, the extent of change depended on the place and the time. European power was strongest at a few ports and in the spice trade, while Asian merchants such as the Gujaratis and Omanis kept carrying most goods, and Ming China and Tokugawa Japan limited European access altogether.",
+       "earns": "You show complex understanding: both sides, a similarity and a difference, more than one cause, or a link to another period.",
+       "check": [
+        [
+         "however",
+         "although",
+         "but",
+         "on the other hand",
+         "yet",
+         "depended"
+        ],
+        [
+         "gujaratis",
+         "gujarati",
+         "omanis",
+         "asian merchants",
+         "ming",
+         "tokugawa",
+         "japan",
+         "china"
+        ]
+       ],
+       "checkLabels": [
+        "Shows the other side (however, it depended)",
+        "Names Asian merchants or states limiting Europe (Gujaratis, Ming, Tokugawa)"
+       ]
+      }
      ]
     }
    ]

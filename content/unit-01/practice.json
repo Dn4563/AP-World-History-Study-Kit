@@ -1,6 +1,241 @@
 {
  "sections": [
   {
+   "name": "Midterm guide practice",
+   "mode": "practice",
+   "tips": [
+    "These are the 36 practice questions from your teacher's midterm study guide (9 per unit), in the same order and with the same answer letters, so you can check against the printed key.",
+    "Try them without notes first, like the real test. For each one you miss, read why the right answer is right.",
+    "The real midterm has 30 multiple-choice questions in sets of 1 to 4 about a source, in about 30 minutes."
+   ],
+   "sources": {
+    "G1": {
+     "title": "Ibn Khaldun on the Mamluks",
+     "attr": "Ibn Khaldun, Arab scholar and historian, writing about the Mamluk dynasty of Egypt, late 1300s",
+     "label": "Primary source from your teacher's midterm study guide.",
+     "paras": [
+      "It was by the grace of God, glory be to Him, that He came to the rescue of Islam, by reviving its last breath and restoring in Egypt the unity of the Muslims [in the mid-thirteenth century]. He did this by sending the Mamluks to the Muslims as guardian rulers and devoted defenders, who were imported as slaves from the lands of the heathen Qipchaq Turks. . . . Then the rulers lodge them in the royal chambers, and give them a careful upbringing, including the study of the Qur'an. Then they train them in the use of the bow and the sword . . . until they become tough and seasoned soldiers. . . . Then they appoint them to high offices of state, and even sultans are chosen from them."
+     ]
+    },
+    "G2": {
+     "title": "Yun Hoe, \"On the Harmfulness of Buddhism\"",
+     "attr": "Yun Hoe, Korean Confucian scholar and adviser to the Joseon king, \"On the Harmfulness of Buddhism,\" 1424",
+     "label": "Primary source from your teacher's midterm study guide.",
+     "paras": [
+      "We consider Buddhists to be a direct threat. For over 1500 years, Buddhism has been spreading in our kingdom, yet neither happiness nor profit has been gained. . . . The Buddhists live alone with their barbaric customs, apart from the common productive population; yet they cause the people to be poor and to steal. . . . Buddhists, however, sit around and eat, and there has not yet been a visible profit."
+     ]
+    },
+    "G3": {
+     "title": "Thomas Aquinas, Summa Theologica",
+     "attr": "Thomas Aquinas, Christian theologian, Summa Theologica, 1273",
+     "label": "Primary source from your teacher's midterm study guide.",
+     "paras": [
+      "It is written (Matthew vii. 12): All things . . . whatsoever you would that men should do to you, do you also to them. But no man wishes to buy a thing for more than its worth. Therefore no man should sell a thing to another man for more than its worth. . . . Hence Tully [Cicero, the Roman writer] says: Contracts should be entirely free from double-dealing. . . . Consequently, to sell a thing for more than its worth, or to buy it for less than its worth, is in itself unjust and unlawful."
+     ]
+    }
+   },
+   "questions": [
+    {
+     "id": "G1",
+     "type": "mcq",
+     "skill": "Comparison",
+     "topic": "Midterm guide",
+     "stem": "The system Ibn Khaldun describes is best understood as an example of",
+     "options": [
+      "a hereditary nobility passing land and titles from father to son",
+      "military slavery used to create a loyal ruling class",
+      "merchant guilds gaining control of a government",
+      "a state forcing its entire population to convert to Islam"
+     ],
+     "ans": 1,
+     "exp": "Key: Enslaved outsiders were trained and promoted into a loyal elite.",
+     "why": [
+      "The Mamluks were imported slaves, not heirs to land and titles.",
+      "",
+      "The passage is about soldiers, not merchants.",
+      "It describes training an elite, not converting a whole population."
+     ],
+     "src": "G1"
+    },
+    {
+     "id": "G2",
+     "type": "mcq",
+     "skill": "Sourcing",
+     "topic": "Midterm guide",
+     "stem": "Ibn Khaldun's claim that God sent the Mamluks to \"rescue\" Islam most likely reflects his purpose to",
+     "options": [
+      "show that rulers of slave origin could still be legitimate Muslim leaders",
+      "warn readers that foreign soldiers would eventually betray Egypt",
+      "record Mamluk training methods for other states to copy",
+      "criticize Arab rulers for depending on Turkish soldiers"
+     ],
+     "ans": 0,
+     "exp": "Key: Calling the Mamluks God's defenders makes their rule look legitimate.",
+     "why": [
+      "",
+      "He praises them as devoted defenders, not traitors.",
+      "The training details support his praise; copying isn't his point.",
+      "He treats their arrival as God's grace, not a mistake."
+     ],
+     "src": "G1"
+    },
+    {
+     "id": "G3",
+     "type": "mcq",
+     "skill": "Context",
+     "topic": "Midterm guide",
+     "stem": "Which of the following best explains why Egypt needed \"devoted defenders\" in the mid-1200s?",
+     "options": [
+      "Portuguese fleets were attacking Muslim ports in the Red Sea.",
+      "The Ottoman Empire was preparing to invade Egypt.",
+      "Mongol armies were advancing into Southwest Asia and had destroyed Baghdad.",
+      "Crusaders had permanently taken control of North Africa."
+     ],
+     "ans": 2,
+     "exp": "Key: The Mongols sacked Baghdad in 1258. The Mamluks stopped them at Ain Jalut in 1260.",
+     "why": [
+      "The Portuguese reached the Indian Ocean only around 1500.",
+      "The Ottomans took Egypt in 1517, much later.",
+      "",
+      "Crusaders never held North Africa permanently."
+     ],
+     "src": "G1"
+    },
+    {
+     "id": "G4",
+     "type": "mcq",
+     "skill": "Claim in a source",
+     "topic": "Midterm guide",
+     "stem": "Yun Hoe's main argument against Buddhism is that",
+     "options": [
+      "it is a foreign religion that came to Korea from India",
+      "Buddhist monks do not contribute to the economy and make the kingdom poorer",
+      "Buddhist teachings contradict the Confucian classics",
+      "Buddhist monasteries are plotting to overthrow the king"
+     ],
+     "ans": 1,
+     "exp": "Key: He says monks \"sit around and eat\" and make people poor.",
+     "why": [
+      "He never mentions where Buddhism came from.",
+      "",
+      "He argues about profit and poverty, not doctrine.",
+      "He calls them a threat to wealth, not a plot."
+     ],
+     "src": "G2"
+    },
+    {
+     "id": "G5",
+     "type": "mcq",
+     "skill": "Context",
+     "topic": "Midterm guide",
+     "stem": "The document is best understood in the context of which development?",
+     "options": [
+      "Mongol rulers forcing Korea to adopt Tibetan Buddhism",
+      "Japanese armies occupying the Korean peninsula",
+      "Muslim merchants spreading Islam into East Asia",
+      "Joseon rulers making Neo-Confucianism the official ideology of the state"
+     ],
+     "ans": 3,
+     "exp": "Key: The early Joseon kings built their state on Neo-Confucianism.",
+     "why": [
+      "By 1424 Mongol rule was over, and he's attacking Buddhism.",
+      "No occupation is described.",
+      "Islam isn't mentioned.",
+      ""
+     ],
+     "src": "G2"
+    },
+    {
+     "id": "G6",
+     "type": "mcq",
+     "skill": "Comparison",
+     "topic": "Midterm guide",
+     "stem": "The role Yun Hoe plays as a Confucian adviser to the king is most similar to",
+     "options": [
+      "Chinese scholar-officials who earned government posts through the civil service exam",
+      "European knights who served lords in exchange for land",
+      "Aztec nobles who collected tribute from conquered city-states",
+      "Mali's rulers who controlled the trans-Saharan gold trade"
+     ],
+     "ans": 0,
+     "exp": "Key: Both are Confucian scholars serving the ruler.",
+     "why": [
+      "",
+      "Knights served with arms, not learning.",
+      "Tribute collectors aren't scholar-advisers.",
+      "Rulers aren't advisers."
+     ],
+     "src": "G2"
+    },
+    {
+     "id": "G7",
+     "type": "mcq",
+     "skill": "Claim in a source",
+     "topic": "Midterm guide",
+     "stem": "Which of the following best states Aquinas's argument?",
+     "options": [
+      "Merchants may charge whatever buyers are willing to pay.",
+      "Kings should set the price of every good sold in their markets.",
+      "Charging more than a good is worth is morally wrong.",
+      "Christians should not take part in trade at all."
+     ],
+     "ans": 2,
+     "exp": "Key: Selling above a thing's worth is \"unjust and unlawful.\"",
+     "why": [
+      "That's the opposite of his argument.",
+      "He talks about fairness, not kings setting prices.",
+      "",
+      "He accepts trade; he wants it fair."
+     ],
+     "src": "G3"
+    },
+    {
+     "id": "G8",
+     "type": "mcq",
+     "skill": "Context",
+     "topic": "Midterm guide",
+     "stem": "The concerns in the passage are best understood in the context of",
+     "options": [
+      "the Protestant Reformation splitting the Catholic Church",
+      "European colonies shipping silver back from the Americas",
+      "the collapse of trade in Europe after the fall of Rome",
+      "the growth of towns, trade, and a merchant class in Europe"
+     ],
+     "ans": 3,
+     "exp": "Key: Growing trade in the High Middle Ages raised questions about fair prices.",
+     "why": [
+      "The Reformation began in 1517, centuries later.",
+      "That came after 1492.",
+      "In 1273 trade was growing, not collapsing.",
+      ""
+     ],
+     "src": "G3"
+    },
+    {
+     "id": "G9",
+     "type": "mcq",
+     "skill": "Comparison",
+     "topic": "Midterm guide",
+     "stem": "Aquinas's use of both the Bible and a Roman writer is most typical of",
+     "options": [
+      "humanist writers rejecting religion in favor of classical learning",
+      "Scholastic thinkers combining Christian faith with classical reasoning",
+      "monks withdrawing from the world to focus on prayer",
+      "popes claiming authority over kings and emperors"
+     ],
+     "ans": 1,
+     "exp": "Key: Scholasticism mixed faith with classical reasoning.",
+     "why": [
+      "He uses the Bible; he doesn't reject religion.",
+      "",
+      "He writes about buying and selling in the world.",
+      "Nothing about popes and kings."
+     ],
+     "src": "G3"
+    }
+   ]
+  },
+  {
    "name": "MCQ Set A",
    "mode": "practice",
    "tips": [
@@ -985,6 +1220,191 @@
       "That is China.",
       "",
       "Wrong continent."
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Midterm guide short answers",
+   "mode": "practice",
+   "tips": [
+    "These are the three short-answer practice questions from your teacher's midterm study guide. On the midterm you get two SAQs: one with a primary source and one with no source, like these.",
+    "Short answers are graded 2 points per part. Answer in complete sentences and use a specific historical example in every part.",
+    "Use TEA for every part: Topic sentence (answer directly), Evidence (a specific person, place, term or date), Analysis (\"because,\" \"which led to,\" \"this allowed\").",
+    "About 15 minutes per SAQ."
+   ],
+   "questions": [
+    {
+     "id": "GSAQ1",
+     "type": "saq",
+     "kind": "guide",
+     "lead": "Answer parts A, B, and C. (Midterm study guide, short answer practice 1.)",
+     "parts": [
+      {
+       "k": "A",
+       "prompt": "Identify ONE way rulers in Afro-Eurasia used religion to strengthen their power in the period circa 1200-1450.",
+       "skill": "Identifying",
+       "model": "Mansa Musa of Mali used Islam to strengthen his power. His famous pilgrimage to Mecca showed his wealth and tied Mali to the wider Muslim world, which raised his standing with Muslim merchants and scholars.",
+       "tea": [
+        "Mansa Musa of Mali used Islam to strengthen his power.",
+        "Mansa Musa of Mali used Islam to strengthen his power.",
+        "His famous pilgrimage to Mecca showed his wealth and tied Mali to the wider Muslim world, which raised his standing with Muslim merchants and scholars."
+       ],
+       "earns": "You name a specific ruler or state and the religion it used.",
+       "weak": "\"Rulers used religion.\" Name the ruler and the religion.",
+       "check": [
+        [
+         "islam",
+         "muslim",
+         "christian",
+         "christianity",
+         "confucian",
+         "neo-confucianism",
+         "buddhism",
+         "hindu",
+         "god",
+         "gods",
+         "divine",
+         "caliph"
+        ],
+        [
+         "mansa musa",
+         "mali",
+         "song",
+         "seljuk",
+         "mamluk",
+         "delhi",
+         "aztec",
+         "inca",
+         "maya",
+         "king",
+         "sultan",
+         "emperor",
+         "pope",
+         "ruler"
+        ]
+       ],
+       "checkLabels": [
+        "Names a religion",
+        "Names a specific ruler or state"
+       ]
+      },
+      {
+       "k": "B",
+       "prompt": "Explain ONE way the Song dynasty used Confucianism or the civil service examination system to govern China in the period circa 1200-1450.",
+       "skill": "Explaining",
+       "model": "The Song chose government officials through the civil service exam, a test on Confucian learning. Because officials won their posts by merit instead of birth, they owed their careers to the emperor, which made the bureaucracy loyal and let the Song govern a huge territory.",
+       "tea": [
+        "The Song chose government officials through the civil service exam, a test on Confucian learning.",
+        "The Song chose government officials through the civil service exam, a test on Confucian learning.",
+        "Because officials won their posts by merit instead of birth, they owed their careers to the emperor, which made the bureaucracy loyal and let the Song govern a huge territory."
+       ],
+       "earns": "You name the exam or Confucian learning and explain how it helped the Song govern.",
+       "weak": "\"They had exams.\" Explain how the exam helped them rule.",
+       "check": [
+        [
+         "civil service",
+         "exam",
+         "examination",
+         "confucian",
+         "confucianism",
+         "scholar-officials",
+         "bureaucracy"
+        ],
+        [
+         "because",
+         "as",
+         "sparking",
+         "angered",
+         "drained",
+         "weakened",
+         "divided",
+         "created",
+         "spread",
+         "ended",
+         "so",
+         "so that",
+         "which",
+         "this meant",
+         "this let",
+         "this made",
+         "this gave",
+         "this allowed",
+         "led to",
+         "leading to",
+         "allowed",
+         "let",
+         "made",
+         "helped",
+         "as a result",
+         "therefore",
+         "since",
+         "meaning",
+         "caused",
+         "resulted",
+         "enabled",
+         "by",
+         "through"
+        ]
+       ],
+       "checkLabels": [
+        "Names the exam or Confucian learning",
+        "Explains how or why (because, so, which, led to)"
+       ]
+      },
+      {
+       "k": "C",
+       "prompt": "Explain ONE similarity OR ONE difference in how two states in Africa or the Americas gained or kept power in the period circa 1200-1450.",
+       "skill": "Comparison",
+       "model": "One difference is how the Aztecs and Inca collected from their subjects. The Aztecs made conquered provinces pay tribute in crops, goods and sacrificial victims, while the Inca made subjects give labor under the mita system, such as building roads, so the Inca held their empire together with work and roads instead of tribute.",
+       "tea": [
+        "One difference is how the Aztecs and Inca collected from their subjects.",
+        "One difference is how the Aztecs and Inca collected from their subjects.",
+        "The Aztecs made conquered provinces pay tribute in crops, goods and sacrificial victims, while the Inca made subjects give labor under the mita system, such as building roads, so the Inca held their empire together with work and roads instead of tribute."
+       ],
+       "earns": "You name two states and a specific similarity or difference, and explain it.",
+       "weak": "Describing one state only. Compare two.",
+       "check": [
+        [
+         "aztec",
+         "inca",
+         "mali",
+         "great zimbabwe",
+         "zimbabwe",
+         "maya",
+         "ghana",
+         "ethiopia",
+         "hausa"
+        ],
+        [
+         "tribute",
+         "mita",
+         "labor",
+         "roads",
+         "gold",
+         "trade",
+         "governors",
+         "sacrifice",
+         "walls",
+         "islam"
+        ],
+        [
+         "while",
+         "whereas",
+         "both",
+         "unlike",
+         "instead",
+         "similar",
+         "difference",
+         "but"
+        ]
+       ],
+       "checkLabels": [
+        "Names a state in Africa or the Americas",
+        "Names how it gained or kept power (tribute, labor, trade...)",
+        "Makes a comparison (while, both, unlike)"
+       ]
+      }
      ]
     }
    ]

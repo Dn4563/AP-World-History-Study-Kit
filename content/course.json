@@ -11,18 +11,26 @@
     "time": "8–10 A.M.",
     "extraTime": "Extended time: until 11 A.M. (+50%) or 12 P.M. (+100%)",
     "mins": 120,
-    "mc": 20,
-    "verify": "Date and time: school schedule (History day). Format from David (Dec 4): Units 1–4, 1 LAQ, about 20 multiple choice, 1–2 SAQs; the teacher finalizes it Monday. Unit 4 has topics 4.1–4.2 so far.",
+    "mc": 30,
+    "verify": "Date and time: school schedule (History day). Format: the teacher's AP World Midterm Study Guide Units 1-4 (Drive: AP World History/Midterm 2026): 30 MC, 2 SAQs (one with a primary source, one without), 1 long essay chosen from 2 of the guide's 4 prompts, two hours.",
     "units": [
       "u1",
       "u2",
       "u3",
       "u4"
     ],
-    "format": "about 20 multiple choice, 2 short answers (SAQ) and 1 long essay (LAQ) on Units 1 to 4",
+    "format": "30 multiple choice (sets of 1 to 4 questions about a source), 2 short answers (one with a primary source, one with no source) and 1 long essay: you choose 1 of 2 prompts. Two hours",
     "saq": 2,
-    "laq": 1,
-    "note": "Your teacher confirms the format on Monday, Dec 7. Unit 4 has topics 4.1 and 4.2 so far."
+    "laq": 2,
+    "note": "From your teacher's midterm study guide: about 30 minutes for multiple choice, about 15 minutes per short answer, and about 40 minutes for the essay, including planning. The two essay prompts come from the guide's four; the mock gives you two of them, and you write one.",
+    "saqKinds": [
+      "src",
+      "guide"
+    ],
+    "laqKinds": [
+      "guide",
+      "guide"
+    ]
   },
   "units": [
     {
@@ -59,7 +67,7 @@
       "dir": "unit-04",
       "label": "Unit 4",
       "title": "Transoceanic Interconnections",
-      "blurb": "1450 to 1750, topics 4.1 and 4.2 so far: the borrowed tools that made ocean voyages possible, and why Portugal, Spain, England, France and the Dutch explored (from your 4.1 and 4.2 study sheets). The rest of Unit 4 comes when those sheets are added.",
+      "blurb": "1450 to 1750: the borrowed tools that made ocean voyages possible, why Europe explored, the Columbian Exchange, maritime empires and their labor systems, mercantilism and silver, resistance to state power, changing social hierarchies, and continuity and change (topics 4.1 to 4.8, from your study sheets and TLDR sheets).",
       "learnMix": true,
       "recall": true
     }
