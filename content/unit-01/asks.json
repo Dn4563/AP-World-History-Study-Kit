@@ -839,7 +839,7 @@
    "exp": "Contact between regions spread technology."
   }
  ],
- "Protected peoples": [
+ "Protected peoples (dhimmi)": [
   {
    "q": "A Christian merchant in a Muslim city keeps his church and pays a special tax. This best shows:",
    "right": "Toleration with a cost",
@@ -2265,6 +2265,426 @@
     ]
    ],
    "exp": "Growing trade in the High Middle Ages raised questions about fair prices."
+  }
+ ],
+ "Kamakura shogunate": [
+  {
+   "q": "In 1250 a Japanese emperor performs court rituals while a general based in Kamakura commands the warriors and settles land disputes. What does this show?",
+   "right": "Real power sat with the military",
+   "wrong": [
+    [
+     "Japan had copied China's exam bureaucracy",
+     "Japan's officials were warriors, not exam scholars."
+    ],
+    [
+     "Buddhist monks ran the government",
+     "The shogun was a military leader, not a monk."
+    ],
+    [
+     "The Mongols had conquered Japan",
+     "The Mongol invasions of Japan failed."
+    ]
+   ],
+   "exp": "The shogun ruled; the emperor kept the title and the rituals."
+  }
+ ],
+ "Samurai": [
+  {
+   "q": "Japanese samurai and European knights are most alike in that both:",
+   "right": "Fought for a lord in return for land",
+   "wrong": [
+    [
+     "Were chosen by a written exam on Confucian texts",
+     "That was China's way to choose officials."
+    ],
+    [
+     "Served an elected parliament",
+     "Both served lords, not parliaments."
+    ],
+    [
+     "Were mostly merchants",
+     "Both were warriors, not traders."
+    ]
+   ],
+   "exp": "Both were warrior elites inside a feudal system of service for land."
+  }
+ ],
+ "Goryeo Korea": [
+  {
+   "q": "Which fact best shows that Goryeo Korea was part of China's sphere of influence?",
+   "right": "It paid tribute to China",
+   "wrong": [
+    [
+     "It invented the samurai class",
+     "Samurai were Japanese."
+    ],
+    [
+     "It converted to Islam",
+     "Goryeo was mostly Buddhist."
+    ],
+    [
+     "It refused all Chinese ideas",
+     "It borrowed Buddhism and Chinese government models."
+    ]
+   ],
+   "exp": "Tribute and borrowing are the two signs of China's influence on its neighbors."
+  }
+ ],
+ "Madrasa": [
+  {
+   "q": "A traveler finds schools attached to mosques teaching law and the Quran from Cairo to Delhi. What does this show about Dar al-Islam?",
+   "right": "Shared learning tied a huge region together",
+   "wrong": [
+    [
+     "The Abbasids banned all schools",
+     "Madrasas spread under Muslim rulers."
+    ],
+    [
+     "Only Christian and Jewish students could study there",
+     "Madrasas taught Muslim students."
+    ],
+    [
+     "Learning came only from China",
+     "Madrasas taught Islamic law and sciences."
+    ]
+   ],
+   "exp": "Madrasas carried the same law and learning across many Muslim states."
+  }
+ ],
+ "Ibn Sina": [
+  {
+   "q": "European medical schools used Ibn Sina's Canon of Medicine for centuries. This is best used as evidence that:",
+   "right": "Islamic scholarship shaped European learning",
+   "wrong": [
+    [
+     "Europe had no contact with Dar al-Islam",
+     "The book itself traveled from Dar al-Islam to Europe."
+    ],
+    [
+     "Islam banned the study of medicine",
+     "Ibn Sina was a Muslim physician."
+    ],
+    [
+     "Greek ideas had died out everywhere once Rome fell",
+     "The Canon kept and built on Greek medicine."
+    ]
+   ],
+   "exp": "Ideas moved from Dar al-Islam into Europe, often through al-Andalus."
+  }
+ ],
+ "Hinduism": [
+  {
+   "q": "Why did Hinduism stay the majority faith in India under the Muslim Delhi Sultanate?",
+   "right": "Most people never converted",
+   "wrong": [
+    [
+     "The sultans made Hinduism the state religion",
+     "The sultans were Muslim rulers."
+    ],
+    [
+     "Islam never reached South Asia",
+     "Islam came with the Delhi Sultanate and merchants."
+    ],
+    [
+     "Buddhism replaced both religions",
+     "Buddhism had faded in India by then."
+    ]
+   ],
+   "exp": "Muslim rulers governed a mostly Hindu population; bhakti and Sikhism later grew from that mix."
+  }
+ ],
+ "Vijayanagara Empire": [
+  {
+   "q": "The Vijayanagara Empire best shows which pattern in South Asia, 1200 to 1450?",
+   "right": "Hindu kingdoms resisted Muslim states",
+   "wrong": [
+    [
+     "India united under one Mongol khan from Delhi",
+     "The Mongols never ruled India."
+    ],
+    [
+     "Buddhism grew in southern India",
+     "Vijayanagara was Hindu."
+    ],
+    [
+     "Europeans controlled the coast",
+     "That begins after 1498."
+    ]
+   ],
+   "exp": "South Asia stayed politically divided: Muslim sultanates in the north, Hindu kingdoms in the south."
+  }
+ ],
+ "Theravada Buddhism": [
+  {
+   "q": "A historian compares Buddhism in Burma and Thailand with Buddhism in Japan and Korea. Which difference would she find?",
+   "right": "The south followed Theravada",
+   "wrong": [
+    [
+     "Burma and Thailand were Muslim",
+     "They were mainly Buddhist."
+    ],
+    [
+     "Japan and Korea followed Theravada",
+     "East Asia followed Mahayana schools such as Chan (Zen)."
+    ],
+    [
+     "Neither region had monks",
+     "Monks are central to Theravada."
+    ]
+   ],
+   "exp": "Theravada spread south and east from Sri Lanka; Mahayana went north into East Asia."
+  }
+ ],
+ "Cahokia": [
+  {
+   "q": "Cahokia's large earthen mounds and planned plaza are best used as evidence that Mississippian society:",
+   "right": "Had leaders who could organize labor",
+   "wrong": [
+    [
+     "Traded directly with Europe",
+     "There was no contact with Europe before 1492."
+    ],
+    [
+     "Was ruled by the Aztecs",
+     "The Aztecs were in central Mexico."
+    ],
+    [
+     "Was purely nomadic, moving with herds each season",
+     "Mounds and a city mean settled farming."
+    ]
+   ],
+   "exp": "Big building projects need a hierarchy that can call up many workers."
+  }
+ ],
+ "Chaco Canyon": [
+  {
+   "q": "Chaco Canyon and Cahokia are most alike in that both:",
+   "right": "Built large centers without writing",
+   "wrong": [
+    [
+     "Were conquered by the Inca",
+     "The Inca were in the Andes."
+    ],
+    [
+     "Grew rich from gold and salt",
+     "That was West Africa."
+    ],
+    [
+     "Were founded by Spanish settlers looking for gold",
+     "Both were built centuries before 1492."
+    ]
+   ],
+   "exp": "North American societies built large centers without writing or large empires."
+  }
+ ],
+ "Mesa Verde": [
+  {
+   "q": "The people of Mesa Verde left their cliff homes around 1300. What best explains this?",
+   "right": "A long drought hurt farming",
+   "wrong": [
+    [
+     "Spanish conquistadors drove them out",
+     "The Spanish arrived about 200 years later."
+    ],
+    [
+     "The Black Death reached the Americas",
+     "The plague did not cross the Atlantic then."
+    ],
+    [
+     "The Aztecs demanded tribute",
+     "The Aztecs never ruled the Southwest."
+    ]
+   ],
+   "exp": "Environmental change, not invasion, is the usual explanation."
+  }
+ ],
+ "Lalibela churches": [
+  {
+   "q": "The rock-cut churches at Lalibela are best used as evidence that Ethiopia:",
+   "right": "Kept a strong Christian identity",
+   "wrong": [
+    [
+     "Was converted by Portuguese missionaries",
+     "They were carved centuries before the Portuguese came."
+    ],
+    [
+     "Was part of the Mali Empire",
+     "Mali was in West Africa."
+    ],
+    [
+     "Followed Theravada Buddhism",
+     "Ethiopia was Christian."
+    ]
+   ],
+   "exp": "Ethiopia was a Christian kingdom surrounded by Muslim states."
+  }
+ ],
+ "Hausa kingdoms": [
+  {
+   "q": "The Hausa kingdoms and the Swahili city-states are most alike in that both:",
+   "right": "Grew rich from trade and took up Islam",
+   "wrong": [
+    [
+     "Were united under one emperor",
+     "Both were separate city-states."
+    ],
+    [
+     "Traded mainly with China across the Indian Ocean",
+     "The Hausa traded across the Sahara."
+    ],
+    [
+     "Rejected Islam",
+     "Rulers in both adopted Islam."
+    ]
+   ],
+   "exp": "Trade brought both wealth and Islam to African cities."
+  }
+ ],
+ "Roman Catholic Church": [
+  {
+   "q": "A medieval king needs the pope's approval to stay in power. What does this show about Europe, 1200 to 1450?",
+   "right": "The Church shared power with kings",
+   "wrong": [
+    [
+     "Kings were elected by guilds",
+     "Guilds organized trades, not elections."
+    ],
+    [
+     "Europe had one strong central state",
+     "Power was split among kings, nobles and the Church."
+    ],
+    [
+     "Orthodox patriarchs led the west",
+     "The west followed the pope."
+    ]
+   ],
+   "exp": "In the west, the pope's spiritual power was also political power."
+  }
+ ],
+ "Eastern Orthodox Christianity": [
+  {
+   "q": "Russia's Christianity followed Constantinople, not Rome. This is best explained by:",
+   "right": "Ties to the Byzantine Empire",
+   "wrong": [
+    [
+     "Mongol rulers chose it for Russia",
+     "Russia was Orthodox before the Mongols came."
+    ],
+    [
+     "The Crusades converted Russia",
+     "The Crusades went to the Holy Land."
+    ],
+    [
+     "Martin Luther's ideas",
+     "That is the 1500s and Protestant."
+    ]
+   ],
+   "exp": "Missionaries and trade from Byzantium brought Orthodoxy to Kievan Rus."
+  }
+ ],
+ "Byzantine Empire": [
+  {
+   "q": "The fall of the Byzantine Empire in 1453 is best explained by:",
+   "right": "Ottoman cannons broke its walls",
+   "wrong": [
+    [
+     "A Mongol army took Constantinople",
+     "The Mongols never took the city."
+    ],
+    [
+     "The Crusaders made it Protestant",
+     "Protestantism came after 1517."
+    ],
+    [
+     "It fell to the Delhi Sultanate",
+     "That state was in India."
+    ]
+   ],
+   "exp": "Mehmed II's gunpowder army took Constantinople, ending the empire."
+  }
+ ],
+ "Holy Roman Empire": [
+  {
+   "q": "Compared with England and France, the Holy Roman Empire was:",
+   "right": "More divided among local princes",
+   "wrong": [
+    [
+     "More centralized under its emperor",
+     "Its emperor had less power than the English or French kings."
+    ],
+    [
+     "Ruled by the Abbasids",
+     "It was a Christian state in central Europe."
+    ],
+    [
+     "A Byzantine province",
+     "It was in the west, apart from Byzantium."
+    ]
+   ],
+   "exp": "Europe was decentralized, and the Holy Roman Empire most of all."
+  }
+ ],
+ "Reconquista": [
+  {
+   "q": "The Reconquista and the Crusades are most alike in that both:",
+   "right": "Were Christian wars against Muslim rule",
+   "wrong": [
+    [
+     "Took place in East Asia against Mongol rulers",
+     "Both were around the Mediterranean."
+    ],
+    [
+     "Spread Buddhism",
+     "Both were Christian campaigns."
+    ],
+    [
+     "Ended Spain's monarchy",
+     "The Reconquista strengthened it."
+    ]
+   ],
+   "exp": "Both were Christian holy wars against Muslim states."
+  }
+ ],
+ "Hundred Years' War": [
+  {
+   "q": "What was one long-term effect of the Hundred Years' War?",
+   "right": "Stronger national monarchies",
+   "wrong": [
+    [
+     "The Holy Roman Empire united Europe",
+     "It stayed divided."
+    ],
+    [
+     "Feudal knights grew more important",
+     "New weapons made knights less important."
+    ],
+    [
+     "England conquered all of France",
+     "England lost almost all its lands in France."
+    ]
+   ],
+   "exp": "Kings raised armies and taxes directly, so central power grew."
+  }
+ ],
+ "Guilds": [
+  {
+   "q": "A town's weavers agree on prices and decide who may become a master weaver. What does this describe?",
+   "right": "A guild",
+   "wrong": [
+    [
+     "A manor",
+     "A manor is a rural estate."
+    ],
+    [
+     "A joint-stock company",
+     "Those came after 1600 and sold shares."
+    ],
+    [
+     "A caravanserai",
+     "That is a roadside inn for traders."
+    ]
+   ],
+   "exp": "Guilds controlled their trade in a town."
   }
  ]
 }

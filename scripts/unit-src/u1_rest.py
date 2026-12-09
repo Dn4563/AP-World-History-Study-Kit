@@ -2,7 +2,7 @@
 Built from the same Drive sources as u1_cards.py (Unit 1 Study Guide and Cheat Sheet). Passages are practice passages
 written for the kit and labeled so; SAQ checklists live in scripts/saq-src/checks.py (run apply.py after this).
 Run: python3 scripts/unit-src/u1_rest.py"""
-import json, os, random
+import json, os, sys, random
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "../../content/unit-01")
 LAB = "Practice passage written from your class materials (study guide and cheat sheet); not a real quotation."
@@ -185,6 +185,9 @@ def main():
     except Exception: old = []
     practice["sections"] += [s for s in old if s["name"] not in {x["name"] for x in practice["sections"]}]
     json.dump(practice, open(os.path.join(ROOT, "practice.json"), "w"), indent=1, ensure_ascii=False)
+    sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "cheat-src"))
+    from cheat import CHEAT  # the cheat sheet lives in scripts/cheat-src/cheat.py
+    GUIDE["cheat"] = CHEAT["unit-01"]
     json.dump(GUIDE, open(os.path.join(ROOT, "guide.json"), "w"), indent=1, ensure_ascii=False)
     json.dump([], open(os.path.join(ROOT, "scenarios.json"), "w"))
     open(os.path.join(ROOT, "watch.md"), "w").write("""# Watch out

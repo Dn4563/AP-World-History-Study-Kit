@@ -2938,5 +2938,278 @@
    ],
    "exp": "They fought for Asian and Atlantic trade; the Dutch won much of the East Indies."
   }
+ ],
+ "Portolan charts": [
+  {
+   "q": "Portolan charts helped Portuguese sailors mainly because they:",
+   "right": "Showed coasts and compass directions",
+   "wrong": [
+    [
+     "Measured longitude exactly",
+     "That needed the chronometer, much later."
+    ],
+    [
+     "Mapped the Pacific",
+     "They began in the Mediterranean."
+    ],
+    [
+     "Replaced the magnetic compass on long voyages",
+     "They were used with it."
+    ]
+   ],
+   "exp": "Better maps, the compass and the astrolabe together made long voyages possible."
+  }
+ ],
+ "Henry Hudson": [
+  {
+   "q": "Henry Hudson's 1609 voyage for the Dutch led most directly to:",
+   "right": "Dutch claims in North America",
+   "wrong": [
+    [
+     "Portugal's route around Africa",
+     "That was Dias and da Gama."
+    ],
+    [
+     "The conquest of the Inca",
+     "That was Pizarro."
+    ],
+    [
+     "Spain's Manila trade",
+     "That was in the Pacific."
+    ]
+   ],
+   "exp": "His voyage gave the Dutch a claim to the region that became New Amsterdam."
+  }
+ ],
+ "Conquistadors": [
+  {
+   "q": "Small groups of conquistadors defeated large empires mainly because of:",
+   "right": "Disease and Indigenous allies",
+   "wrong": [
+    [
+     "Larger armies than the Aztecs and Inca put together",
+     "They were badly outnumbered."
+    ],
+    [
+     "Help from the Ming fleet",
+     "China had no part in it."
+    ],
+    [
+     "Better maps of the Americas",
+     "Maps were not the deciding factor."
+    ]
+   ],
+   "exp": "Smallpox, steel and guns, and Native allies against the Aztecs and Inca decided the wars."
+  }
+ ],
+ "Hernán Cortés": [
+  {
+   "q": "Why did peoples such as the Tlaxcalans help Cortés against the Aztecs?",
+   "right": "They resented Aztec tribute",
+   "wrong": [
+    [
+     "They were Christian",
+     "They were not yet Christian."
+    ],
+    [
+     "Spain paid them in silver from Potosí",
+     "Hatred of Aztec rule drove them."
+    ],
+    [
+     "The Inca told them to",
+     "The Inca were far away in the Andes."
+    ]
+   ],
+   "exp": "The Aztec tribute system made enemies, who joined the Spanish."
+  }
+ ],
+ "Francisco Pizarro": [
+  {
+   "q": "Pizarro's small force beat the Inca partly because:",
+   "right": "An Inca civil war split the empire",
+   "wrong": [
+    [
+     "The Inca had no roads",
+     "The Inca had a huge road system."
+    ],
+    [
+     "The Aztecs helped Spain",
+     "The Aztecs were already conquered and far away."
+    ],
+    [
+     "The Inca had already become Christian",
+     "They were not Christian."
+    ]
+   ],
+   "exp": "Disease and a civil war had weakened the Inca before Pizarro came."
+  }
+ ],
+ "Cassava": [
+  {
+   "q": "Cassava becoming a staple in Africa is an example of:",
+   "right": "The Columbian Exchange",
+   "wrong": [
+    [
+     "The Pax Mongolica",
+     "That was Eurasia, 1200 to 1450."
+    ],
+    [
+     "The Bantu migrations",
+     "Those were much earlier."
+    ],
+    [
+     "Champa rice spreading through Africa",
+     "That moved from Vietnam to China."
+    ]
+   ],
+   "exp": "American crops such as cassava and maize fed African populations."
+  }
+ ],
+ "Goa": [
+  {
+   "q": "Portugal's capture of Goa in 1510 shows that its empire in Asia was based on:",
+   "right": "Fortified ports, not big lands",
+   "wrong": [
+    [
+     "Conquering all of India",
+     "The Mughals ruled the interior."
+    ],
+    [
+     "Plantations worked by serfs across the Deccan",
+     "That isn't how Portugal ruled in Asia."
+    ],
+    [
+     "Converting the Ming",
+     "Goa is in India."
+    ]
+   ],
+   "exp": "Portugal held ports and sea lanes, not large territories."
+  }
+ ],
+ "Macau": [
+  {
+   "q": "The Ming letting Portugal trade only at Macau best shows that:",
+   "right": "China controlled trade on its terms",
+   "wrong": [
+    [
+     "Portugal had conquered China",
+     "China was far stronger."
+    ],
+    [
+     "China banned all foreign trade along its coast",
+     "It allowed trade, but only in one place."
+    ],
+    [
+     "The Dutch ruled Macau",
+     "It was Portuguese."
+    ]
+   ],
+   "exp": "Asian states still set the rules for Europeans."
+  }
+ ],
+ "Cartaz system": [
+  {
+   "q": "The cartaz system shows that Portugal tried to profit in the Indian Ocean mainly by:",
+   "right": "Taxing trade with naval force",
+   "wrong": [
+    [
+     "Selling better goods",
+     "Europe had little that Asia wanted."
+    ],
+    [
+     "Ending Asian trade",
+     "Asian merchants kept trading, with passes."
+    ],
+    [
+     "Building sugar plantations in India and Ceylon",
+     "Portugal held ports, not plantations, there."
+    ]
+   ],
+   "exp": "Portugal used warships to tax a trade it could not control."
+  }
+ ],
+ "Manila galleons": [
+  {
+   "q": "The Manila galleons are best used as evidence that by 1600:",
+   "right": "Trade had become global",
+   "wrong": [
+    [
+     "China had stopped buying silver",
+     "China's demand for silver drove this trade."
+    ],
+    [
+     "Spain traded only in the Atlantic",
+     "The galleons crossed the Pacific."
+    ],
+    [
+     "The Silk Roads had ended",
+     "Overland trade continued."
+    ]
+   ],
+   "exp": "American silver bought Chinese goods, linking the Americas, Asia and Europe."
+  }
+ ],
+ "Dahomey": [
+  {
+   "q": "Dahomey's rise is best explained by:",
+   "right": "Trading captives to Europeans for guns",
+   "wrong": [
+    [
+     "Gold and salt sold north to a rising Mali Empire",
+     "Mali had declined by then."
+    ],
+    [
+     "Spanish conquest",
+     "Dahomey stayed independent."
+    ],
+    [
+     "Mughal trade",
+     "That was in India."
+    ]
+   ],
+   "exp": "Some African states grew stronger by joining the Atlantic slave trade."
+  }
+ ],
+ "Christian missionaries": [
+  {
+   "q": "Why did missionaries convert far fewer people in Japan and China than in the Americas?",
+   "right": "Asian states stayed strong and limited them",
+   "wrong": [
+    [
+     "Asia had no religions",
+     "Asia had Buddhism, Confucianism, Shinto and more."
+    ],
+    [
+     "Missionaries never went to Asia, only to the Americas",
+     "Jesuits worked in both."
+    ],
+    [
+     "Spain ruled Japan",
+     "Spain never ruled Japan."
+    ]
+   ],
+   "exp": "Where states stayed strong (Japan, China), they could limit or ban missionaries."
+  }
+ ],
+ "Spanish missions": [
+  {
+   "q": "Spanish missions in the Americas combined religious conversion with:",
+   "right": "Forced Native labor",
+   "wrong": [
+    [
+     "Free elections",
+     "Natives had no say in how they were run."
+    ],
+    [
+     "Trade with the Ming",
+     "Missions were local."
+    ],
+    [
+     "Protestant teaching and Bible reading in Native languages",
+     "They were Catholic."
+    ]
+   ],
+   "exp": "Missions spread Catholicism and also put Native people to work, which fed revolts like the Pueblo Revolt."
+  }
  ]
 }

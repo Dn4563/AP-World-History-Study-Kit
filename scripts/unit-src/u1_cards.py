@@ -176,7 +176,7 @@ DECKS = [
     ("Muslim lands learning paper making from China best illustrates:", "Diffusion of technology through contact",
      [("Isolation of the Muslim world from China", "It shows contact, not isolation."), ("Feudal obligations", "Not related."), ("The tributary system", "Not how it spread.")],
      "Contact between regions spread technology.")),
-   ("Protected peoples", "Jews, Christians and Zoroastrians under Muslim rule who could keep their faith by paying a tax rather than converting.", "Pay the tax, keep the faith.",
+   ("Protected peoples (dhimmi)", "Jews, Christians and Zoroastrians under Muslim rule who could keep their faith by paying a tax (the jizya) rather than converting.", "Pay the tax, keep the faith.",
     ("A Christian merchant in a Muslim city keeps his church and pays a special tax. This best shows:", "Toleration with a cost",
      [("Forced conversion to Islam", "He keeps his faith."), ("The caste system", "That is Hindu India."), ("Feudal service", "He pays a tax, not service.")],
      "Protected peoples paid a tax and kept their religion.")),

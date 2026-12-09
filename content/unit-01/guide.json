@@ -160,63 +160,135 @@
  ],
  "cheat": [
   {
-   "title": "Unit 1 in one sentence",
+   "title": "Big ideas (your top 3 takeaways)",
    "kind": "list",
    "items": [
-    "Between about 1200 and 1450, states in every region used religion, trade and new ways of governing to hold power: Song China's bureaucracy, Muslim learning and tolerance, Hindu and Buddhist kingdoms, American theocracies, African trading kingdoms and European feudalism."
+    "States kept power by using traditions people already followed: religion, Confucian values and bureaucracies.",
+    "The Islamic world split politically after the Abbasids declined, but Islam kept spreading through new Turkic-led states.",
+    "Controlling trade made states rich and powerful (Mali with gold, Song China with its commercial economy)."
    ]
   },
   {
-   "title": "Ways states kept power",
-   "kind": "list",
-   "items": [
-    "Song: exams and a trained bureaucracy.",
-    "Aztec: tribute. Inca: mita labor and roads.",
-    "Maya kings and European monarchs: claims to divine backing.",
-    "Europe and Japan: feudal lords and land."
-   ]
-  },
-  {
-   "title": "Religion and region",
+   "title": "Your review questions",
    "kind": "table",
    "rows": [
     [
-     "Region",
-     "Main beliefs"
+     "Question",
+     "Your answer"
     ],
     [
-     "China",
-     "Neo-Confucianism, Buddhism, Daoism"
+     "How did Song China control a huge empire?",
+     "A large bureaucracy of officials who passed the civil service exam; Neo-Confucianism taught loyalty to the emperor and respect for hierarchy."
     ],
     [
-     "Japan",
-     "Shinto, Buddhism"
+     "What happened to the Abbasids, and who rose after?",
+     "Regional rulers broke away and the Seljuk Turks held real power; the Mongols sacked Baghdad in 1258. Mamluks (Egypt) and the Delhi Sultanate (India) rose, mostly under Turkic military rulers."
     ],
     [
-     "South Asia",
-     "Hinduism, Buddhism, Islam"
+     "Two African states; how one got rich",
+     "Mali and Great Zimbabwe. Mali taxed the trans-Saharan gold-salt trade; Mansa Musa's 1324 hajj caused inflation in Cairo, and he made Timbuktu a center of learning."
     ],
     [
-     "Southeast Asia",
-     "Hinduism, Buddhism, later Islam"
+     "How did the Aztecs and Inca control conquered people?",
+     "Aztecs: local rulers stayed but paid tribute (food, cloth, captives), kept in line by fear of the army. Inca: mit'a labor, roads, Quechua as a common language, relocating whole populations."
     ],
     [
-     "Africa",
-     "Animism, Islam, Christianity"
-    ],
-    [
-     "Europe",
-     "Catholic West, Orthodox East"
+     "How did religion keep rulers in power? (Song China)",
+     "The Mandate of Heaven said the emperor ruled with heaven's approval; Neo-Confucianism made disobeying him a moral failure, not just a crime."
     ]
    ]
   },
   {
-   "title": "Easy to mix up",
+   "title": "Must-know terms",
    "kind": "list",
    "items": [
-    "Tribute (Aztec: goods) vs. mita (Inca: labor).",
-    "Srivijaya and Majapahit (sea) vs. Khmer (land).",
-    "Delhi Sultanate (Muslim, north India) vs. Chola and Vijayanagara (south, more stable)."
+    "Neo-Confucianism: Confucian ethics plus Buddhist and Daoist ideas; backed hierarchy and loyalty.",
+    "Civil service exam: test on Confucian texts that chose Song officials by merit.",
+    "Champa rice: fast-ripening rice from Vietnam; more harvests, more people.",
+    "Tributary system: neighbors sent gifts to China and got trade and recognition.",
+    "Seljuk Turks: Turkic rulers who held real power while Abbasid caliphs reigned.",
+    "Dhimmi: protected Jews and Christians who kept their faith by paying the jizya.",
+    "Bhakti movement: Hindu devotion to one god; open to all castes and women.",
+    "Mit'a: Inca labor tax; every community sent workers for state projects.",
+    "Tribute (Aztec): goods and captives that conquered city-states paid.",
+    "Feudalism: lords gave land to vassals in return for military service.",
+    "Manorialism: serfs worked a lord's estate in return for protection."
+   ]
+  },
+  {
+   "title": "Comparisons",
+   "kind": "table",
+   "rows": [
+    [
+     "This",
+     "vs. this"
+    ],
+    [
+     "Aztec tribute: conquered peoples paid goods and captives",
+     "Inca mit'a: conquered peoples paid in labor"
+    ],
+    [
+     "Srivijaya and Majapahit: sea-based, control of straits",
+     "Khmer: land-based, irrigation and Angkor Wat"
+    ],
+    [
+     "Delhi Sultanate: Muslim rulers over a Hindu majority, north India",
+     "Vijayanagara: Hindu empire that held the south"
+    ],
+    [
+     "Feudal Europe: lords, knights, serfs, weak kings",
+     "Feudal Japan: shogun, daimyo, samurai, figurehead emperor"
+    ],
+    [
+     "Catholic West: pope, Latin, Holy Roman Empire",
+     "Orthodox East: patriarchs, Byzantine Empire, Russia"
+    ]
+   ]
+  },
+  {
+   "title": "Cause and effect",
+   "kind": "list",
+   "items": [
+    "Champa rice + new tools → more food → Song population and cities grow → commercial economy.",
+    "Abbasid weakness → Seljuks rule in its name → 1258 Mongol sack of Baghdad → Mamluk and Delhi Sultanates.",
+    "Mali taxes gold and salt → wealth → Mansa Musa's 1324 hajj → Cairo inflation, Timbuktu scholars.",
+    "Aztec tribute demands → resentful subject peoples (who later join the Spanish, Unit 4).",
+    "Translation of Greek texts in the House of Wisdom → Ibn Sina, Aquinas and scholasticism in Europe."
+   ]
+  },
+  {
+   "title": "Key-term list by topic (your teacher's)",
+   "kind": "list",
+   "items": [
+    "East Asia: Song dynasty, Neo-Confucianism, filial piety, civil service exam, scholar-officials, bureaucracy, Champa rice, Grand Canal, paper money, porcelain, foot binding, tributary system, Chan (Zen) Buddhism, Goryeo Korea, Kamakura shogunate, samurai.",
+    "Dar al-Islam: Abbasid Caliphate, Seljuk Turks, Mamluk Sultanate, Delhi Sultanate, Sunni and Shia, sharia, Sufism, madrasa, House of Wisdom, Ibn Sina, al-Andalus, translation of Greek texts, jizya, dhimmi.",
+    "South and Southeast Asia: Hinduism, bhakti movement, Rajput kingdoms, Vijayanagara Empire, Srivijaya, Majapahit, Khmer Empire, Angkor Wat, Theravada Buddhism.",
+    "Americas: Aztec (Mexica) Empire, Tenochtitlan, tribute system, human sacrifice, Inca Empire, mit'a, quipu, Inca road system, Maya city-states, Cahokia, Mississippian culture, Chaco Canyon, Mesa Verde.",
+    "Africa: Mali Empire, Mansa Musa, Timbuktu, Great Zimbabwe, Swahili city-states, Kilwa, Ethiopia (Solomonic dynasty), Lalibela churches, Hausa kingdoms, griots.",
+    "Europe: feudalism, manorialism, serfs, Roman Catholic Church, Crusades, Byzantine Empire, Eastern Orthodox Christianity, Holy Roman Empire, Magna Carta, Reconquista, Hundred Years' War, guilds, scholasticism, Thomas Aquinas."
+   ]
+  },
+  {
+   "title": "Common traps",
+   "kind": "list",
+   "items": [
+    "Tribute is goods (Aztec); mit'a is labor (Inca). Don't swap them.",
+    "The caliph still existed under the Seljuks, but only as a figurehead.",
+    "Arabic numerals began in India; Muslim traders carried them west.",
+    "European kings grew stronger in this period, but true absolutism is Unit 3.",
+    "Srivijaya and Majapahit: call both Hindu-Buddhist sea kingdoms (your sheets disagree on which was which)."
+   ]
+  },
+  {
+   "title": "From your Unit 1 test (83%)",
+   "kind": "list",
+   "items": [
+    "Score: multiple choice 9 of 13, both short answers 3 of 3. The 4 missed MC aren't marked on the scan, so review the source skills below.",
+    "Teacher's note on SAQ 1B: name a specific example (Champa rice), not just \"more food.\"",
+    "Use the history word: \"population growth,\" not \"more kids.\" Your teacher wants more academic language.",
+    "Points you earned: Srivijaya taxing ships in the straits (a clear economic effect), the caste system, religion making rulers holy.",
+    "MC on that test asked: what a source claims in one paragraph, which detail supports the author, and what an example is best used as evidence of.",
+    "Timing on the unit test: about 13 minutes per SAQ (1 to plan, 12 to write); label A, B, C; no thesis needed."
    ]
   }
  ]

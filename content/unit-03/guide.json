@@ -328,53 +328,120 @@
  ],
  "cheat": [
   {
-   "title": "The five-empire memory trick",
+   "title": "Big ideas (your top 3 takeaways)",
    "kind": "list",
    "items": [
-    "Only Quietly Students Must Study = Ottoman, Qing, Safavid, Mughal, Songhai.",
-    "Plus Russia (AMSCO counts it as a gunpowder empire)."
+    "Gunpowder weapons allowed land-based empires to expand and stay centralized.",
+    "Rulers used religion and monumental architecture to make their power look legitimate.",
+    "How an empire treated religious minorities often decided how stable it was."
    ]
   },
   {
-   "title": "Contextualization sentence",
-   "kind": "list",
-   "items": [
-    "\"The collapse of the Mongol Empire left a power vacuum across Asia, and new empires used gunpowder weapons to fill it.\""
-   ]
-  },
-  {
-   "title": "Sunni or Shi'a?",
+   "title": "Your review questions",
    "kind": "table",
    "rows": [
     [
-     "Ottoman",
-     "Safavid",
-     "Mughal"
+     "Question",
+     "Your answer"
     ],
     [
-     "Sunni",
-     "Shi'a",
-     "Sunni (rulers)"
+     "Three Islamic gunpowder empires and a ruler each",
+     "Ottoman: Suleiman the Magnificent. Safavid: Shah Abbas I. Mughal: Akbar."
+    ],
+    [
+     "How did rulers legitimize power?",
+     "Religion: Ottoman sultans claimed caliph, Safavids made Shia Islam the state faith, Louis XIV claimed divine right. Buildings: Taj Mahal, Hagia Sophia made a mosque, Versailles (nobles kept close)."
+    ],
+    [
+     "How did they tax and govern?",
+     "Ottomans: tax farmers paid up front, then collected; devshirme trained Christian boys as officials and Janissaries. Mughals: zamindars collected from peasants."
+    ],
+    [
+     "Compare treatment of religious minorities",
+     "Ottomans: millet system, Christians and Jews ran their own communities if they paid the jizya. Safavids: forced Sunnis to convert. Akbar dropped the jizya; Aurangzeb brought it back."
+    ],
+    [
+     "Other big changes: Europe, China, Russia",
+     "Luther's 95 Theses (1517) and the Counter-Reformation; the Manchus founded the Qing in 1644; Russia expanded into Siberia and Peter the Great westernized it."
     ]
    ]
   },
   {
-   "title": "Three battles to know",
+   "title": "Must-know terms",
    "kind": "list",
    "items": [
-    "1514 Chaldiran: Ottoman guns beat Safavid cavalry (Sunni vs. Shi'a).",
-    "1526 Panipat: Babur's carts, cannons and matchlocks found the Mughal Empire.",
-    "1591 Tondibi: Moroccan muskets beat Songhai and take the gold routes."
+    "Gunpowder empires: states that grew by using cannons and muskets.",
+    "Devshirme: Ottoman levy of Christian boys trained as soldiers and officials.",
+    "Janissaries: the Ottoman sultan's elite slave-soldier infantry.",
+    "Millet system: religious communities ran their own affairs under the Ottomans.",
+    "Tax farming: private collectors paid the state, then kept what they collected.",
+    "Zamindars: Mughal landowners who collected taxes for the emperor.",
+    "Divine right: claim that a king's power came straight from God.",
+    "Absolutism: a monarch rules with no limit from nobles or parliament.",
+    "Counter-Reformation: Catholic reforms and response to Protestants (Trent, Jesuits).",
+    "Din-i Ilahi: Akbar's blend of faiths, meant to unite his court.",
+    "Queue: hairstyle the Qing forced on Han men as a sign of loyalty."
    ]
   },
   {
-   "title": "SAQ checklist (TEA)",
+   "title": "Comparisons",
+   "kind": "table",
+   "rows": [
+    [
+     "This",
+     "vs. this"
+    ],
+    [
+     "Ottomans: Sunni, millet system, tolerant if the jizya was paid",
+     "Safavids: Shia state religion, forced conversion of Sunnis"
+    ],
+    [
+     "Akbar: ended the jizya, Hindus in government, Din-i Ilahi",
+     "Aurangzeb: brought back the jizya, persecuted Hindus, revolts"
+    ],
+    [
+     "Ottoman devshirme: officials owe everything to the sultan",
+     "Mughal zamindars: local landowners collect taxes"
+    ],
+    [
+     "Louis XIV: divine right, Versailles",
+     "Qing emperors: Mandate of Heaven, Forbidden City"
+    ],
+    [
+     "Protestants: faith alone, Bible, no pope",
+     "Catholic Reformation: Council of Trent, Jesuits"
+    ]
+   ]
+  },
+  {
+   "title": "Cause and effect",
    "kind": "list",
    "items": [
-    "T: answer the question in its own words.",
-    "E: one specific name, place, term or date.",
-    "A: explain how it proves your point (\"which led to,\" \"because\").",
-    "Stay inside 1450–1750."
+    "Mongol collapse → power vacuum → gunpowder empires fill it.",
+    "Cannons → 1453 fall of Constantinople → Ottomans control east-west trade.",
+    "1514 Chaldiran: Ottoman guns beat Safavid cavalry → lasting Sunni-Shia rivalry.",
+    "Indulgences and simony → Luther's 95 Theses (1517) → Protestant Reformation → wars, then Peace of Westphalia (1648).",
+    "Aurangzeb's harsh religious policy → Hindu and Sikh revolts → weaker Mughal Empire."
+   ]
+  },
+  {
+   "title": "Key-term list by topic (your teacher's)",
+   "kind": "list",
+   "items": [
+    "Expansion: gunpowder empires, Ottoman Empire, Mehmed II, fall of Constantinople (1453), Suleiman, Janissaries, Safavid Empire, Shah Ismail I, Shah Abbas I, Chaldiran (1514), Mughal Empire, Babur, Akbar, Shah Jahan, Aurangzeb, Qing (Manchus), Kangxi, Russia, Ivan IV, Peter the Great, Songhai, Tokugawa shogunate.",
+    "Administration: bureaucracy, devshirme, zamindars, tax farming, millet system, divine right, absolutism, Louis XIV, Versailles, monumental architecture, Taj Mahal, Sinan, Suleymaniye Mosque, Hagia Sophia, Forbidden City, queue.",
+    "Belief systems: Protestant Reformation, Martin Luther, 95 Theses (1517), Counter-Reformation, Council of Trent, Jesuits, Sunni-Shia conflict (Ottomans vs. Safavids), Sikhism, Din-i Ilahi, jizya."
+   ]
+  },
+  {
+   "title": "Common traps",
+   "kind": "list",
+   "items": [
+    "Mughal rulers were Sunni Muslims ruling a Hindu majority, not a Muslim majority.",
+    "Safavids were Shia; Ottomans Sunni. That split is why they fought.",
+    "Tax farming and zamindars both used middlemen; the devshirme did not.",
+    "Akbar was tolerant, Aurangzeb was not: same empire, opposite policies.",
+    "Answer SAQs with TEA: answer, specific evidence, explain how it proves the point."
    ]
   }
  ],

@@ -303,3 +303,16 @@
 | Centers of learning | Trade cities such as Canton, Samarkand, Timbuktu, Cairo, and Venice became educational centers. | Trade cities study too. |
 | Environmental processes | Plague outbreaks and environmental strain (deforestation, overgrazing) accompanied growth. | Growth has costs. |
 
+# Deck 8: Key terms from the midterm list
+
+> Your teacher's Units 1-4 key-term list names these, and the kit had no card for them. For each one, know what it is and why it matters: a term only earns points when you use it as evidence.
+
+## Mongols and Africa
+
+> Key-list terms on the Mongols' reach and West African learning.
+
+| Term | Definition | Hook |
+|---|---|---|
+| Mongol invasions of Japan | Kublai Khan sent fleets against Japan in 1274 and 1281; storms (the 'divine wind,' kamikaze) and samurai defenses turned both back. | Two fleets, two storms. |
+| Persian astronomy | Under Mongol rule, Persian and Islamic astronomers and instruments came to Yuan China, where they helped improve the calendar. | Stars moved east. |
+| Sankore | A mosque and center of learning in Timbuktu that drew Muslim scholars and gathered large collections of manuscripts. | Timbuktu's university. |

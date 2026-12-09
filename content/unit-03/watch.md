@@ -16,3 +16,4 @@ Notes where your study guide, cheat sheets, slides and textbook disagree or are 
 - (deck 2) Unit 3 is about LAND-based empires. Sea empires (Portugal, Spain in the Americas) are Unit 4. Your 3.1 organizer says Europeans built ocean empires "in the same years."
 - (deck 5) Peace of Augsburg (1555): ruler chooses Catholic or Lutheran. Peace of Westphalia (1648): Calvinism added as a third choice.
 - (deck 5) Luther = indulgences, faith alone (1517). Calvin = predestination, Geneva, Huguenots and Puritans. Henry VIII = Anglican Church, over an annulment.
+- (deck 8) These cards fill gaps against your teacher's Units 1-4 key-term list. The terms are hers; the facts on them are standard textbook facts that are not in your class sheets. VERIFY against your notes.

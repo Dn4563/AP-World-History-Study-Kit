@@ -5878,5 +5878,110 @@
    ],
    "exp": "Newton combined Galileo's and Kepler's laws of motion."
   }
+ ],
+ "Shah Jahan": [
+  {
+   "q": "Shah Jahan spent huge sums on the Taj Mahal. Historians use this mainly to show that Mughal rulers:",
+   "right": "Used buildings to show their power",
+   "wrong": [
+    [
+     "Were running out of money",
+     "They could pay for huge projects."
+    ],
+    [
+     "Followed Christian traditions of church building",
+     "The Taj is an Islamic tomb."
+    ],
+    [
+     "Ruled from Istanbul",
+     "The Mughals ruled India."
+    ]
+   ],
+   "exp": "Monumental buildings displayed wealth and legitimacy."
+  }
+ ],
+ "Sinan": [
+  {
+   "q": "Sinan's mosques for Suleiman are best used as evidence that Ottoman rulers:",
+   "right": "Built monuments to show power",
+   "wrong": [
+    [
+     "Banned public buildings",
+     "They paid for many."
+    ],
+    [
+     "Were Shi'a Muslims",
+     "The Ottomans were Sunni."
+    ],
+    [
+     "Copied the palace of Versailles in France",
+     "Versailles came later and in France."
+    ]
+   ],
+   "exp": "Like the Taj Mahal and Versailles, his mosques displayed the ruler's power."
+  }
+ ],
+ "Forbidden City": [
+  {
+   "q": "The Qing kept ruling from the Ming's Forbidden City. This best shows that the Qing:",
+   "right": "Took on Chinese symbols of rule",
+   "wrong": [
+    [
+     "Rejected Chinese traditions and Confucian officials",
+     "They kept Chinese ways to look legitimate."
+    ],
+    [
+     "Were a Mongol khanate",
+     "The Qing were Manchus."
+    ],
+    [
+     "Moved the capital to Edo",
+     "Edo was Japan's capital."
+    ]
+   ],
+   "exp": "Ruling from the same palace helped Manchu emperors look like rightful Chinese rulers."
+  }
+ ],
+ "Monumental architecture": [
+  {
+   "q": "Louis XIV's Versailles and Shah Jahan's Taj Mahal are most alike in that both:",
+   "right": "Displayed the ruler's power",
+   "wrong": [
+    [
+     "Were built as forts against cannons",
+     "Neither was built for defense."
+    ],
+    [
+     "Were paid for by joint-stock companies",
+     "Rulers paid for them."
+    ],
+    [
+     "Were churches",
+     "One was a palace, one a tomb."
+    ]
+   ],
+   "exp": "Rulers used grand buildings to show legitimacy."
+  }
+ ],
+ "Tokugawa shogunate": [
+  {
+   "q": "The Tokugawa shogunate's rise in 1603 changed Japan by:",
+   "right": "Ending the warring states",
+   "wrong": [
+    [
+     "Making the emperor the real ruler",
+     "The shogun still held the power."
+    ],
+    [
+     "Opening Japan to all foreigners",
+     "It later closed Japan."
+    ],
+    [
+     "Making Japan a Mongol khanate",
+     "The Mongols never ruled Japan."
+    ]
+   ],
+   "exp": "Tokugawa rule brought a strong central government after a century of war."
+  }
  ]
 }

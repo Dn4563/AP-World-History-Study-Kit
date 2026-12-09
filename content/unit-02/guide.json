@@ -1,241 +1,241 @@
 {
-  "flows": [
-    {
-      "id": "FC1",
-      "title": "The Unit 2 pattern",
-      "deck": 7,
-      "steps": [
-        "Innovation (credit, caravanserai, compass, saddles)",
-        "More trade",
-        "Bigger cities and states",
-        "Cultural and environmental effects (religion, technology, crops, disease)"
-      ]
-    },
-    {
-      "id": "FC2",
-      "title": "Mongol story",
-      "deck": 2,
-      "steps": [
-        "1206: Temujin elected Genghis Khan",
-        "1210–1227: conquers Jin, Kara Khitai, Khwarazm",
-        "1236–1240: Golden Horde takes Russia, Kiev destroyed",
-        "1258: Hulegu destroys Baghdad",
-        "1260: Kublai becomes Great Khan (Yuan from 1271)",
-        "1350s: White Lotus revolts",
-        "1368: Zhu Yuanzhang founds the Ming"
-      ]
-    },
-    {
-      "id": "FC3",
-      "title": "Black Death path",
-      "deck": 6,
-      "steps": [
-        "Central or East Asia",
-        "along Silk Road and Mongol-era routes",
-        "trading ports and ships",
-        "Mediterranean and Europe (1347)",
-        "labor shortages and higher wages"
-      ]
-    },
-    {
-      "id": "FC4",
-      "title": "Indian Ocean cycle",
-      "deck": 3,
-      "steps": [
-        "Monsoon timing",
-        "merchants wait in port for months",
-        "settle and marry locally",
-        "diasporic communities",
-        "cultural blending (Swahili culture, spread of Islam)"
-      ]
-    },
-    {
-      "id": "FC5",
-      "title": "Mali's rise",
-      "deck": 4,
-      "steps": [
-        "Muslim merchants boost trans-Saharan trade (7th–8th centuries)",
-        "better saddles and caravans carry heavy loads",
-        "Mali taxes and protects the gold-salt trade (1200s)",
-        "Mansa Musa's 1324 pilgrimage",
-        "mosques and schools in Timbuktu"
-      ]
-    }
-  ],
-  "tables": [
-    {
-      "title": "The three networks compared",
-      "rows": [
-        [
-          "",
-          "Silk Roads",
-          "Indian Ocean",
-          "Trans-Saharan"
-        ],
-        [
-          "Terrain",
-          "Overland (Gobi, mountains, Central Asia)",
-          "Sea, driven by monsoon winds",
-          "Desert"
-        ],
-        [
-          "Transport",
-          "Horses, camels, caravans",
-          "Dhows and junks",
-          "Camel caravans; people walked"
-        ],
-        [
-          "Key technology",
-          "Caravanserai, flying cash, camel saddles",
-          "Compass, astrolabe, lateen sail, stern rudder",
-          "Camel saddle, organized caravans"
-        ],
-        [
-          "Main goods",
-          "Silk, tea, porcelain, spices, paper, gunpowder",
-          "Cotton, spices, ivory, gold, rice, timber, slaves",
-          "Gold, ivory, slaves, kola nuts; salt, cloth, horses"
-        ],
-        [
-          "Main challenge",
-          "Mountains, deserts, political division",
-          "Timing the monsoons; piracy",
-          "Extreme desert, finding water"
-        ],
-        [
-          "Key cities and states",
-          "Kashgar, Samarkand, Chang'an",
-          "Calicut, Malacca, Gujarat, Swahili city-states",
-          "Timbuktu, Gao, Marrakesh, Cairo"
-        ],
-        [
-          "Religions spread",
-          "Buddhism, Neo-Confucianism, Islam",
-          "Buddhism, Hinduism, Islam",
-          "Islam"
-        ]
-      ]
-    }
-  ],
-  "cheat": [
-    {
-      "title": "The Unit 2 pattern",
-      "kind": "list",
-      "items": [
-        "New and improved tools (credit, caravanserai, compass, saddles) → more trade → bigger cities and states → cultural and environmental effects.",
-        "Contextualization sentence: \"After 1200, existing trade routes across Afro-Eurasia intensified as stable states, especially the Mongols, protected merchants and new technologies made travel easier.\""
-      ]
-    },
-    {
-      "title": "Three networks",
-      "kind": "table",
-      "rows": [
-        [
-          "",
-          "Silk Roads",
-          "Indian Ocean",
-          "Trans-Saharan"
-        ],
-        [
-          "Terrain",
-          "Overland",
-          "Sea (monsoons)",
-          "Desert"
-        ],
-        [
-          "Transport",
-          "Caravans, caravanserai",
-          "Dhows, junks",
-          "Camel caravans"
-        ],
-        [
-          "Key tools",
-          "Flying cash, saddles",
-          "Compass, lateen sail, astrolabe, rudder",
-          "Load-bearing camel saddle"
-        ],
-        [
-          "Goods",
-          "Luxuries: silk, porcelain, tea, spices",
-          "Spices, cotton, gold, ivory, bulk goods",
-          "Gold north, salt south"
-        ],
-        [
-          "Knot cities",
-          "Samarkand, Kashgar",
-          "Calicut, Malacca, Kilwa",
-          "Timbuktu, Gao"
-        ],
-        [
-          "Religion spread",
-          "Buddhism, Neo-Confucianism, Islam",
-          "Islam (intermarriage), Hinduism, Buddhism",
-          "Islam"
-        ]
-      ]
-    },
-    {
-      "title": "The four khanates",
-      "kind": "table",
-      "rows": [
-        [
-          "Khanate",
-          "Where",
-          "Key fact"
-        ],
-        [
-          "Yuan",
-          "China",
-          "Kublai; Chinese style; ended by the Ming in 1368"
-        ],
-        [
-          "Il-khanate",
-          "Persia",
-          "Hulegu took Baghdad (1258); Persian officials; later Muslim"
-        ],
-        [
-          "Golden Horde",
-          "Russia",
-          "Batu; ruled through Russian princes; lasted longest"
-        ],
-        [
-          "Chagatai",
-          "Central Asia",
-          "Most traditionally Mongol"
-        ]
-      ]
-    },
-    {
-      "title": "Dates to know",
-      "kind": "list",
-      "items": [
-        "1206: kuriltai elects Temujin (Genghis Khan).",
-        "1235: Sundiata founds Mali.  1240: Golden Horde destroys Kiev.",
-        "1258: Hulegu takes Baghdad.  1271: Kublai founds the Yuan.",
-        "c. 1250–1350: Pax Mongolica.  1324: Mansa Musa's pilgrimage.",
-        "1347–1351: Black Death in Europe.  1368: Ming replace the Yuan.",
-        "1405–1433: Zheng He's seven voyages.  1453: Ottomans take Constantinople."
-      ]
-    },
-    {
-      "title": "Effects in one line each",
-      "kind": "list",
-      "items": [
-        "Religion: spread by merchants and rulers, often blending (syncretism): Chan, Neo-Confucianism, Angkor, Swahili, Urdu.",
-        "Technology: gunpowder and papermaking moved west; Islamic scholars saved Greek works and added Indian math.",
-        "Crops: Champa rice (China), bananas (Africa), citrus, sugar and cotton → population growth.",
-        "Environment: overgrazing, deforestation, erosion (Great Zimbabwe abandoned).",
-        "Disease: plague rode the trade routes → labor shortage → higher wages → feudalism weakened."
-      ]
-    },
-    {
-      "title": "Travelers' points of view",
-      "kind": "list",
-      "items": [
-        "Marco Polo: Venetian merchant (trade and cities).",
-        "Ibn Battuta: Moroccan Muslim scholar (mostly Muslim lands).",
-        "Margery Kempe: English Christian pilgrim (a middle-class woman's life)."
-      ]
-    }
-  ]
+ "flows": [
+  {
+   "id": "FC1",
+   "title": "The Unit 2 pattern",
+   "deck": 7,
+   "steps": [
+    "Innovation (credit, caravanserai, compass, saddles)",
+    "More trade",
+    "Bigger cities and states",
+    "Cultural and environmental effects (religion, technology, crops, disease)"
+   ]
+  },
+  {
+   "id": "FC2",
+   "title": "Mongol story",
+   "deck": 2,
+   "steps": [
+    "1206: Temujin elected Genghis Khan",
+    "1210–1227: conquers Jin, Kara Khitai, Khwarazm",
+    "1236–1240: Golden Horde takes Russia, Kiev destroyed",
+    "1258: Hulegu destroys Baghdad",
+    "1260: Kublai becomes Great Khan (Yuan from 1271)",
+    "1350s: White Lotus revolts",
+    "1368: Zhu Yuanzhang founds the Ming"
+   ]
+  },
+  {
+   "id": "FC3",
+   "title": "Black Death path",
+   "deck": 6,
+   "steps": [
+    "Central or East Asia",
+    "along Silk Road and Mongol-era routes",
+    "trading ports and ships",
+    "Mediterranean and Europe (1347)",
+    "labor shortages and higher wages"
+   ]
+  },
+  {
+   "id": "FC4",
+   "title": "Indian Ocean cycle",
+   "deck": 3,
+   "steps": [
+    "Monsoon timing",
+    "merchants wait in port for months",
+    "settle and marry locally",
+    "diasporic communities",
+    "cultural blending (Swahili culture, spread of Islam)"
+   ]
+  },
+  {
+   "id": "FC5",
+   "title": "Mali's rise",
+   "deck": 4,
+   "steps": [
+    "Muslim merchants boost trans-Saharan trade (7th–8th centuries)",
+    "better saddles and caravans carry heavy loads",
+    "Mali taxes and protects the gold-salt trade (1200s)",
+    "Mansa Musa's 1324 pilgrimage",
+    "mosques and schools in Timbuktu"
+   ]
+  }
+ ],
+ "tables": [
+  {
+   "title": "The three networks compared",
+   "rows": [
+    [
+     "",
+     "Silk Roads",
+     "Indian Ocean",
+     "Trans-Saharan"
+    ],
+    [
+     "Terrain",
+     "Overland (Gobi, mountains, Central Asia)",
+     "Sea, driven by monsoon winds",
+     "Desert"
+    ],
+    [
+     "Transport",
+     "Horses, camels, caravans",
+     "Dhows and junks",
+     "Camel caravans; people walked"
+    ],
+    [
+     "Key technology",
+     "Caravanserai, flying cash, camel saddles",
+     "Compass, astrolabe, lateen sail, stern rudder",
+     "Camel saddle, organized caravans"
+    ],
+    [
+     "Main goods",
+     "Silk, tea, porcelain, spices, paper, gunpowder",
+     "Cotton, spices, ivory, gold, rice, timber, slaves",
+     "Gold, ivory, slaves, kola nuts; salt, cloth, horses"
+    ],
+    [
+     "Main challenge",
+     "Mountains, deserts, political division",
+     "Timing the monsoons; piracy",
+     "Extreme desert, finding water"
+    ],
+    [
+     "Key cities and states",
+     "Kashgar, Samarkand, Chang'an",
+     "Calicut, Malacca, Gujarat, Swahili city-states",
+     "Timbuktu, Gao, Marrakesh, Cairo"
+    ],
+    [
+     "Religions spread",
+     "Buddhism, Neo-Confucianism, Islam",
+     "Buddhism, Hinduism, Islam",
+     "Islam"
+    ]
+   ]
+  }
+ ],
+ "cheat": [
+  {
+   "title": "Big ideas (your top 3 takeaways)",
+   "kind": "list",
+   "items": [
+    "Trade expanded because of new technology, safer routes and new forms of credit.",
+    "The Mongols connected Eurasia more than any empire before them: for better (ideas, technology) and worse (the plague).",
+    "Trade spread religions, crops, languages and diseases, not just goods."
+   ]
+  },
+  {
+   "title": "Your review questions",
+   "kind": "table",
+   "rows": [
+    [
+     "Question",
+     "Your answer"
+    ],
+    [
+     "Three networks and a good on each",
+     "Silk Roads: silk and porcelain. Indian Ocean: spices and cotton textiles. Trans-Saharan: gold and salt."
+    ],
+    [
+     "What made long-distance trade easier?",
+     "Sea: compass, astrolabe, lateen sail, junks and dhows. Land: caravanserai, better camel saddles. Business: flying cash, bills of exchange, banking houses."
+    ],
+    [
+     "How did the Mongols change trade? One plus, one minus",
+     "Pax Mongolica made the Silk Roads safe; the yam carried messages fast. Plus: gunpowder, paper and printing moved west. Minus: the Black Death killed about a third of Europe."
+    ],
+    [
+     "How did religion spread on trade routes?",
+     "Merchants settled in ports, married locally and brought their faith; Muslim traders spread Islam to the Swahili coast and Malacca. Rulers converted to make trade easier."
+    ],
+    [
+     "Unexpected effects of trade",
+     "Plague from Central Asia to Europe; Champa rice grew China's population; sugar and citrus spread in the Islamic world; Swahili blends Bantu and Arabic."
+    ]
+   ]
+  },
+  {
+   "title": "Must-know terms",
+   "kind": "list",
+   "items": [
+    "Pax Mongolica: Mongol peace that made Eurasian trade safe (c. 1250-1350).",
+    "Yam: Mongol relay stations for messengers and officials.",
+    "Caravanserai: roadside inns where caravans rested safely.",
+    "Flying cash: Chinese paper credit, so merchants didn't carry coins.",
+    "Bill of exchange: a paper promise to pay, cashed in another city.",
+    "Monsoon winds: seasonal winds that set the Indian Ocean sailing calendar.",
+    "Diaspora: merchant communities settled far from home, spreading culture.",
+    "Zheng He: Ming admiral whose treasure fleets (1405-1433) showed Chinese power.",
+    "Syncretism: blending of beliefs, such as Chan (Zen) Buddhism.",
+    "Black Death: bubonic plague carried by fleas along trade routes."
+   ]
+  },
+  {
+   "title": "Comparisons",
+   "kind": "table",
+   "rows": [
+    [
+     "This",
+     "vs. this"
+    ],
+    [
+     "Silk Roads: overland, luxury goods, caravans and caravanserai",
+     "Indian Ocean: by sea, bulk goods too, monsoon winds"
+    ],
+    [
+     "Trans-Saharan: gold north, salt south, camels",
+     "Indian Ocean: spices, cotton, porcelain, ships"
+    ],
+    [
+     "Yuan (China): Kublai ruled in Chinese style, ended 1368",
+     "Il-khanate (Persia): Hulegu took Baghdad 1258, later Muslim"
+    ],
+    [
+     "Golden Horde (Russia): ruled through Russian princes",
+     "Chagatai (Central Asia): most traditionally Mongol"
+    ],
+    [
+     "Marco Polo: Venetian merchant, trade and cities",
+     "Ibn Battuta: Moroccan Muslim scholar, mostly Muslim lands"
+    ]
+   ]
+  },
+  {
+   "title": "Cause and effect",
+   "kind": "list",
+   "items": [
+    "Mongol unity → safe roads and the yam → more Silk Road trade → technology moves west.",
+    "Same routes → plague spreads (1347-1351) → labor shortage → higher wages → feudalism weakens.",
+    "Better camel saddles → Sahara crossings → Mali's gold wealth → Islam and Timbuktu's learning.",
+    "Muslim merchants settle and intermarry → rulers convert → Islam on the Swahili coast and in Malacca.",
+    "Champa rice, bananas, citrus → more food → population growth."
+   ]
+  },
+  {
+   "title": "Key-term list by topic (your teacher's)",
+   "kind": "list",
+   "items": [
+    "Silk Roads: caravanserai, camel saddle, flying cash, bills of exchange, banking houses, luxury goods, Samarkand, Kashgar.",
+    "Mongols: Genghis Khan, Kublai Khan, Yuan dynasty, khanates (Golden Horde, Ilkhanate, Chagatai), Pax Mongolica, yam, sack of Baghdad (1258), Ain Jalut (1260), invasions of Japan, technology transfer (gunpowder, printing, Persian astronomy).",
+    "Indian Ocean: monsoon winds, dhow, junk, lateen sail, astrolabe, magnetic compass, Swahili coast, Kilwa, Mogadishu, Malacca, Calicut, Gujarat, diasporic communities, Zheng He, Ming treasure fleet.",
+    "Trans-Saharan: camel caravans, gold-salt trade, Ghana, Mali, Mansa Musa, hajj of 1324, Timbuktu, Sankore.",
+    "Culture: spread of Islam and Buddhism, syncretism, Ibn Battuta, Marco Polo, Margery Kempe, travel accounts.",
+    "Environment: Black Death, Champa rice to China, bananas in Africa, sugar and citrus."
+   ]
+  },
+  {
+   "title": "Common traps",
+   "kind": "list",
+   "items": [
+    "The routes were old: Unit 2 is about intensification (more trade), not new roads.",
+    "Ain Jalut (1260): the Mamluks stopped the Mongols. Mongols lost at sea to Japan too.",
+    "Islam spread to West Africa, the Swahili coast and Malacca by merchants, not conquest.",
+    "Zheng He's voyages showed power and gathered tribute; they did not build colonies.",
+    "The plague weakened feudalism by making labor scarce, not by killing nobles."
+   ]
+  }
+ ]
 }

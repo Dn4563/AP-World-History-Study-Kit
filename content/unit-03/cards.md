@@ -340,3 +340,19 @@
 |---|---|---|
 | Empiricism | Francis Bacon's method of collecting data to support a hypothesis. | Show me the data. |
 | Principia (1687) | Isaac Newton's book on gravity, combining Galileo's and Kepler's laws of motion. | Gravity explained. |
+
+# Deck 8: Key terms from the midterm list
+
+> Your teacher's Units 1-4 key-term list names these, and the kit had no card for them. For each one, know what it is and why it matters: a term only earns points when you use it as evidence.
+
+## Rulers, buildings and Japan
+
+> Key-list terms on monuments and Japan's new government.
+
+| Term | Definition | Hook |
+|---|---|---|
+| Shah Jahan | The Mughal emperor (ruled 1628 to 1658) who built the Taj Mahal as a tomb for his wife. | He built the Taj. |
+| Sinan | The chief Ottoman architect under Suleiman the Magnificent, who designed the Suleymaniye Mosque. | Suleiman's architect. |
+| Forbidden City | The walled imperial palace in Beijing, built by the Ming in the early 1400s and used by Ming and Qing emperors; ordinary people could not enter. | Beijing's palace. |
+| Monumental architecture | Huge buildings, such as the Taj Mahal, Versailles and the Suleymaniye Mosque, that rulers paid for to display their power and their right to rule. | Power in stone. |
+| Tokugawa shogunate | The military government that unified Japan and ruled it from Edo from 1603 to 1868. | Edo rules Japan. |

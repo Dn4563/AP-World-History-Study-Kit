@@ -16,3 +16,4 @@ Notes on your Unit 4 study sheets. Each starts with the deck it belongs to.
 - (deck 4) Columbus wasn't looking for America. He was trying to reach Asia by sailing west; the Americas were an accident.
 - (deck 3) The Ottomans didn't "close" trade. They taxed it. Europeans went by sea to cut out the middlemen.
 - (deck 3) Your sheet gives only last names for Dias and da Gama (the SAQ model uses "Vasco da Gama"). The kit uses the names as your sheet does.
+- (deck 11) These cards fill gaps against your teacher's Units 1-4 key-term list. The terms are hers; the facts on them are standard textbook facts that are not in your class sheets. VERIFY against your notes.

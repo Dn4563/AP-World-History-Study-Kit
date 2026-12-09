@@ -8,3 +8,4 @@ Notes where your Unit 1 sources disagree or are easy to misread. Each starts wit
 - (deck 7) The study guide says monarchs were "absolute" while building Parliament and the Estates-General. In this period kings were growing stronger, but true absolutism comes in Unit 3. Safe version: monarchs grew stronger and claimed divine right.
 - (deck 1) Champa rice and proto-industrialization appear on your Unit 1 cheat sheet too; the kit covers them in Unit 2.
 - (deck 6) The cheat sheet lists Mali's rulers Sundiata and Mansa Musa without details. Mansa Musa is covered in Unit 2.
+- (deck 8) These cards fill gaps against your teacher's Units 1-4 key-term list. The terms are hers; the facts on them are standard textbook facts that are not in your class sheets. VERIFY against your notes.

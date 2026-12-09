@@ -11,6 +11,7 @@
     "time": "8–10 A.M.",
     "extraTime": "Extended time: until 11 A.M. (+50%) or 12 P.M. (+100%)",
     "mins": 120,
+    "scope": "Units 1 to 4 (c. 1200 to 1750): the Global Tapestry, Networks of Exchange, Land-Based Empires and Transoceanic Interconnections. Every term on your teacher's Units 1-4 key-term list is fair game.",
     "mc": 30,
     "verify": "Date and time: school schedule (History day). Format: the teacher's AP World Midterm Study Guide Units 1-4 (Drive: AP World History/Midterm 2026): 30 MC, 2 SAQs (one with a primary source, one without), 1 long essay chosen from 2 of the guide's 4 prompts, two hours.",
     "units": [
@@ -51,7 +52,8 @@
         "kit": "apw_unit2_kit_v1",
         "pt": "apw_unit2_pt_v1"
       },
-      "learnMix": true
+      "learnMix": true,
+      "recall": true
     },
     {
       "id": "u3",

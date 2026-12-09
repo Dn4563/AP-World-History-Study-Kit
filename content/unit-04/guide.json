@@ -395,113 +395,125 @@
  ],
  "cheat": [
   {
-   "title": "Unit 4 in two sentences",
+   "title": "Big ideas (your top 3 takeaways)",
    "kind": "list",
    "items": [
-    "Using tools borrowed from China and the Islamic world, European states paid for voyages to reach Asian trade directly: Portugal built trading posts around Africa to Asia, Spain built a land empire in the Americas, and England, France and the Dutch searched the North Atlantic.",
-    "The voyages started the Columbian Exchange and the first global trade network: disease emptied the Americas, plantations and silver mines ran on coerced and enslaved labor, mercantilist rivals fought over trade, and states faced revolts while social hierarchies (like the casta system) were rebuilt around new elites."
+    "New ship and navigation technology made Europe's global exploration possible.",
+    "The Columbian Exchange changed populations on both sides of the Atlantic, through new food sources and deadly disease.",
+    "Colonization depended on forced labor and created racial hierarchies that lasted for centuries."
    ]
   },
   {
-   "title": "Timeline",
+   "title": "Your review questions",
    "kind": "table",
    "rows": [
     [
-     "Year",
-     "Event"
+     "Question",
+     "Your answer"
     ],
     [
-     "1488",
-     "Dias rounds the Cape of Good Hope"
+     "What technologies made exploration possible?",
+     "Caravel, lateen sail, magnetic compass, astrolabe and better maps. Most came from the Islamic world and China."
     ],
     [
-     "1492",
-     "Columbus sails west; Spain reaches the Caribbean"
+     "Columbian Exchange: a plant, animal and disease",
+     "Potato: high calories, European population grew. Horse: changed life on the Great Plains. Smallpox: killed up to 90% in some areas, so Europeans turned to enslaved Africans."
     ],
     [
-     "1498",
-     "Da Gama reaches India by sea"
+     "Labor systems in the Americas",
+     "Encomienda (Native labor for Spain); mit'a at the Potosí silver mines; chattel slavery on sugar plantations in Brazil and the Caribbean; indentured servitude (Europeans for a set term)."
     ],
     [
-     "1519–1522",
-     "Magellan–Elcano: first voyage around the world"
+     "Trading companies: what changed, what stayed?",
+     "Changed: the VOC and British East India Company were joint-stock companies and used force (the Dutch took the Spice Islands). Stayed: Asian merchants still ran most Indian Ocean trade."
     ],
     [
-     "1534",
-     "Cartier's first voyage"
-    ],
-    [
-     "1602",
-     "Dutch East India Company founded"
-    ],
-    [
-     "1652",
-     "Dutch supply station at the Cape (Cape Town)"
-    ],
-    [
-     "1761",
-     "Chronometer proven at sea"
+     "New hierarchies and resistance",
+     "Casta: peninsulares, creoles, mestizos, mulattoes, then Indigenous and enslaved Africans. Resistance: Pueblo Revolt (1680), maroon communities, Queen Nzinga."
     ]
    ]
   },
   {
-   "title": "Timeline, 4.3 to 4.8",
+   "title": "Must-know terms",
+   "kind": "list",
+   "items": [
+    "Caravel: small, fast ship with lateen sails for exploring.",
+    "Treaty of Tordesillas (1494): split new lands between Spain and Portugal.",
+    "Trading-post empire: Portugal's ports and forts, not big land holdings.",
+    "Joint-stock company: investors buy shares and split risk and profit.",
+    "Mercantilism: wealth is limited, so export more, import less, keep colonies.",
+    "Encomienda: Spanish grant of Native labor to a colonist.",
+    "Hacienda: large Spanish estate producing for local markets.",
+    "Chattel slavery: enslaved for life, and so were one's children.",
+    "Indentured servitude: work for a set number of years to pay for passage.",
+    "Casta system: Spanish American ranking by birthplace and ancestry.",
+    "Maroons: enslaved people who escaped and built their own communities."
+   ]
+  },
+  {
+   "title": "Comparisons",
    "kind": "table",
    "rows": [
     [
-     "Year",
-     "Event"
+     "This",
+     "vs. this"
     ],
     [
-     "1492, 1497",
-     "Spain, then Portugal, expel their Jews; many go to the Ottoman Empire"
+     "Portugal: trading posts and sea lanes (Goa, Macau)",
+     "Spain: conquered land empires in the Americas"
     ],
     [
-     "1494",
-     "Treaty of Tordesillas"
+     "Chattel slavery: for life, inherited",
+     "Indentured servitude: ends after a set term"
     ],
     [
-     "1591",
-     "Morocco invades Songhai"
+     "Peninsulares: born in Spain, top of the casta",
+     "Creoles: Europeans born in the Americas, below them"
     ],
     [
-     "1648–1653",
-     "Fronde in France"
+     "Americas: disease and conquest emptied whole regions",
+     "Asia: strong states set the terms (Ming, Qing, Tokugawa)"
     ],
     [
-     "1670–71",
-     "Stenka Razin's rebellion"
-    ],
-    [
-     "1675–1678",
-     "Metacom's War"
-    ],
-    [
-     "1680",
-     "Pueblo Revolt"
-    ],
-    [
-     "1756–1763",
-     "Seven Years' War (after 1750, but on your sheet)"
+     "Changed: European joint-stock companies, armed trade",
+     "Stayed: Asian merchants and old Indian Ocean networks"
     ]
    ]
   },
   {
-   "title": "Don't mix these up",
+   "title": "Cause and effect",
    "kind": "list",
    "items": [
-    "Latitude (astrolabe, north–south) vs. longitude (chronometer, east–west, 1761).",
-    "Caravel = exploring. Galleon = hauling cargo.",
-    "Trade winds take you west. Westerlies bring you back east.",
-    "Invented vs. adopted: Europe adopted and improved the compass and the astrolabe.",
-    "Columbus was trying to reach Asia, not America.",
-    "The Ottomans taxed trade; they didn't close it.",
+    "Ottoman and Venetian middlemen raise prices → Europe seeks sea routes → Dias (1488), da Gama (1498), Columbus (1492).",
+    "Smallpox kills most Native people → labor shortage → Atlantic slave trade and the Middle Passage.",
+    "Potosí silver → Manila galleons and Spanish ships → silver buys Chinese goods → first global trade network.",
+    "Potatoes and maize → more food in Afro-Eurasia → population growth.",
+    "Spanish missions and forced labor → Pueblo Revolt (1680)."
+   ]
+  },
+  {
+   "title": "Key-term list by topic (your teacher's)",
+   "kind": "list",
+   "items": [
+    "Technology: caravel, carrack, fluyt, lateen sail, astrolabe, magnetic compass, portolan charts, Prince Henry the Navigator.",
+    "Exploration: Dias, da Gama (1498), Columbus (1492), Magellan, Treaty of Tordesillas (1494), Northwest Passage, Cabot, Cartier, Hudson.",
+    "Columbian Exchange: smallpox, measles, malaria, maize, potatoes, cassava, sugar, tobacco, horses, cattle, pigs, cash crops, population collapse.",
+    "Empires established: Portuguese trading posts, Goa, Macau, cartaz, conquistadors, Cortés, Pizarro, joint-stock companies, VOC, British East India Company, mercantilism, Manila galleons, Potosí, silver trade, Atlantic slave trade, Middle Passage, triangular trade.",
+    "Empires maintained: plantations, encomienda, hacienda, mit'a, chattel slavery, indentured servitude, Kongo, Asante, Dahomey, missionaries, Spanish missions, syncretism (Vodun, Santería, Virgin of Guadalupe).",
+    "Challenges: Pueblo Revolt (1680), maroons, Queen Nzinga, Metacom's War, Cossack revolts, the Fronde.",
+    "Hierarchies: casta, peninsulares, creoles, mestizos, mulattoes, zambos, Manchu rule over Han Chinese, Hindu majority under Mughal rule, expulsion of Jews from Spain (1492).",
+    "Continuity: Tokugawa sakoku, Ming and Qing trade limits, Asian merchants still active in the Indian Ocean."
+   ]
+  },
+  {
+   "title": "Common traps",
+   "kind": "list",
+   "items": [
+    "Europe adopted and improved the compass and astrolabe; it didn't invent them.",
     "Disease, not war, caused most Native deaths.",
-    "Encomienda = Spain's grant of Native labor. Mit'a = the Inca system Spain reused. Hacienda = the estate.",
-    "Chattel slavery is for life and inherited; indentured servitude ends after a set term.",
-    "Peninsulares (born in Europe) outrank creoles (Europeans born in the Americas).",
-    "Accommodating diversity was a strategy for taxes and loyalty, not modern tolerance.",
-    "Mercantilism: wealth is limited, so trade is a contest."
+    "Encomienda is the grant of labor; mit'a is the Inca system Spain reused; hacienda is the estate.",
+    "Europeans mostly joined Asian trade; they didn't take it over before 1750.",
+    "Latitude by astrolabe; longitude needed the chronometer (1761)."
    ]
   }
  ]

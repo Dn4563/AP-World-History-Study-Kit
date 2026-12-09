@@ -19,3 +19,4 @@ Notes where the slides, review sheet or textbook disagree or are easy to misread
 - (deck 5) The review doc lists Kashgar only as a growing city. The textbook adds that it later declined after Tamerlane (1389–90). Both are true: it rose with the Silk Roads and declined with invasion.
 - (deck 7) The textbook introduces the Vijayanagara reservoir quote as from the 1300s, but the source (Domingo Paes) is dated 1520–22. Use it as an example of large labor projects, not as 1200–1450 evidence.
 - (deck 5) The textbook says Islam spread through merchants, missionaries, and conquests generally. For West Africa, the Swahili coast, and Malacca, the safe answer is merchants and rulers' conversion, not conquest.
+- (deck 8) These cards fill gaps against your teacher's Units 1-4 key-term list. The terms are hers; the facts on them are standard textbook facts that are not in your class sheets. VERIFY against your notes.

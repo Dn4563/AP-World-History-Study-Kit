@@ -4638,5 +4638,68 @@
    ],
    "exp": "Growth strained the land through overgrazing and deforestation."
   }
+ ],
+ "Mongol invasions of Japan": [
+  {
+   "q": "The failed Mongol invasions of Japan are best used as evidence that:",
+   "right": "Mongol power had limits at sea",
+   "wrong": [
+    [
+     "The Mongols never used ships",
+     "They sent two large fleets."
+    ],
+    [
+     "Japan was part of the Yuan Empire",
+     "Both invasions failed."
+    ],
+    [
+     "Japan paid tribute to the Il-khanate",
+     "The Il-khanate was in Persia."
+    ]
+   ],
+   "exp": "The Mongols were strongest on land; their sea invasions failed."
+  }
+ ],
+ "Persian astronomy": [
+  {
+   "q": "Persian astronomers working in Yuan China is best explained by:",
+   "right": "Mongol rule linking Persia and China",
+   "wrong": [
+    [
+     "Zheng He's voyages to Persia and Arabia",
+     "Those came under the Ming, after the Yuan."
+    ],
+    [
+     "The Crusades",
+     "They linked Europe and the Middle East."
+    ],
+    [
+     "The Columbian Exchange",
+     "That came after 1492."
+    ]
+   ],
+   "exp": "With one family ruling from Persia to China, experts and ideas moved across Eurasia."
+  }
+ ],
+ "Sankore": [
+  {
+   "q": "Sankore's scholars and libraries are best used as evidence that trans-Saharan trade:",
+   "right": "Carried Islamic learning into West Africa",
+   "wrong": [
+    [
+     "Moved only gold and salt",
+     "Books and scholars traveled too."
+    ],
+    [
+     "Spread Christianity among Mali's rulers and traders",
+     "Mali's rulers were Muslim."
+    ],
+    [
+     "Ended when Mali was founded",
+     "Mali grew rich from it."
+    ]
+   ],
+   "exp": "Trade brought scholars and books, so Timbuktu became a center of learning."
+  }
  ]
 }

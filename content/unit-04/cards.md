@@ -352,3 +352,34 @@
 |---|---|---|
 | Seven Years' War (1756–1763) | A global war between Britain and France over colonies and trade; Britain gained territory in India, Canada and the Caribbean. | Britain wins a world war. |
 | Dutch–Portuguese War | A war over Asian and Atlantic trade routes in which the Dutch took much of the East Indies and Portugal kept Brazil. | The Dutch take the spice islands. |
+
+# Deck 11: Key terms from the midterm list
+
+> Your teacher's Units 1-4 key-term list names these, and the kit had no card for them. For each one, know what it is and why it matters: a term only earns points when you use it as evidence.
+
+## Explorers and conquerors
+
+> Key-list terms on maps, explorers and the Spanish conquests.
+
+| Term | Definition | Hook |
+|---|---|---|
+| Portolan charts | Sailors' maps showing coastlines, harbors and compass directions, first used in the Mediterranean. | Coast-and-compass maps. |
+| Henry Hudson | An English explorer looking for the Northwest Passage; his 1609 voyage for the Dutch up the Hudson River led to Dutch claims in North America. | River and bay named for him. |
+| Conquistadors | Spanish soldiers and adventurers who conquered American empires in search of gold, glory and converts. | Gold, God, glory. |
+| Hernán Cortés | The Spanish conquistador who conquered the Aztec Empire (1519 to 1521) with the help of Indigenous allies such as the Tlaxcalans. | He took Tenochtitlan. |
+| Francisco Pizarro | The Spanish conquistador who conquered the Inca Empire (1532 to 1533) during an Inca civil war, capturing the emperor Atahualpa. | He took the Inca. |
+| Cassava | An American root crop that became a staple food in Africa after the Columbian Exchange. | American root, African staple. |
+
+## Ports, ships and missions
+
+> Key-list terms on the Portuguese and Spanish empires in Asia, Africa and the Americas.
+
+| Term | Definition | Hook |
+|---|---|---|
+| Goa | A port in western India that Portugal took in 1510 and made the capital of its Asian trading-post empire. | Portugal's Indian base. |
+| Macau | A Portuguese trading post on the south China coast from 1557, where the Ming let Portugal trade under strict limits. | Portugal's China door. |
+| Cartaz system | The Portuguese practice of forcing Indian Ocean merchants to buy a pass; ships without one could be seized. | Pay for a pass or lose the ship. |
+| Manila galleons | Spanish ships (1565 to 1815) that carried American silver across the Pacific from Acapulco to Manila to buy Chinese silk and porcelain. | Silver west, silk east. |
+| Dahomey | A West African kingdom that grew powerful in the 1700s by capturing people and selling them to European slave traders for guns. | Guns for captives. |
+| Christian missionaries | Catholic priests, such as Jesuits and Franciscans, who spread Christianity in the Americas, Africa and Asia; they converted many in the Americas but far fewer in Asia. | Faith follows the ships. |
+| Spanish missions | Settlements run by Catholic priests in the Americas to convert Native people, who were often made to work there. | Church and labor. |

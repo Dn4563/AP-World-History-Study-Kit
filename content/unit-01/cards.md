@@ -98,7 +98,7 @@
 | Nasir al-Din al-Tusi | A Muslim scholar who contributed to astronomy, math, law, logic, ethics and medicine. | One scholar, many fields. |
 | A'ishah al-Ba'uniyyah | A Muslim woman remembered for her contributions to poetry. | A woman poet of Islam. |
 | Paper making (Dar al-Islam) | A craft Muslim lands adopted from China, which helped books and learning spread. | From China, then everywhere. |
-| Protected peoples | Jews, Christians and Zoroastrians under Muslim rule who could keep their faith by paying a tax rather than converting. | Pay the tax, keep the faith. |
+| Protected peoples (dhimmi) | Jews, Christians and Zoroastrians under Muslim rule who could keep their faith by paying a tax (the jizya) rather than converting. | Pay the tax, keep the faith. |
 | Spread of Islam | Islam spread mostly through trade and missionaries, and also by conquest, usually without forced conversion. | Merchants and missionaries. |
 | Muslim women's rights | Muslim women could inherit property, divorce and testify in court, more rights than Christian or Jewish women had then, though they were limited as wives and concubines. | More rights, still limits. |
 | Merchants in Islam | Merchants held high status in Muslim society, which helped trade and the faith spread together. | Traders respected. |
@@ -245,3 +245,55 @@
 | Renaissance | A renewal of Greek and Latin arts, philosophy and literature that began in Europe near the end of this period. | Rebirth of the classics. |
 | Scholasticism | A way of thinking in medieval Europe that combined Christian faith with classical (Greek and Roman) reasoning. | Faith plus logic. |
 | Thomas Aquinas | A Christian theologian who argued in 1273 that selling a thing for more than its worth is unjust, a question raised by Europe's growing trade. | A fair price is a moral duty. |
+
+# Deck 8: Key terms from the midterm list
+
+> Your teacher's Units 1-4 key-term list names these, and the kit had no card for them. For each one, know what it is and why it matters: a term only earns points when you use it as evidence.
+
+## East Asia and Dar al-Islam
+
+> Japan's warrior government, Korea's kingdom, and the schools and scholars of the Islamic world.
+
+| Term | Definition | Hook |
+|---|---|---|
+| Kamakura shogunate | Japan's first military government (1185 to 1333): the shogun and his warriors held real power while the emperor stayed in Kyoto as a figurehead. | The general rules, the emperor reigns. |
+| Samurai | Japan's warrior class, who served a lord in return for land or income and were bound by a code of loyalty (bushido). | Loyal swords for land. |
+| Goryeo Korea | The Korean kingdom of 918 to 1392, which borrowed Chinese Buddhism and government models and paid tribute first to China and then to the Mongols. | Korea before Joseon. |
+| Madrasa | An Islamic school, often attached to a mosque, that taught the Quran, law and other subjects and spread learning across Dar al-Islam. | Mosque school. |
+| Ibn Sina | A Persian Muslim scholar (Avicenna, died 1037) whose Canon of Medicine joined Greek and Islamic medicine and was used in European universities for centuries. | Avicenna's medical book. |
+
+## South and Southeast Asia
+
+> Hindu and Buddhist traditions shaped states from India to mainland Southeast Asia.
+
+| Term | Definition | Hook |
+|---|---|---|
+| Hinduism | South Asia's main religion: many gods seen as forms of one divine reality, karma and rebirth, and duties tied to the caste system. | Karma, rebirth, caste. |
+| Vijayanagara Empire | A Hindu empire in southern India, founded in 1336, that held off the Muslim sultanates to its north. | Hindu south holds out. |
+| Theravada Buddhism | The older branch of Buddhism, centered on monks and personal discipline, that became the main faith of Sri Lanka and mainland Southeast Asia. | The monks' path. |
+
+## The Americas and Africa
+
+> Smaller American societies and African states that are on the key-term list.
+
+| Term | Definition | Hook |
+|---|---|---|
+| Cahokia | The largest city of the Mississippian culture, near present-day St. Louis, with huge earthen mounds; at its height (about 1050 to 1200) it was home to many thousands of people. | City of mounds. |
+| Chaco Canyon | A center of the Ancestral Puebloan people in the American Southwest (about 850 to 1150), with multi-story great houses and long straight roads. | Great houses in the desert. |
+| Mesa Verde | Ancestral Puebloan cliff dwellings in present-day Colorado, built in the 1200s and left by about 1300, probably after a long drought. | Houses in the cliffs. |
+| Lalibela churches | Churches carved out of solid rock in Ethiopia around 1200, under King Lalibela. | Churches cut from rock. |
+| Hausa kingdoms | Walled city-states in present-day northern Nigeria that grew rich from trans-Saharan trade and whose rulers adopted Islam. | Trading city-states. |
+
+## Europe
+
+> The churches, empires and wars of Europe that the key-term list names.
+
+| Term | Definition | Hook |
+|---|---|---|
+| Roman Catholic Church | The western church led by the pope, the most powerful institution in medieval western Europe: it held land, shaped learning and could pressure kings. | The pope's church. |
+| Eastern Orthodox Christianity | The Christian church of the Byzantine Empire, and later Russia, led by patriarchs instead of the pope; it split from Rome in 1054. | Patriarchs, not the pope. |
+| Byzantine Empire | The eastern Roman Empire, centered on Constantinople, which lasted until the Ottomans took the city in 1453. | Rome's eastern half. |
+| Holy Roman Empire | A loose union of German and northern Italian states under an elected emperor, in which local princes held most of the real power. | Emperor in name, princes in fact. |
+| Reconquista | The centuries-long campaign by Christian kingdoms to retake the Iberian Peninsula from Muslim rulers, completed with the fall of Granada in 1492. | Iberia retaken by 1492. |
+| Hundred Years' War | A long war between England and France (1337 to 1453) that strengthened both monarchies and showed the power of new weapons such as the longbow and cannon. | England vs. France. |
+| Guilds | Associations of town artisans or merchants that set prices, quality and training rules for their trade. | Craft rules, town by town. |
