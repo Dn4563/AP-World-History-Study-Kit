@@ -31,7 +31,55 @@
     "laqKinds": [
       "guide",
       "guide"
-    ]
+    ],
+    "links": {
+      "tab": "Kahoots",
+      "title": "Kahoot practice",
+      "note": [
+        "5 Kahoots for this midterm. Start with Unit 3 or the Midterm Mix; each opens in a new tab.",
+        "Timers are 60-120 seconds. When everyone has answered, Kahoot moves on by itself."
+      ],
+      "top": [
+        {
+          "title": "Midterm Mix",
+          "n": 50,
+          "detail": "All 4 units, harder: comparisons, continuity and change, source questions.",
+          "url": "https://create.kahoot.it/details/580e8864-5133-402c-9f9a-e326de9e896b"
+        }
+      ],
+      "groups": [
+        {
+          "title": "By unit",
+          "items": [
+            {
+              "title": "Unit 3: Land-Based Empires (1450-1750)",
+              "n": 36,
+              "detail": "Gunpowder empires, administration, belief systems and comparisons.",
+              "url": "https://create.kahoot.it/details/67113bef-83f9-436e-a82d-7a18e475fbf8",
+              "start": true
+            },
+            {
+              "title": "Unit 1: The Global Tapestry (1200-1450)",
+              "n": 37,
+              "detail": "Song China, Dar al-Islam, South and Southeast Asia, the Americas, Africa and Europe.",
+              "url": "https://create.kahoot.it/details/08a06daf-0574-41ee-ac22-50845c2351d7"
+            },
+            {
+              "title": "Unit 2: Networks of Exchange (1200-1450)",
+              "n": 40,
+              "detail": "Silk Roads, Mongols, Indian Ocean, trans-Saharan trade, cultural and environmental effects.",
+              "url": "https://create.kahoot.it/details/b5c6a477-8c1f-455e-91f8-648c6865e108"
+            },
+            {
+              "title": "Unit 4: Transoceanic Interconnections (1450-1750)",
+              "n": 41,
+              "detail": "Ships and exploration, the Columbian Exchange, maritime empires, labor systems, resistance and social hierarchies.",
+              "url": "https://create.kahoot.it/details/7cec205d-da4f-4de3-8349-da5023f866aa"
+            }
+          ]
+        }
+      ]
+    }
   },
   "units": [
     {

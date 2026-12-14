@@ -44,10 +44,12 @@ function midTestLabel() {
 
 /* How strong each unit looks: the last 20 midterm answers on it, plus how many of its terms are marked known. */
 function midStrength(u) {
+  /* Known share of the unit's midterm cards (ALL holds only the decks on the midterm, see "decks" in 00-core.js). */
   const M = midState(),
     h = (M.hist[u.id] || []).slice(-20),
-    p = unitProgress(u),
-    known = p.tot ? p.got / p.tot : 0;
+    kn = (readJSON(keyOf(u, "kit")) || {}).known || {},
+    mine = ALL.filter((c) => c.unit === u.id),
+    known = mine.length ? mine.filter((c) => kn[c.oid]).length / mine.length : 0;
   if (h.length >= 3) return Math.round(100 * (0.7 * (h.reduce((a, b) => a + b, 0) / h.length) + 0.3 * known));
   return known > 0 ? Math.round(100 * known) : null;
 }
@@ -200,7 +202,7 @@ function midRebuildMock() {
   if (PT.iv) clearInterval(PT.iv);
   Object.assign(PT, { sec: 0, secs: [], timerOn: false, elapsed: 0, iv: null, retest: null, msg: "", res: null });
   initPT();
-  TABS = [["mid", "Midterm review"]].concat(D.practice.sections.length ? [["exam", "Mock midterm"]] : [], [["set", "Settings"]]);
+  TABS = midTabs();
 }
 
 /* "Fri, Dec 11, 8–10 A.M. Extended time: ... Format: ..." from course.json. */
@@ -343,6 +345,122 @@ ACT.midres = () => {
   goTool("exam");
 };
 
+/* Practice links on the midterm page, from course.json "midterm.links":
+   { "title": "Kahoot practice", "note": "..." (or a list of lines), "items": [{ "title", "detail", "url", "start": true, "n": 30 }] }
+   or, to sort them into headed groups, "groups": [{ "title", "note", "items": [...], "earlier": [...] }].
+   With "tab": "Kahoots" the links get their own tab (a "top" list first, highlighted; each group's "earlier" list
+   folded away) and the Midterm review tab only points to it. Without "tab" they show as a panel on Midterm review.
+   Each opens in a new tab; the "start" one is marked Start here; "n" is the question count. Kits without links show nothing. */
+function midLinkList(items, cls) {
+  return (
+    '<ol class="midlinklist' +
+    (cls ? " " + cls : "") +
+    '">' +
+    items
+      .map(
+        (x) =>
+          '<li><a href="' +
+          esc(x.url) +
+          '" target="_blank" rel="noopener"><span class="mlt"><b>' +
+          esc(x.title) +
+          "</b>" +
+          (x.n ? '<span class="mln">' + esc(plural(x.n, "question")) + "</span>" : "") +
+          (x.start ? '<span class="tag ok">Start here</span>' : "") +
+          "</span>" +
+          (x.detail ? '<span class="muted">' + esc(x.detail) + "</span>" : "") +
+          '<span class="sr">(opens in a new tab)</span>' +
+          ICON.chev +
+          "</a></li>",
+      )
+      .join("") +
+    "</ol>"
+  );
+}
+const midLinksCfg = () => (MIDCFG && MIDCFG.links) || null;
+const midLinksAll = () => {
+  const L = midLinksCfg() || {};
+  return [...(L.top || []), ...(L.items || []), ...(L.groups || []).flatMap((g) => [...(g.items || []), ...(g.earlier || [])])];
+};
+const midLinksTab = () => {
+  const L = midLinksCfg();
+  return L && L.tab && midLinksAll().length ? L.tab : "";
+};
+/* The midterm page's tabs (also rebuilt after a new mock). */
+function midTabs() {
+  const secs = D.practice.sections.filter((s) => s.mode !== "bank"),
+    t = [["mid", "Midterm review"]];
+  if (secs.length) t.push(["exam", "Mock midterm"]);
+  if (midLinksTab()) t.push(["links", midLinksTab()]);
+  if (D.cheat && D.cheat.length) t.push(["cheat", "Cheat sheet"]);
+  t.push(["set", "Settings"]);
+  return t;
+}
+function midLinksHTML() {
+  const L = midLinksCfg(),
+    groups = ((L && L.groups) || []).filter((g) => g.items && g.items.length),
+    items = (L && L.items) || [];
+  if (midLinksTab()) {
+    const n = midLinksAll().length;
+    return (
+      '<section class="panel midlinks midlinkptr"><div><h2>' +
+      esc(L.title || "More practice") +
+      '</h2><p class="muted">' +
+      esc(n + " " + L.tab + (L.groups && L.groups.length ? ", sorted by unit" : "") + ", each in a new tab.") +
+      '</p></div><button class="btn sec" data-act="tab" data-t="links">Open ' +
+      esc(L.tab) +
+      "</button></section>"
+    );
+  }
+  if (!items.length && !groups.length) return "";
+  return (
+    '<section class="panel midlinks"><h2>' +
+    esc(L.title || "More practice") +
+    "</h2>" +
+    [].concat(L.note || []).map((x) => '<p class="muted">' + esc(x) + "</p>").join("") +
+    (items.length ? midLinkList(items) : "") +
+    groups
+      .map((g) => '<div class="midlinkgroup"><h3>' + esc(g.title) + "</h3>" + (g.note ? '<p class="muted">' + esc(g.note) + "</p>" : "") + midLinkList(g.items) + "</div>")
+      .join("") +
+    "</section>"
+  );
+}
+/* The links tab: intro, the highlighted top row(s), then one card per group with its older links folded away. */
+function midLinksTabHTML() {
+  const L = midLinksCfg() || {};
+  /* "note" is one line or a list of lines (each its own short paragraph). */
+  let h = '<h2 class="starth">' + esc(L.title || L.tab) + "</h2>" + [].concat(L.note || []).map((x) => '<p class="muted midlintro">' + esc(x) + "</p>").join("");
+  if ((L.top || []).length) h += '<section class="panel midtoplinks">' + midLinkList(L.top) + "</section>";
+  if ((L.items || []).length) h += '<section class="panel midlinks">' + midLinkList(L.items) + "</section>";
+  (L.groups || []).forEach((g) => {
+    const now = g.items || [],
+      old = g.earlier || [];
+    if (!now.length && !old.length) return;
+    h +=
+      '<section class="panel midlinks"><h2>' +
+      esc(g.title) +
+      "</h2>" +
+      (g.note ? '<p class="muted">' + esc(g.note) + "</p>" : "") +
+      (now.length ? midLinkList(now) : "") +
+      (old.length
+        ? '<details class="midearlier"' +
+          (now.length ? "" : " open") +
+          "><summary>" +
+          ICON.chev +
+          "Earlier " +
+          esc(L.earlierWord || "Kahoots") +
+          " (" +
+          old.length +
+          ")" +
+          (L.earlierNote ? '<span class="muted">' + esc(L.earlierNote) + "</span>" : "") +
+          "</summary>" +
+          midLinkList(old) +
+          "</details>"
+        : "") +
+      "</section>";
+  });
+  return h;
+}
+
 function midHTML() {
   const M = midState(),
     w = midWeek(),
@@ -386,6 +504,7 @@ function midHTML() {
       (!today ? "Start today's review" : rounds > 1 && done < rounds ? "Start round " + (done + 1) + " of " + rounds : "Do another round") +
       "</button></section>";
   }
+  h += midLinksHTML();
   h += '<h2 class="starth">Your units</h2><ul class="midtiles">';
   midUnits().forEach((u) => {
     const on = midPicked().indexOf(u) >= 0,

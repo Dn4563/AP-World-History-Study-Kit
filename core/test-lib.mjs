@@ -837,7 +837,7 @@ export async function clickthrough(htmlPath, { log = console.log } = {}) {
     home.close();
     ok(/Midterm review/.test(P.q("h1").textContent), "midterm page header");
     const mtabs = P.w.eval("TABS.map((t) => t[0]).join()");
-    ok(mtabs === (P.w.eval("D.cheat.length") ? "mid,exam,cheat,set" : "mid,exam,set"), "midterm tabs: review, mock, cheat sheet (when units have one), settings");
+    ok(mtabs === ["mid", "exam"].concat(P.w.eval("!!midLinksTab()") ? ["links"] : [], P.w.eval("D.cheat.length") ? ["cheat"] : [], ["set"]).join(), "midterm tabs: review, mock, links (when course.json gives them a tab), cheat sheet (when units have one), settings");
     if (P.w.eval("D.cheat.length")) {
       ok(P.w.eval("D.cheat[0].page === 'The midterm: format and scope'"), "midterm cheat sheet starts with the format and scope page");
       ok(P.w.eval("midUnits().filter((u) => (UNITDATA[u.id].cheat || []).length && (!MIDCFG.cheatUnits || MIDCFG.cheatUnits.includes(u.id))).every((u) => D.cheat.some((b) => b.page && b.page.indexOf(u.label + ':') === 0))"), "midterm cheat sheet has a page for each unit");
@@ -860,6 +860,30 @@ export async function clickthrough(htmlPath, { log = console.log } = {}) {
     if (P.w.eval("!!MIDCFG.mcPer"))
       ok(P.w.eval("(() => { const qs = PT.secs[0].qs.filter((q) => q.type === 'mcq'); return Object.keys(MIDCFG.mcPer).every((u) => { const n = qs.filter((q) => q.unit === u).length, want = MIDCFG.mcPer[u]; return n >= want && n <= want + 1; }); })()"), "mock takes each unit's own count of multiple choice (mcPer)");
     ok(P.w.eval("PT.secs[0].qs.every((q) => !q.src || PT.secs[0].sources[q.src])"), "mock questions keep their sources");
+    if (P.w.eval("!!MIDCFG.decks")) {
+      // midterm.decks: a unit limited to some decks (Pre-Calc Unit 4: Decks 1-2). Nothing from its other decks may reach the
+      // review, quick check, read-first terms, mock (25 different mocks) or the midterm cheat sheet.
+      const bad = P.w.eval(`(() => {
+        const K = "sk:" + COURSE.id + ":mid:kit", keep = localStorage.getItem(K), out = [], want = {};
+        const okd = (u, k) => !MIDCFG.decks[u] || MIDCFG.decks[u].map(String).includes(String(k));
+        midUnits().forEach((u) => UNITDATA[u.id].decks.forEach((dk) => { if (!dk.optional && okd(u.id, dk.id)) dk.sections.forEach((sc, si) => sc.cards.forEach((c, ci) => (want[u.id + ":" + (c.id0 || dk.id + "." + si + "." + ci)] = 1))); }));
+        D.decks.forEach((dk) => okd(dk.unit, dk.id.slice(dk.unit.length + 1)) || out.push("deck " + dk.id));
+        D.sq.forEach((s) => okd(s.unit, s.deck.slice(s.unit.length + 1)) || out.push("scenario " + s.id));
+        if (ALL.length !== Object.keys(want).length || ALL.some((c) => !want[c.id])) out.push("cards outside the midterm decks");
+        [true, false].forEach((chk) => midBuild(chk).cards.forEach((c) => want[c.id] || out.push("review card " + c.id)));
+        for (let seed = 1; seed <= 25; seed++) {
+          localStorage.setItem(K, JSON.stringify({ mid: { seed: seed } }));
+          const m = midData(), qs = [].concat(...m.practice.sections.map((s) => s.questions));
+          qs.forEach((q) => okd(q.unit, q.deck) || out.push("mock " + q.id));
+          Object.keys(MIDCFG.decks).forEach((u) => { const n = qs.filter((q) => q.unit === u && q.type === "mcq").length; if (MIDCFG.mcPer && n !== MIDCFG.mcPer[u]) out.push(u + " mock count " + n); });
+          m.cheat.forEach((b) => b.midterm === false && out.push("cheat " + b.title));
+        }
+        keep === null ? localStorage.removeItem(K) : localStorage.setItem(K, keep);
+        return [...new Set(out)];
+      })()`);
+      ok(!bad.length, "midterm decks: only the listed decks reach the review, quick check, mock and cheat sheet" + (bad.length ? ": " + bad.slice(0, 5).join(", ") : ""));
+    }
+
     {
       const cfg = P.w.eval("MIDCFG"),
         mk = P.w.eval("(() => { const c = {}; PT.secs[0].qs.forEach((q) => (c[q.type] = (c[q.type] || 0) + 1)); return c; })()");
@@ -868,6 +892,27 @@ export async function clickthrough(htmlPath, { log = console.log } = {}) {
         ok(/^Midterm (on|today|tomorrow)|^$/.test(P.w.eval("midTestLabel()")), "the header counts down to the school's date");
       }
       ok(P.q(".midinfo") && P.q(".midinfo").textContent.includes(cfg.format || "not posted yet"), "the midterm page shows the format (or says it isn't posted)");
+      {
+        // Practice links (midterm.links): one new-tab link per item in course.json order, none without links.
+        // With "tab", they live on their own tab (top, items, then each group's items and folded "earlier" list)
+        // and Midterm review only points there; without it, one panel on Midterm review (items, then group items).
+        const L = cfg.links || {},
+          links = () => P.w.eval("[...document.querySelectorAll('.midlinklist a')].map((a) => a.getAttribute('href') + '|' + a.target + '|' + a.rel)"),
+          fmt = (xs) => xs.map((x) => x.url + "|_blank|noopener").join();
+        if (L.tab) {
+          const want = [...(L.top || []), ...(L.items || []), ...(L.groups || []).flatMap((g) => [...(g.items || []), ...(g.earlier || [])])];
+          ok(!P.q(".midlinklist") && P.q('.midlinkptr [data-act="tab"][data-t="links"]'), "Midterm review points to the " + L.tab + " tab instead of listing the links");
+          P.click(P.q('.tabrow [data-t="links"]'), "the " + L.tab + " tab");
+          ok(links().join() === fmt(want), "the " + L.tab + " tab lists all " + want.length + " links in course.json order, each in a new tab");
+          ok(P.qa(".midtoplinks .midlinklist a").length === (L.top || []).length, "the top links are highlighted first");
+          const groupsWithNew = (L.groups || []).filter((g) => (g.earlier || []).length && (g.items || []).length).length;
+          ok(P.qa("details.midearlier:not([open])").length === groupsWithNew, "earlier links start folded away (" + groupsWithNew + " groups)");
+          P.click(P.q('.tabrow [data-t="mid"]'), "back to Midterm review");
+        } else {
+          const want = [...(L.items || []), ...(L.groups || []).flatMap((g) => g.items || [])];
+          ok(want.length ? links().join() === fmt(want) && P.qa(".midlinks").length === 1 : !P.q(".midlinks"), want.length ? "the midterm page lists " + want.length + " practice links, each in a new tab" : "no practice links section without links");
+        }
+      }
       if (cfg.mc) ok((mk.mcq || 0) >= Math.min(cfg.mc, 30) && (mk.mcq || 0) <= cfg.mc + 6, "the mock has about " + cfg.mc + " multiple-choice questions (" + mk.mcq + ")");
       if (cfg.aaq) ok(mk.wfr === cfg.aaq && P.w.eval("!!D.practice.frq"), "the mock has " + cfg.aaq + " AAQ, graded by the AAQ checker");
       // frq.self: show-your-work problems (math) are self-marked against a worked solution, so they need no checklist.
